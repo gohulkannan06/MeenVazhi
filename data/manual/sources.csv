@@ -11,3 +11,4 @@ WORMS,World Register of Marine Species (taxonomy and accepted names),WoRMS Edito
 TEAM_SEED,MeenVazhi team seed list of commercially important species with commonly used Tamil names (NOT yet field-verified),MeenVazhi team,,2026,,expert,,2026-12-03
 TN_FISHING_BAN,Annual fishing ban period for mechanised boats (Tamil Nadu east and west coasts) - verify against current G.O.,,Govt. of Tamil Nadu / Ministry of Fisheries,2026,https://fisheries.tn.gov.in,government,,2026-12-03
 WPA_1972,"Wildlife (Protection) Act, 1972, Schedule I (as amended 2022) - verify species list against gazette",,Govt. of India (MoEFCC),2022,https://moef.gov.in,government,,2026-12-03
+FISHBASE,FishBase (species facts and common names; release 04/2025),"Froese, R. and D. Pauly (eds.)",FishBase.org,2025,https://www.fishbase.se,dataset,CC-BY-NC 3.0,2026-12-03

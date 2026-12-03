@@ -106,6 +106,37 @@ def load() -> dict:
     db.session.flush()
     counts["species"] = len(species)
 
+    # FishBase facts and names (seed names stay preferred; FishBase names are alternatives).
+    facts_path = PROCESSED / "species_facts.csv"
+    if facts_path.exists():
+        for r in read_csv(facts_path):
+            sp = species.get(r["scientific_name"])
+            if not sp:
+                continue
+            sp.fishbase_spec_code = int(r["fishbase_spec_code"])
+            sp.max_length_cm = r["max_length_cm"] or None
+            sp.depth_min_m = int(r["depth_min_m"]) if r["depth_min_m"] else None
+            sp.depth_max_m = int(r["depth_max_m"]) if r["depth_max_m"] else None
+            sp.habitat = r["habitat"] or None
+            sp.fishery_importance = r["fishery_importance"][:60] or None
+    names_path = PROCESSED / "species_names_fishbase.csv"
+    n_fb_names = 0
+    if names_path.exists():
+        for r in read_csv(names_path):
+            sp = species.get(r["scientific_name"])
+            if not sp:
+                continue
+            existing = {(n.lang, n.name.lower()) for n in sp.names}
+            if (r["lang"], r["name"].lower()) in existing:
+                continue
+            has_preferred = any(n.lang == r["lang"] and n.is_preferred for n in sp.names)
+            sp.names.append(SpeciesName(lang=r["lang"], name=r["name"][:150],
+                                        is_preferred=bool(int(r["is_preferred"])) and not has_preferred,
+                                        region_note=r["region_note"] or None, source_id=src["FISHBASE"].id))
+            n_fb_names += 1
+    db.session.flush()
+    counts["fishbase_names"] = n_fb_names
+
     n_occ = 0
     for fname in ("occurrences_obis_gbif.csv",):
         path = PROCESSED / fname
