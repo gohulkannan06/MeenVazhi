@@ -10,11 +10,11 @@ import sys
 
 from app import create_app
 from app.extensions import db
-from app.models import (ConservationStatus, DataMeta, FishingBanPeriod, Location, Occurrence,
+from app.models import (ConservationStatus, DataMeta, FishingBanPeriod, Image, Location, Occurrence,
                         ResourceGroup, Source, Species, SpeciesName, StateLanding)
 from pipeline.common import MANUAL, PROCESSED, read_csv
 
-LOAD_ORDER_DELETE = [Occurrence, StateLanding, SpeciesName, ConservationStatus, Species,
+LOAD_ORDER_DELETE = [Occurrence, StateLanding, Image, SpeciesName, ConservationStatus, Species,
                      ResourceGroup, FishingBanPeriod, Location, DataMeta, Source]
 
 
@@ -119,6 +119,7 @@ def load() -> dict:
             sp.depth_max_m = int(r["depth_max_m"]) if r["depth_max_m"] else None
             sp.habitat = r["habitat"] or None
             sp.fishery_importance = r["fishery_importance"][:60] or None
+            sp.body_shape = r.get("body_shape") or None
     names_path = PROCESSED / "species_names_fishbase.csv"
     n_fb_names = 0
     if names_path.exists():
@@ -137,8 +138,21 @@ def load() -> dict:
     db.session.flush()
     counts["fishbase_names"] = n_fb_names
 
+    n_img = 0
+    images_path = PROCESSED / "images.csv"
+    if images_path.exists():
+        for r in read_csv(images_path):
+            sp = species.get(r["scientific_name"])
+            if not sp:
+                continue
+            sp.images.append(Image(file_thumb=r["file_thumb"], file_medium=r["file_medium"],
+                                   original_url=r["original_url"], author=r["author"], licence=r["licence"],
+                                   source_id=src[r["source_code"]].id, is_primary=not sp.images))
+            n_img += 1
+    counts["images"] = n_img
+
     n_occ = 0
-    for fname in ("occurrences_obis_gbif.csv",):
+    for fname in ("occurrences_obis_gbif.csv", "occurrences_literature.csv"):
         path = PROCESSED / fname
         if not path.exists():
             continue
@@ -151,7 +165,8 @@ def load() -> dict:
                 month=int(r["month"]) if r["month"] else None, year=int(r["year"]) if r["year"] else None,
                 evidence_type=r["evidence_type"], confidence=r["confidence"],
                 source_id=src[r["source_code"]].id, record_count=int(r["record_count"]),
-                external_ref=r.get("external_ref") or None))
+                external_ref=r.get("external_ref") or None,
+                quantity_kg=r.get("quantity_kg") or None, notes=r.get("notes") or None))
             n_occ += 1
     counts["occurrences"] = n_occ
 
