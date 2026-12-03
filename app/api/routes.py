@@ -88,3 +88,27 @@ def stats_state(state: str):
 @bp.get("/sources")
 def sources():
     return jsonify([s.to_dict() for s in Source.query.order_by(Source.code).all()])
+
+
+@bp.get("/offline-pack/<slug>")
+def offline_pack(slug: str):
+    """Everything a phone needs to browse one location offline (pages are cached by the browser)."""
+    from flask import url_for
+
+    from ..i18n import current_lang
+    from ..models import Occurrence
+
+    loc = _location_or_404(slug)
+    species_ids = sorted({sid for (sid,) in db.session.query(Occurrence.species_id)
+                          .filter(Occurrence.location_id == loc.id).distinct()})
+    page_urls = ([url_for("web.index"), "/offline"]
+                 + [url_for("web.location", slug=slug, month=m) for m in range(1, 13)]
+                 + [url_for("web.species", species_id=sid) for sid in species_ids])
+    image_urls = []
+    for sid in species_ids:
+        sp = db.session.get(Species, sid)
+        for im in sp.images[:1]:
+            image_urls += [im.file_thumb, im.file_medium]
+    meta = catalogue.meta()
+    return {"location": loc.to_dict(), "data_version": meta["data_version"], "lang": current_lang(),
+            "species_ids": species_ids, "page_urls": page_urls, "image_urls": image_urls}

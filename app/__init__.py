@@ -14,10 +14,12 @@ def create_app(config_class: type = Config) -> Flask:
     migrate.init_app(app, db)
 
     from .api.routes import bp as api_bp
+    from .pwa import bp as pwa_bp
     from .web.routes import bp as web_bp
 
     app.register_blueprint(api_bp, url_prefix="/api")
     app.register_blueprint(web_bp)
+    app.register_blueprint(pwa_bp)
 
     from . import i18n
     from .models import DataMeta

@@ -18,6 +18,8 @@
     </form>
   </div>
 
+  <div id="saved-stamp" class="alert alert-info py-2 small d-none" data-slug="{{ loc.slug }}"></div>
+
   <nav class="month-strip mb-3" aria-label="{{ t('choose_month') }}">
     {% for m in range(1, 13) %}
       <a href="{{ url_for('web.location', slug=loc.slug, month=m) }}" class="{{ 'active' if m == month }}">
@@ -70,6 +72,14 @@
           <h3 class="h6">🌊 {{ t('marine_conditions') }}</h3>
           <div class="weather-values small">{{ t('loading') }}</div>
           <p class="small text-danger mb-0 mt-2">{{ t('not_safety') }}</p>
+        </div>
+      </div>
+      <div class="card mb-3" data-pack="{{ loc.slug }}">
+        <div class="card-body">
+          <h3 class="h6">📥 {{ t('offline_pack_title') }}</h3>
+          <p class="small text-muted mb-2">{{ t('offline_pack_text') }}</p>
+          <button class="btn btn-primary btn-sm w-100" type="button">{{ t('save_offline') }}</button>
+          <div class="pack-status small mt-2 text-muted"></div>
         </div>
       </div>
       <a class="btn btn-outline-primary btn-sm w-100" target="_blank" rel="noopener"

@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block title %}{{ t('offline_title') }}{% endblock %}
+{% block content %}
+<div class="container pt-5 text-center" style="max-width: 560px">
+  <div class="display-4">📴</div>
+  <h1 class="h3 mt-2">{{ t('offline_title') }}</h1>
+  <p>{{ t('offline_text') }}</p>
+  <h2 class="h6 mt-4">{{ t('saved_locations') }}</h2>
+  <div id="saved-list" class="list-group text-start"></div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script>
+  (async function () {
+    const list = document.getElementById("saved-list");
+    const packs = window.MV && MV.packs ? await MV.packs.all() : [];
+    const month = new Date().getMonth() + 1;
+    if (!packs.length) { list.innerHTML = '<div class="text-muted small">—</div>'; return; }
+    packs.forEach(p => {
+      const a = document.createElement("a");
+      a.className = "list-group-item list-group-item-action";
+      a.href = `/location/${p.slug}?month=${month}`;
+      a.textContent = (document.documentElement.lang === "ta" ? (p.name_ta || p.name) : p.name) +
+        " · " + new Date(p.saved_at).toLocaleDateString();
+      list.appendChild(a);
+    });
+  })();
+</script>
+{% endblock %}
