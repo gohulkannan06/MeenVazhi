@@ -25,17 +25,24 @@ MeenVazhi ("fish guide") is a bilingual web app (PWA). It shows the marine fish 
 # 1. Prerequisites: Python 3.12, MySQL 8, Git
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
+pip install -r requirements-dev.txt   # app + data pipeline + tests (the server needs only requirements.txt)
 
 # 2. Database
-mysql -u root -p < db/schema.sql
 copy .env.example .env      # then edit DATABASE_URL and SECRET_KEY
+python -m pipeline.load_db  # creates the tables and loads the processed data
 
 # 3. Run
 flask --app wsgi run
 # open http://127.0.0.1:5000/health  ->  {"status": "ok", "db": "ok"}
 ```
 If MySQL isn't set up yet, leave `DATABASE_URL` empty. The app then falls back to a local SQLite file for development.
+
+Useful commands:
+- `python -m pytest`: runs the test suite.
+- `python -m pipeline.qa`: writes the data-quality report to `docs/QA_REPORT.md`.
+- `flask --app wsgi create-admin <name>`: creates an admin account for moderating sightings and importing records at `/admin`.
+
+The deployment guide is [`docs/DEPLOY.md`](docs/DEPLOY.md). The data-entry guide for papers and field visits is [`docs/DATA_ENTRY.md`](docs/DATA_ENTRY.md).
 
 ## Project layout
 ```

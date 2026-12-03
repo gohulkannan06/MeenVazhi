@@ -42,6 +42,25 @@ def create_app(config_class: type = Config) -> Flask:
         return {"t": i18n.translate, "month_name": i18n.month_name, "pick": i18n.pick,
                 "lang": i18n.current_lang(), "data_version": data_version, "csrf_token": csrf_token}
 
+    @app.after_request
+    def security_headers(resp):
+        # Inline scripts are used for small page bootstraps, hence 'unsafe-inline' for scripts.
+        resp.headers.setdefault("Content-Security-Policy", "; ".join([
+            "default-src 'self'",
+            "script-src 'self' 'unsafe-inline'",
+            "style-src 'self' 'unsafe-inline'",
+            "img-src 'self' data: blob: https://*.tile.openstreetmap.org",
+            "connect-src 'self' https://marine-api.open-meteo.com https://*.tile.openstreetmap.org",
+            "font-src 'self'",
+            "frame-ancestors 'none'",
+            "base-uri 'self'",
+            "form-action 'self'",
+        ]))
+        resp.headers.setdefault("X-Content-Type-Options", "nosniff")
+        resp.headers.setdefault("Referrer-Policy", "strict-origin-when-cross-origin")
+        resp.headers.setdefault("Permissions-Policy", "geolocation=(self), camera=(self), microphone=()")
+        return resp
+
     @app.get("/health")
     def health():
         from sqlalchemy import text
