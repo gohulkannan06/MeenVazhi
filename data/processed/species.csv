@@ -1,82 +1,982 @@
 scientific_name,authority,aphia_id,family,order_name,class_name,is_marine,in_seed,n_occurrence_records
-Acanthocybium solandri,"(Cuvier, 1832)",127014,Scombridae,Scombriformes,Teleostei,1,True,0
-Amblygaster sirm,"(Walbaum, 1792)",217439,Dorosomatidae,Clupeiformes,Teleostei,1,True,0
-Arius maculatus,"(Thunberg, 1792)",275578,Ariidae,Siluriformes,Teleostei,1,True,0
+Chanos chanos,"(Fabricius, 1775)",217625,Chanidae,Gonorynchiformes,Teleostei,1,True,76
+Mugil cephalus,"Linnaeus, 1758",126983,Mugilidae,Mugiliformes,Teleostei,1,True,66
+Psettodes erumei,"(Bloch & Schneider, 1801)",219788,Psettodidae,Pleuronectiformes,Teleostei,1,True,60
+Parastromateus niger,"(Bloch, 1795)",218431,Carangidae,Carangiformes,Teleostei,1,True,55
+Caranx ignobilis,"(Forsskål, 1775)",218414,Carangidae,Carangiformes,Teleostei,1,True,52
+Odonus niger,"(Rüppell, 1836)",219883,Balistidae,Tetraodontiformes,Teleostei,1,True,50
+Rachycentron canadum,"(Linnaeus, 1766)",127006,Rachycentridae,Carangiformes,Teleostei,1,True,50
+Sillago sihama,"(Forsskål, 1775)",127046,Sillaginidae,Moroniformes,Teleostei,1,True,45
+Rastrelliger kanagurta,"(Cuvier, 1816)",127020,Scombridae,Scombriformes,Teleostei,1,True,41
+Lutjanus johnii,"(Bloch, 1792)",218496,Lutjanidae,Eupercaria incertae sedis1,Teleostei,1,True,39
+Megalaspis cordyla,"(Linnaeus, 1758)",218430,Carangidae,Carangiformes,Teleostei,1,True,39
+Otolithes ruber,"(Bloch & Schneider, 1801)",218641,Sciaenidae,Eupercaria incertae sedis1,Teleostei,1,True,39
+Lutjanus argentimaculatus,"(Forsskål, 1775)",218498,Lutjanidae,Eupercaria incertae sedis1,Teleostei,1,True,37
+Upeneus sulphureus,"Cuvier, 1829",218690,Mullidae,Mulliformes,Teleostei,1,True,36
+Sphyraena jello,"Cuvier, 1829",212045,Sphyraenidae,Sphyraeniformes,Teleostei,1,True,35
+Epinephelus coioides,"(Hamilton, 1822)",218200,Epinephelidae,Perciformes,Teleostei,1,True,34
+Scomberomorus commerson,"(Lacepède, 1800)",127024,Scombridae,Scombriformes,Teleostei,1,True,34
+Caranx sexfasciatus,"Quoy & Gaimard, 1825",218404,Carangidae,Carangiformes,Teleostei,1,True,30
+Leiognathus equula,"(Forsskål, 1775)",303762,Leiognathidae,Gerreiformes,Teleostei,1,True,30
+Sardinella longiceps,"Valenciennes, 1847",212269,Dorosomatidae,Clupeiformes,Teleostei,1,True,26
+Nemipterus japonicus,"(Bloch, 1791)",218515,Nemipteridae,Spariformes,Teleostei,1,True,24
+Scomberoides commersonnianus,"Lacepède, 1801",218432,Carangidae,Carangiformes,Teleostei,1,True,24
+Lethrinus nebulosus,"(Forsskål, 1775)",212081,Lethrinidae,Spariformes,Teleostei,1,True,23
+Epinephelus malabaricus,"(Bloch & Schneider, 1801)",218206,Epinephelidae,Perciformes,Teleostei,1,True,22
+Sardinella albella,"(Valenciennes, 1847)",212268,Dorosomatidae,Clupeiformes,Teleostei,1,True,22
+Chirocentrus dorab,"(Forsskål, 1775)",212257,Chirocentridae,Clupeiformes,Teleostei,1,True,21
+Pampus argenteus,"(Euphrasen, 1788)",127075,Stromateidae,Scombriformes,Teleostei,1,True,21
+Hippocampus kuda,"Bleeker, 1852",212237,Syngnathidae,Syngnathiformes,Teleostei,1,True,20
+Sphyrna lewini,"(Griffith & Smith, 1834)",105816,Sphyrnidae,Carcharhiniformes,Elasmobranchii,1,True,19
+Euthynnus affinis,"(Cantor, 1849)",219708,Scombridae,Scombriformes,Teleostei,1,True,18
+Sardinella gibbosa,"(Bleeker, 1849)",212277,Dorosomatidae,Clupeiformes,Teleostei,1,True,17
+Maculabatis gerrardi,"(Gray, 1851)",1042867,Dasyatidae,Myliobatiformes,Elasmobranchii,1,True,16
+Saurida tumbil,"(Bloch, 1795)",217663,Harpadontidae,Aulopiformes,Teleostei,1,True,16
+Harpadon nehereus,"(Hamilton, 1822)",217661,Harpadontidae,Aulopiformes,Teleostei,1,True,15
+Pampus chinensis,"(Euphrasen, 1788)",273993,Stromateidae,Scombriformes,Teleostei,1,True,15
+Stolephorus indicus,"(van Hasselt, 1823)",212280,Engraulidae,Clupeiformes,Teleostei,1,True,15
+Decapterus russelli,"(Rüppell, 1830)",218427,Carangidae,Carangiformes,Teleostei,1,True,14
+Eleutheronema tetradactylum,"(Shaw, 1804)",280639,Polynemidae,Polynemiformes,Teleostei,1,True,14
+Istiophorus platypterus,"(Shaw, 1792)",158812,Istiophoridae,Carangiformes,Teleostei,1,True,14
+Lates calcarifer,"(Bloch, 1790)",278957,Latidae,Sphyraeniformes,Teleostei,1,True,14
+Mobula mobular,"(Bonnaterre, 1788)",105858,Mobulidae,Myliobatiformes,Elasmobranchii,1,True,14
+Thunnus albacares,"(Bonnaterre, 1788)",127027,Scombridae,Scombriformes,Teleostei,1,True,14
+Trichiurus lepturus,"Linnaeus, 1758",127089,Trichiuridae,Scombriformes,Teleostei,1,True,14
+Tylosurus crocodilus,"(Péron & Lesueur, 1821)",159259,Belonidae,Beloniformes,Teleostei,1,True,13
+Hemiramphus far,"(Forsskål, 1775)",126389,Hemiramphidae,Beloniformes,Teleostei,1,True,12
+Lethrinus lentjan,"(Lacepède, 1802)",212061,Lethrinidae,Spariformes,Teleostei,1,True,12
+Photopectoralis bindus,"(Valenciennes, 1835)",398536,Leiognathidae,Gerreiformes,Teleostei,1,True,11
+Scoliodon laticaudus,"Müller & Henle, 1838",217364,Carcharhinidae,Carcharhiniformes,Elasmobranchii,1,True,11
+Selar crumenophthalmus,"(Bloch, 1793)",159646,Carangidae,Carangiformes,Teleostei,1,True,11
+Sphyraena obtusata,"Cuvier, 1829",212056,Sphyraenidae,Sphyraeniformes,Teleostei,1,True,11
+Thryssa mystax,"(Bloch & Schneider, 1801)",275559,Engraulidae,Clupeiformes,Teleostei,1,True,11
+Plicofollis dussumieri,"(Valenciennes, 1840)",282297,Ariidae,Siluriformes,Teleostei,1,True,10
+Polydactylus sextarius,"(Bloch & Schneider, 1801)",218912,Polynemidae,Polynemiformes,Teleostei,1,True,10
+Rhynchobatus djiddensis,"(Forsskål, 1775)",217378,Rhinidae,Rhinopristiformes,Elasmobranchii,1,True,10
+Scomberomorus guttatus,"(Bloch & Schneider, 1801)",219716,Scombridae,Scombriformes,Teleostei,1,True,9
+Katsuwonus pelamis,"(Linnaeus, 1758)",127018,Scombridae,Scombriformes,Teleostei,1,True,8
+Lactarius lactarius,"(Bloch & Schneider, 1801)",218381,Lactariidae,Sphyraeniformes,Teleostei,1,True,8
+Tenualosa ilisha,"(Hamilton, 1822)",278568,Dorosomatidae,Clupeiformes,Teleostei,1,True,8
+Johnius dussumieri,"(Cuvier, 1830)",367241,Sciaenidae,Eupercaria incertae sedis1,Teleostei,1,True,7
+Stolephorus commersonnii,"Lacepède, 1803",152017,Engraulidae,Clupeiformes,Teleostei,1,True,7
+Upeneus vittatus,"(Forsskål, 1775)",218691,Mullidae,Mulliformes,Teleostei,1,True,7
+Epinephelus lanceolatus,"(Bloch, 1790)",218224,Epinephelidae,Perciformes,Teleostei,1,True,5
+Muraenesox cinereus,"(Forsskål, 1775)",126296,Muraenesocidae,Anguilliformes,Teleostei,1,True,5
+Sardinella fimbriata,"(Valenciennes, 1847)",272269,Dorosomatidae,Clupeiformes,Teleostei,1,True,5
+Saurida undosquamis,"(Richardson, 1848)",126371,Harpadontidae,Aulopiformes,Teleostei,1,True,5
+Equulites lineolatus,"(Valenciennes, 1835)",713341,Leiognathidae,Gerreiformes,Teleostei,1,True,3
+Acanthocybium solandri,"(Cuvier, 1832)",127014,Scombridae,Scombriformes,Teleostei,1,True,2
+Amblygaster sirm,"(Walbaum, 1792)",217439,Dorosomatidae,Clupeiformes,Teleostei,1,True,2
+Arius maculatus,"(Thunberg, 1792)",275578,Ariidae,Siluriformes,Teleostei,1,True,2
+Auxis thazard,"(Lacepède, 1800)",127016,Scombridae,Scombriformes,Teleostei,1,True,2
+Cheilopogon cyanopterus,"(Valenciennes, 1847)",217862,Exocoetidae,Beloniformes,Teleostei,1,True,2
+Nemipterus randalli,"Russell, 1986",218518,Nemipteridae,Spariformes,Teleostei,1,True,2
+Rhincodon typus,"Smith, 1828",105847,Rhincodontidae,Orectolobiformes,Elasmobranchii,1,True,2
 Auxis rochei,"(Risso, 1810)",127015,Scombridae,Scombriformes,Teleostei,1,True,0
-Auxis thazard,"(Lacepède, 1800)",127016,Scombridae,Scombriformes,Teleostei,1,True,0
-Caranx ignobilis,"(Forsskål, 1775)",218414,Carangidae,Carangiformes,Teleostei,1,True,0
-Caranx sexfasciatus,"Quoy & Gaimard, 1825",218404,Carangidae,Carangiformes,Teleostei,1,True,0
 Carcharhinus limbatus,"(Valenciennes, 1839)",105793,Carcharhinidae,Carcharhiniformes,Elasmobranchii,1,True,0
-Chanos chanos,"(Fabricius, 1775)",217625,Chanidae,Gonorynchiformes,Teleostei,1,True,0
-Cheilopogon cyanopterus,"(Valenciennes, 1847)",217862,Exocoetidae,Beloniformes,Teleostei,1,True,0
-Chirocentrus dorab,"(Forsskål, 1775)",212257,Chirocentridae,Clupeiformes,Teleostei,1,True,0
 Cynoglossus macrostomus,"Norman, 1928",274211,Cynoglossidae,Pleuronectiformes,Teleostei,1,True,0
-Decapterus russelli,"(Rüppell, 1830)",218427,Carangidae,Carangiformes,Teleostei,1,True,0
-Eleutheronema tetradactylum,"(Shaw, 1804)",280639,Polynemidae,Polynemiformes,Teleostei,1,True,0
 Encrasicholina devisi,"(Whitley, 1940)",219981,Engraulidae,Clupeiformes,Teleostei,1,True,0
-Epinephelus coioides,"(Hamilton, 1822)",218200,Epinephelidae,Perciformes,Teleostei,1,True,0
-Epinephelus lanceolatus,"(Bloch, 1790)",218224,Epinephelidae,Perciformes,Teleostei,1,True,0
-Epinephelus malabaricus,"(Bloch & Schneider, 1801)",218206,Epinephelidae,Perciformes,Teleostei,1,True,0
-Equulites lineolatus,"(Valenciennes, 1835)",713341,Leiognathidae,Gerreiformes,Teleostei,1,True,0
-Euthynnus affinis,"(Cantor, 1849)",219708,Scombridae,Scombriformes,Teleostei,1,True,0
-Harpadon nehereus,"(Hamilton, 1822)",217661,Harpadontidae,Aulopiformes,Teleostei,1,True,0
-Hemiramphus far,"(Forsskål, 1775)",126389,Hemiramphidae,Beloniformes,Teleostei,1,True,0
-Hippocampus kuda,"Bleeker, 1852",212237,Syngnathidae,Syngnathiformes,Teleostei,1,True,0
-Istiophorus platypterus,"(Shaw, 1792)",158812,Istiophoridae,Carangiformes,Teleostei,1,True,0
-Johnius dussumieri,"(Cuvier, 1830)",367241,Sciaenidae,Eupercaria incertae sedis1,Teleostei,1,True,0
-Katsuwonus pelamis,"(Linnaeus, 1758)",127018,Scombridae,Scombriformes,Teleostei,1,True,0
-Lactarius lactarius,"(Bloch & Schneider, 1801)",218381,Lactariidae,Sphyraeniformes,Teleostei,1,True,0
-Lates calcarifer,"(Bloch, 1790)",278957,Latidae,Sphyraeniformes,Teleostei,1,True,0
-Leiognathus equula,"(Forsskål, 1775)",303762,Leiognathidae,Gerreiformes,Teleostei,1,True,0
-Lethrinus lentjan,"(Lacepède, 1802)",212061,Lethrinidae,Spariformes,Teleostei,1,True,0
-Lethrinus nebulosus,"(Forsskål, 1775)",212081,Lethrinidae,Spariformes,Teleostei,1,True,0
-Lutjanus argentimaculatus,"(Forsskål, 1775)",218498,Lutjanidae,Eupercaria incertae sedis1,Teleostei,1,True,0
-Lutjanus johnii,"(Bloch, 1792)",218496,Lutjanidae,Eupercaria incertae sedis1,Teleostei,1,True,0
-Maculabatis gerrardi,"(Gray, 1851)",1042867,Dasyatidae,Myliobatiformes,Elasmobranchii,1,True,0
-Megalaspis cordyla,"(Linnaeus, 1758)",218430,Carangidae,Carangiformes,Teleostei,1,True,0
-Mobula mobular,"(Bonnaterre, 1788)",105858,Mobulidae,Myliobatiformes,Elasmobranchii,1,True,0
-Mugil cephalus,"Linnaeus, 1758",126983,Mugilidae,Mugiliformes,Teleostei,1,True,0
-Muraenesox cinereus,"(Forsskål, 1775)",126296,Muraenesocidae,Anguilliformes,Teleostei,1,True,0
-Nemipterus japonicus,"(Bloch, 1791)",218515,Nemipteridae,Spariformes,Teleostei,1,True,0
-Nemipterus randalli,"Russell, 1986",218518,Nemipteridae,Spariformes,Teleostei,1,True,0
-Odonus niger,"(Rüppell, 1836)",219883,Balistidae,Tetraodontiformes,Teleostei,1,True,0
-Otolithes ruber,"(Bloch & Schneider, 1801)",218641,Sciaenidae,Eupercaria incertae sedis1,Teleostei,1,True,0
-Pampus argenteus,"(Euphrasen, 1788)",127075,Stromateidae,Scombriformes,Teleostei,1,True,0
-Pampus chinensis,"(Euphrasen, 1788)",273993,Stromateidae,Scombriformes,Teleostei,1,True,0
-Parastromateus niger,"(Bloch, 1795)",218431,Carangidae,Carangiformes,Teleostei,1,True,0
 Pateobatis jenkinsii,"(Annandale, 1909)",1043418,Dasyatidae,Myliobatiformes,Elasmobranchii,1,True,0
-Photopectoralis bindus,"(Valenciennes, 1835)",398536,Leiognathidae,Gerreiformes,Teleostei,1,True,0
-Plicofollis dussumieri,"(Valenciennes, 1840)",282297,Ariidae,Siluriformes,Teleostei,1,True,0
-Polydactylus sextarius,"(Bloch & Schneider, 1801)",218912,Polynemidae,Polynemiformes,Teleostei,1,True,0
 Pristis zijsron,"Bleeker, 1851",217375,Pristidae,Rhinopristiformes,Elasmobranchii,1,True,0
-Psettodes erumei,"(Bloch & Schneider, 1801)",219788,Psettodidae,Pleuronectiformes,Teleostei,1,True,0
-Rachycentron canadum,"(Linnaeus, 1766)",127006,Rachycentridae,Carangiformes,Teleostei,1,True,0
-Rastrelliger kanagurta,"(Cuvier, 1816)",127020,Scombridae,Scombriformes,Teleostei,1,True,0
-Rhincodon typus,"Smith, 1828",105847,Rhincodontidae,Orectolobiformes,Elasmobranchii,1,True,0
-Rhynchobatus djiddensis,"(Forsskål, 1775)",217378,Rhinidae,Rhinopristiformes,Elasmobranchii,1,True,0
-Sardinella albella,"(Valenciennes, 1847)",212268,Dorosomatidae,Clupeiformes,Teleostei,1,True,0
-Sardinella fimbriata,"(Valenciennes, 1847)",272269,Dorosomatidae,Clupeiformes,Teleostei,1,True,0
-Sardinella gibbosa,"(Bleeker, 1849)",212277,Dorosomatidae,Clupeiformes,Teleostei,1,True,0
-Sardinella longiceps,"Valenciennes, 1847",212269,Dorosomatidae,Clupeiformes,Teleostei,1,True,0
-Saurida tumbil,"(Bloch, 1795)",217663,Harpadontidae,Aulopiformes,Teleostei,1,True,0
-Saurida undosquamis,"(Richardson, 1848)",126371,Harpadontidae,Aulopiformes,Teleostei,1,True,0
-Scoliodon laticaudus,"Müller & Henle, 1838",217364,Carcharhinidae,Carcharhiniformes,Elasmobranchii,1,True,0
-Scomberoides commersonnianus,"Lacepède, 1801",218432,Carangidae,Carangiformes,Teleostei,1,True,0
-Scomberomorus commerson,"(Lacepède, 1800)",127024,Scombridae,Scombriformes,Teleostei,1,True,0
-Scomberomorus guttatus,"(Bloch & Schneider, 1801)",219716,Scombridae,Scombriformes,Teleostei,1,True,0
 Scomberomorus lineolatus,"(Cuvier, 1829)",273814,Scombridae,Scombriformes,Teleostei,1,True,0
-Selar crumenophthalmus,"(Bloch, 1793)",159646,Carangidae,Carangiformes,Teleostei,1,True,0
-Sillago sihama,"(Forsskål, 1775)",127046,Sillaginidae,Moroniformes,Teleostei,1,True,0
-Sphyraena jello,"Cuvier, 1829",212045,Sphyraenidae,Sphyraeniformes,Teleostei,1,True,0
-Sphyraena obtusata,"Cuvier, 1829",212056,Sphyraenidae,Sphyraeniformes,Teleostei,1,True,0
-Sphyrna lewini,"(Griffith & Smith, 1834)",105816,Sphyrnidae,Carcharhiniformes,Elasmobranchii,1,True,0
-Stolephorus commersonnii,"Lacepède, 1803",152017,Engraulidae,Clupeiformes,Teleostei,1,True,0
-Stolephorus indicus,"(van Hasselt, 1823)",212280,Engraulidae,Clupeiformes,Teleostei,1,True,0
-Tenualosa ilisha,"(Hamilton, 1822)",278568,Dorosomatidae,Clupeiformes,Teleostei,1,True,0
-Thryssa mystax,"(Bloch & Schneider, 1801)",275559,Engraulidae,Clupeiformes,Teleostei,1,True,0
-Thunnus albacares,"(Bonnaterre, 1788)",127027,Scombridae,Scombriformes,Teleostei,1,True,0
 Thunnus tonggol,"(Bleeker, 1851)",219722,Scombridae,Scombriformes,Teleostei,1,True,0
-Trichiurus lepturus,"Linnaeus, 1758",127089,Trichiuridae,Scombriformes,Teleostei,1,True,0
-Tylosurus crocodilus,"(Péron & Lesueur, 1821)",159259,Belonidae,Beloniformes,Teleostei,1,True,0
-Upeneus sulphureus,"Cuvier, 1829",218690,Mullidae,Mulliformes,Teleostei,1,True,0
-Upeneus vittatus,"(Forsskål, 1775)",218691,Mullidae,Mulliformes,Teleostei,1,True,0
+Terapon jarbua,"(Forsskål, 1775)",218350,Terapontidae,Centrarchiformes,Teleostei,1,False,79
+Scatophagus argus,"(Linnaeus, 1766)",276970,Scatophagidae,Priacanthiformes,Teleostei,1,False,70
+Caranx heberi,"(Bennett, 1830)",218403,Carangidae,Carangiformes,Teleostei,1,False,66
+Gerres filamentosus,"Cuvier, 1829",218524,Gerreidae,Gerreiformes,Teleostei,1,False,66
+Lutjanus fulviflamma,"(Forsskål, 1775)",218490,Lutjanidae,Eupercaria incertae sedis1,Teleostei,1,False,50
+Lagocephalus lunaris,"(Bloch & Schneider, 1801)",219957,Tetraodontidae,Tetraodontiformes,Teleostei,1,False,49
+Diodon hystrix,"Linnaeus, 1758",127403,Diodontidae,Tetraodontiformes,Teleostei,1,False,48
+Glossogobius giuris,"(Hamilton, 1822)",219471,Gobiidae,Gobiiformes,Teleostei,1,False,47
+Narcine timlei,"(Bloch & Schneider, 1801)",275399,Narcinidae,Torpediniformes,Elasmobranchii,1,False,44
+Pomadasys maculatus,"(Bloch, 1793)",218568,Haemulidae,Eupercaria incertae sedis1,Teleostei,1,False,44
+Brevitrygon imbricata,"(Bloch & Schneider, 1801)",1042823,Dasyatidae,Myliobatiformes,Elasmobranchii,1,False,43
+Diodon holocanthus,"Linnaeus, 1758",127402,Diodontidae,Tetraodontiformes,Teleostei,1,False,43
+Siganus javus,"(Linnaeus, 1766)",273914,Siganidae,Eupercaria incertae sedis1,Teleostei,1,False,40
+Terapon puta,"Cuvier, 1829",127078,Terapontidae,Centrarchiformes,Teleostei,1,False,38
+Etroplus suratensis,"(Bloch, 1790)",280728,Cichlidae,Cichliformes,Teleostei,0,False,37
+Scomberoides lysan,"(Forsskål, 1775)",218434,Carangidae,Carangiformes,Teleostei,1,False,37
+Alectis ciliaris,"(Bloch, 1787)",159629,Carangidae,Carangiformes,Teleostei,1,False,35
+Nemipterus peronii,"(Valenciennes, 1830)",218520,Nemipteridae,Spariformes,Teleostei,1,False,35
+Dussumieria acuta,"Valenciennes, 1847",126419,Dussumieriidae,Clupeiformes,Teleostei,1,False,34
+Lutjanus rivulatus,"(Cuvier, 1828)",218494,Lutjanidae,Eupercaria incertae sedis1,Teleostei,1,False,34
+Atule mate,"(Cuvier, 1833)",218384,Carangidae,Carangiformes,Teleostei,1,False,32
+Cephalopholis sonnerati,"(Valenciennes, 1828)",218183,Epinephelidae,Perciformes,Teleostei,1,False,32
+Drepane punctata,"(Linnaeus, 1758)",220046,Drepaneidae,Ephippiformes,Teleostei,1,False,32
+Gnathanodon speciosus,"(Forsskål, 1775)",218429,Carangidae,Carangiformes,Teleostei,1,False,32
+Channa striata,"(Bloch, 1793)",280130,Channidae,Anabantiformes,Teleostei,0,False,31
+Cynoglossus arel,"(Bloch & Schneider, 1801)",274193,Cynoglossidae,Pleuronectiformes,Teleostei,1,False,31
+Nematalosa nasus,"(Bloch, 1795)",217450,Dorosomatidae,Clupeiformes,Teleostei,1,False,31
+Plotosus lineatus,"(Thunberg, 1787)",217659,Plotosidae,Siluriformes,Teleostei,1,False,31
+Takifugu oblongus,"(Bloch, 1786)",219959,Tetraodontidae,Tetraodontiformes,Teleostei,1,False,31
+Chelonodon patoca,"(Hamilton, 1822)",219949,Tetraodontidae,Tetraodontiformes,Teleostei,1,False,30
+Arothron immaculatus,"(Bloch & Schneider, 1801)",219931,Tetraodontidae,Tetraodontiformes,Teleostei,1,False,29
+Pseudorhombus triocellatus,"(Bloch & Schneider, 1801)",277094,Paralichthyidae,Pleuronectiformes,Teleostei,1,False,29
+Thryssa malabarica,"(Bloch, 1795)",212288,Engraulidae,Clupeiformes,Teleostei,1,False,29
+Thryssa setirostris,"(Broussonet, 1782)",212289,Engraulidae,Clupeiformes,Teleostei,1,False,29
+Alepes vari,"(Cuvier, 1833)",218383,Carangidae,Carangiformes,Teleostei,1,False,28
+Arothron hispidus,"(Linnaeus, 1758)",219925,Tetraodontidae,Tetraodontiformes,Teleostei,1,False,28
+Narke dipterygia,"(Bloch & Schneider, 1801)",278821,Narkidae,Torpediniformes,Elasmobranchii,1,False,28
+Selaroides leptolepis,"(Cuvier, 1833)",282745,Carangidae,Carangiformes,Teleostei,1,False,28
+Sufflamen fraenatum,"(Latreille, 1804)",276852,Balistidae,Tetraodontiformes,Teleostei,1,False,28
+Stegostoma tigrinum,"(Forster, 1781)",313100,Stegostomatidae,Orectolobiformes,Elasmobranchii,1,False,27
+Boleophthalmus boddarti,"(Pallas, 1770)",279924,Oxudercidae,Gobiiformes,Teleostei,1,False,26
+Pseudetroplus maculatus,"(Bloch, 1795)",1461904,Cichlidae,Cichliformes,Teleostei,0,False,26
+Strophidon sathete,"(Hamilton, 1822)",217536,Muraenidae,Anguilliformes,Teleostei,1,False,26
+Aesopia cornuta,"Kaup, 1858",219819,Soleidae,Pleuronectiformes,Teleostei,1,False,25
+Platycaranx malabaricus,"(Bloch & Schneider, 1801)",1802012,Carangidae,Carangiformes,Teleostei,1,False,25
+Priacanthus tayenus,"Richardson, 1846",273768,Priacanthidae,Priacanthiformes,Teleostei,1,False,25
+Tetrosomus gibbosus,"(Linnaeus, 1758)",219915,Ostraciidae,Tetraodontiformes,Teleostei,1,False,25
+Karalla dussumieri,"(Valenciennes, 1835)",713339,Leiognathidae,Gerreiformes,Teleostei,1,False,24
+Lutjanus lutjanus,"Bloch, 1790",218495,Lutjanidae,Eupercaria incertae sedis1,Teleostei,1,False,24
+Oreochromis mossambicus,"(Peters, 1852)",218777,Cichlidae,Cichliformes,Teleostei,0,False,24
+Pomadasys argyreus,"(Valenciennes, 1833)",273499,Haemulidae,Eupercaria incertae sedis1,Teleostei,1,False,24
+Scolopsis vosmeri,"(Bloch, 1792)",209217,Nemipteridae,Spariformes,Teleostei,1,False,24
+Thryssa hamiltonii,"Gray, 1835",275555,Engraulidae,Clupeiformes,Teleostei,1,False,24
+Cyclichthys orbicularis,"(Bloch, 1785)",219968,Diodontidae,Tetraodontiformes,Teleostei,1,False,23
+Nibea maculata,"(Bloch & Schneider, 1801)",281751,Sciaenidae,Eupercaria incertae sedis1,Teleostei,1,False,23
+Pseudorhombus arsius,"(Hamilton, 1822)",220051,Paralichthyidae,Pleuronectiformes,Teleostei,1,False,23
+Rhizoprionodon acutus,"(Rüppell, 1837)",105802,Carcharhinidae,Carcharhiniformes,Elasmobranchii,1,False,23
+Channa punctata,"(Bloch, 1793)",280129,Channidae,Anabantiformes,Teleostei,0,False,22
+Alepes kleinii,"(Bloch, 1793)",273268,Carangidae,Carangiformes,Teleostei,1,False,21
+Atropus armatus,"(Forsskål, 1775)",1802001,Carangidae,Carangiformes,Teleostei,1,False,21
+Glaucostegus granulatus,"(Cuvier, 1829)",280873,Glaucostegidae,Rhinopristiformes,Elasmobranchii,1,False,21
+Ichthyscopus lebeck,"(Bloch & Schneider, 1801)",281148,Uranoscopidae,Uranoscopiformes,Teleostei,1,False,21
+Pterois russelii,"Bennett, 1831",218082,Scorpaenidae,Perciformes,Teleostei,1,False,21
+Trachinocephalus myops,"(Forster, 1801)",158884,Synodontidae,Aulopiformes,Teleostei,1,False,21
+Alepes djedaba,"(Forsskål, 1775)",126800,Carangidae,Carangiformes,Teleostei,1,False,20
+Dussumieria elopsoides,"Bleeker, 1849",212259,Dussumieriidae,Clupeiformes,Teleostei,1,False,20
+Ephippus orbis,"(Bloch, 1787)",280693,Ephippidae,Ephippiformes,Teleostei,1,False,20
+Escualosa thoracata,"(Valenciennes, 1847)",280714,Dorosomatidae,Clupeiformes,Teleostei,1,False,20
+Monodactylus argenteus,"(Linnaeus, 1758)",218695,Monodactylidae,Eupercaria incertae sedis1,Teleostei,1,False,20
+Parupeneus indicus,"(Shaw, 1803)",218658,Mullidae,Mulliformes,Teleostei,1,False,20
+Platycephalus indicus,"(Linnaeus, 1758)",127234,Platycephalidae,Perciformes,Teleostei,1,False,20
+Pomadasys kaakan,"(Cuvier, 1830)",218566,Haemulidae,Eupercaria incertae sedis1,Teleostei,1,False,20
+Acanthurus mata,"(Cuvier, 1829)",219651,Acanthuridae,Acanthuriformes,Teleostei,1,False,19
+Arothron stellatus,"(Anonymous, 1798)",219928,Tetraodontidae,Tetraodontiformes,Teleostei,1,False,19
+Cynoglossus puncticeps,"(Richardson, 1846)",274220,Cynoglossidae,Pleuronectiformes,Teleostei,1,False,19
+Deveximentum insidiator,"(Bloch, 1787)",1526390,Leiognathidae,Gerreiformes,Teleostei,1,False,19
+Diagramma pictum,"(Thunberg, 1792)",218536,Haemulidae,Eupercaria incertae sedis1,Teleostei,1,False,19
+Gymnothorax favagineus,"Bloch & Schneider, 1801",217509,Muraenidae,Anguilliformes,Teleostei,1,False,19
+Gymnura poecilura,"(Shaw, 1804)",215611,Gymnuridae,Myliobatiformes,Elasmobranchii,1,False,19
+Opisthopterus tardoore,"(Cuvier, 1829)",281923,Pristigasteridae,Clupeiformes,Teleostei,1,False,19
+Pseudapocryptes elongatus,"(Cuvier, 1816)",282403,Oxudercidae,Gobiiformes,Teleostei,0,False,19
+Abalistes stellatus,"(Anonymous, 1798)",219873,Balistidae,Tetraodontiformes,Teleostei,1,False,18
+Antennarius hispidus,"(Bloch & Schneider, 1801)",217845,Antennariidae,Lophiiformes,Teleostei,1,False,18
+Atropus atropos,"(Bloch & Schneider, 1801)",279823,Carangidae,Carangiformes,Teleostei,1,False,18
+Centriscus scutatus,"Linnaeus, 1758",217970,Centriscidae,Syngnathiformes,Teleostei,1,False,18
+Eleutherochir opercularis,"(Valenciennes, 1837)",280637,Callionymidae,Callionymiformes,Teleostei,1,False,18
+Epinephelus undulosus,"(Quoy & Gaimard, 1824)",367207,Epinephelidae,Perciformes,Teleostei,1,False,18
+Lutjanus fulvus,"(Forster, 1801)",218475,Lutjanidae,Eupercaria incertae sedis1,Teleostei,1,False,18
+Muraenesox bagio,"(Hamilton, 1822)",220037,Muraenesocidae,Anguilliformes,Teleostei,1,False,18
+Upeneus tragula,"Richardson, 1846",218689,Mullidae,Mulliformes,Teleostei,1,False,18
+Brachirus orientalis,"(Bloch & Schneider, 1801)",279967,Soleidae,Pleuronectiformes,Teleostei,1,False,17
+Coryphaena hippurus,"Linnaeus, 1758",126846,Coryphaenidae,Carangiformes,Teleostei,1,False,17
+Echeneis naucrates,"Linnaeus, 1758",126848,Echeneidae,Carangiformes,Teleostei,1,False,17
+Lactoria cornuta,"(Linnaeus, 1758)",219904,Ostraciidae,Tetraodontiformes,Teleostei,1,False,17
+Oreochromis niloticus,"(Linnaeus, 1758)",293639,Cichlidae,Cichliformes,Teleostei,0,False,17
+Parachaeturichthys polynema,"(Bleeker, 1853)",219534,Gobiidae,Gobiiformes,Teleostei,1,False,17
+Siganus canaliculatus,"(Park, 1797)",219687,Siganidae,Eupercaria incertae sedis1,Teleostei,1,False,17
+Anabas testudineus,"(Bloch, 1792)",279597,Anabantidae,Anabantiformes,Teleostei,0,False,16
+Argyrops spinifer,"(Forsskål, 1775)",218590,Sparidae,Spariformes,Teleostei,1,False,16
+Chaetodon collare,"Bloch, 1787",273330,Chaetodontidae,Chaetodontiformes,Teleostei,1,False,16
+Daysciaena albida,"(Cuvier, 1830)",280496,Sciaenidae,Eupercaria incertae sedis1,Teleostei,1,False,16
+Heniochus acuminatus,"(Linnaeus, 1758)",218765,Chaetodontidae,Chaetodontiformes,Teleostei,1,False,16
+Ilisha melastoma,"(Bloch & Schneider, 1801)",281167,Pristigasteridae,Clupeiformes,Teleostei,1,False,16
+Istigobius ornatus,"(Rüppell, 1830)",219505,Gobiidae,Gobiiformes,Teleostei,1,False,16
+Mystus gulio,"(Hamilton, 1822)",281616,Bagridae,Siluriformes,Teleostei,0,False,16
+Planiliza subviridis,"(Valenciennes, 1836)",1043426,Mugilidae,Mugiliformes,Teleostei,1,False,16
+Platax teira,"(Forsskål, 1775)",218710,Ephippidae,Ephippiformes,Teleostei,1,False,16
+Psammoperca waigiensis,"(Cuvier, 1828)",282395,Latidae,Sphyraeniformes,Teleostei,1,False,16
+Rhinobatos lionotus,"Norman, 1926",271601,Rhinobatidae,Rhinopristiformes,Elasmobranchii,1,False,16
+Syngnathoides biaculeatus,"(Bloch, 1785)",218035,Syngnathidae,Syngnathiformes,Teleostei,1,False,16
+Aluterus monoceros,"(Linnaeus, 1758)",127407,Monacanthidae,Tetraodontiformes,Teleostei,1,False,15
+Carcharhinus sorrah,"(Valenciennes, 1839)",217339,Carcharhinidae,Carcharhiniformes,Elasmobranchii,1,False,15
+Choridactylus multibarbus,"Richardson, 1848",212573,Synanceiidae,Perciformes,Teleostei,1,False,15
+Epinephelus faveatus,"(Valenciennes, 1828)",218219,Epinephelidae,Perciformes,Teleostei,1,False,15
+Grammoplites scaber,"(Linnaeus, 1758)",278548,Platycephalidae,Perciformes,Teleostei,1,False,15
+Himantura uarnak,"(Gmelin, 1789)",105854,Dasyatidae,Myliobatiformes,Elasmobranchii,1,False,15
+Lutjanus malabaricus,"(Bloch & Schneider, 1801)",218481,Lutjanidae,Eupercaria incertae sedis1,Teleostei,1,False,15
+Lutjanus russellii,"(Bleeker, 1849)",218473,Lutjanidae,Eupercaria incertae sedis1,Teleostei,1,False,15
+Ostorhinchus fasciatus,"(White, 1790)",712656,Apogonidae,Apogoniformes,Teleostei,1,False,15
+Pomacanthus annularis,"(Bloch, 1787)",220004,Pomacanthidae,Chaetodontiformes,Teleostei,1,False,15
+Pseudorhombus malayanus,"Bleeker, 1865",277082,Paralichthyidae,Pleuronectiformes,Teleostei,1,False,15
+Triacanthus biaculeatus,"(Bloch, 1786)",283034,Triacanthidae,Tetraodontiformes,Teleostei,1,False,15
+Upeneus moluccensis,"(Bleeker, 1855)",126989,Mullidae,Mulliformes,Teleostei,1,False,15
+Uroconger lepturus,"(Richardson, 1845)",217556,Congridae,Anguilliformes,Teleostei,1,False,15
+Acentrogobius viridipunctatus,"(Valenciennes, 1837)",219369,Gobiidae,Gobiiformes,Teleostei,1,False,14
+Anacanthus barbatus,"Gray, 1830",279601,Monacanthidae,Tetraodontiformes,Teleostei,1,False,14
+Eubleekeria splendens,"(Cuvier, 1829)",398527,Leiognathidae,Gerreiformes,Teleostei,1,False,14
+Gazza minuta,"(Bloch, 1795)",218451,Leiognathidae,Gerreiformes,Teleostei,1,False,14
+Gymnothorax reticularis,"Bloch, 1795",217511,Muraenidae,Anguilliformes,Teleostei,1,False,14
+Johnius borneensis,"(Bleeker, 1851)",276100,Sciaenidae,Eupercaria incertae sedis1,Teleostei,1,False,14
+Johnius macropterus,"(Bleeker, 1853)",276116,Sciaenidae,Eupercaria incertae sedis1,Teleostei,1,False,14
+Neotrygon indica,"Pavan-Kumar, Kumar, Pitale, Shen & Borsa, 2018",1524223,Dasyatidae,Myliobatiformes,Elasmobranchii,1,False,14
+Pelates quadrilineatus,"(Bloch, 1790)",127077,Terapontidae,Centrarchiformes,Teleostei,1,False,14
+Filistriatus plebeius,"(Broussonet, 1782)",1836611,Polynemidae,Polynemiformes,Teleostei,1,False,14
+Thrissina vitrirostris,"(Gilchrist & Thompson, 1908)",1866587,Engraulidae,Clupeiformes,Teleostei,1,False,14
+Caranx tille,"Cuvier, 1833",218418,Carangidae,Carangiformes,Teleostei,1,False,13
+Gerres oyena,"(Forsskål, 1775)",218535,Gerreidae,Gerreiformes,Teleostei,1,False,13
+Hyporhamphus limbatus,"(Valenciennes, 1847)",272185,Hemiramphidae,Beloniformes,Teleostei,1,False,13
+Minous monodactylus,"(Bloch & Schneider, 1801)",215615,Synanceiidae,Perciformes,Teleostei,1,False,13
+Netuma thalassina,"(Rüppell, 1837)",281745,Ariidae,Siluriformes,Teleostei,1,False,13
+Sargocentron rubrum,"(Forsskål, 1775)",126400,Holocentridae,Holocentriformes,Teleostei,1,False,13
+Strongylura strongylura,"(van Hasselt, 1823)",275986,Belonidae,Beloniformes,Teleostei,1,False,13
+Trachyrhamphus serratus,"(Temminck & Schlegel, 1850)",278672,Syngnathidae,Syngnathiformes,Teleostei,1,False,13
+Alopias pelagicus,"Nakamura, 1935",220019,Alopiidae,Lamniformes,Elasmobranchii,1,False,12
+Anoxypristis cuspidata,"(Latham, 1794)",217374,Pristidae,Rhinopristiformes,Elasmobranchii,1,False,12
+Cephalopholis formosa,"(Shaw, 1812)",218190,Epinephelidae,Perciformes,Teleostei,1,False,12
+Epinephelus coeruleopunctatus,"(Bloch, 1790)",218247,Epinephelidae,Perciformes,Teleostei,1,False,12
+Eusphyra blochii,"(Cuvier, 1816)",280757,Sphyrnidae,Carcharhiniformes,Elasmobranchii,1,False,12
+Fowleria aurita,"(Valenciennes, 1831)",209401,Apogonidae,Apogoniformes,Teleostei,1,False,12
+Iniistius bimaculatus,"(Rüppell, 1829)",312550,Labridae,Labriformes,Teleostei,1,False,12
+Lethrinus ornatus,"Valenciennes, 1830",278636,Lethrinidae,Spariformes,Teleostei,1,False,12
+Oxyurichthys microlepis,"(Bleeker, 1849)",219528,Oxudercidae,Gobiiformes,Teleostei,1,False,12
+Pisodonophis boro,"(Hamilton, 1822)",217593,Ophichthidae,Anguilliformes,Teleostei,1,False,12
+Plotosus limbatus,"Valenciennes, 1840",217660,Plotosidae,Siluriformes,Teleostei,1,False,12
+Pterois miles,"(Bennett, 1828)",218077,Scorpaenidae,Perciformes,Teleostei,1,False,12
+Scolopsis curite,"Cuvier, 1815",1776060,Nemipteridae,Spariformes,Teleostei,1,False,12
+Setipinna taty,"(Valenciennes, 1848)",282768,Engraulidae,Clupeiformes,Teleostei,1,False,12
+Synchiropus lineolatus,"(Valenciennes, 1837)",273250,Callionymidae,Callionymiformes,Teleostei,1,False,12
+Trachicephalus uranoscopus,"(Bloch & Schneider, 1801)",283026,Synanceiidae,Perciformes,Teleostei,1,False,12
+Ambassis gymnocephalus,"(Lacepède, 1802)",220044,Ambassidae,Mugiliformes,Teleostei,1,False,11
+Carangoides praeustus,"(Anonymous [Bennett], 1830)",276244,Carangidae,Carangiformes,Teleostei,1,False,11
+Drepane longimana,"(Bloch & Schneider, 1801)",220047,Drepaneidae,Ephippiformes,Teleostei,1,False,11
+Ellochelon vaigiensis,"(Quoy & Gaimard, 1825)",218878,Mugilidae,Mugiliformes,Teleostei,1,False,11
+Epinephelus bleekeri,"(Vaillant, 1878)",273838,Epinephelidae,Perciformes,Teleostei,1,False,11
+Fistularia petimba,"Lacepède, 1803",159439,Fistulariidae,Syngnathiformes,Teleostei,1,False,11
+Gobiopsis quinquecincta,"(Smith, 1931)",277790,Gobiidae,Gobiiformes,Teleostei,1,False,11
+Heteropneustes fossilis,"(Bloch, 1794)",281072,Heteropneustidae,Siluriformes,Teleostei,0,False,11
+Hilsa kelee,"(Cuvier, 1829)",212278,Dorosomatidae,Clupeiformes,Teleostei,1,False,11
+Lutjanus sebae,"(Cuvier, 1816)",218499,Lutjanidae,Eupercaria incertae sedis1,Teleostei,1,False,11
+Netuma bilineata,"(Valenciennes, 1840)",281743,Ariidae,Siluriformes,Teleostei,1,False,11
+Planiliza macrolepis,"(Smith, 1846)",1043424,Mugilidae,Mugiliformes,Teleostei,1,False,11
+Protonibea diacanthus,"(Lacepède, 1802)",282382,Sciaenidae,Eupercaria incertae sedis1,Teleostei,1,False,11
+Scarus ghobban,"Forsskål, 1775",219127,Labridae,Labriformes,Teleostei,1,False,11
+Yongeichthys criniger,"(Valenciennes, 1837)",278114,Gobiidae,Gobiiformes,Teleostei,1,False,11
+Arothron reticularis,"(Bloch & Schneider, 1801)",219932,Tetraodontidae,Tetraodontiformes,Teleostei,1,False,10
+Platycaranx chrysophrys,"(Cuvier, 1833)",1802006,Carangidae,Carangiformes,Teleostei,1,False,10
+Gymnothorax undulatus,"(Lacepède, 1803)",217508,Muraenidae,Anguilliformes,Teleostei,1,False,10
+Johnius carutta,"Bloch, 1793",276103,Sciaenidae,Eupercaria incertae sedis1,Teleostei,1,False,10
+Narcine brunnea,"Annandale, 1909",275388,Narcinidae,Torpediniformes,Elasmobranchii,1,False,10
+Opistognathus rosenbergii,"Bleeker, 1856",276475,Opistognathidae,Ovalentaria incertae sedis,Teleostei,1,False,10
+Ostorhinchus endekataenia,"(Bleeker, 1852)",319877,Apogonidae,Apogoniformes,Teleostei,1,False,10
+Ostorhinchus norfolcensis,"(Ogilby, 1888)",1019769,Apogonidae,Apogoniformes,Teleostei,1,False,10
+Pseudogobius melanosticta,"(Day, 1876)",1605300,Oxudercidae,Gobiiformes,Teleostei,1,False,10
+Pseudotriacanthus strigilifer,"(Cantor, 1849)",282479,Triacanthidae,Tetraodontiformes,Teleostei,1,False,10
+Rhabdosargus sarba,"(Forsskål, 1775)",218621,Sparidae,Spariformes,Teleostei,1,False,10
+Scomberoides tol,"(Cuvier, 1832)",218433,Carangidae,Carangiformes,Teleostei,1,False,10
+Trachinotus baillonii,"(Lacepède, 1801)",218440,Carangidae,Carangiformes,Teleostei,1,False,10
+Trypauchen vagina,"(Bloch & Schneider, 1801)",219593,Oxudercidae,Gobiiformes,Teleostei,1,False,10
+Xiphias gladius,"Linnaeus, 1758",127094,Xiphiidae,Carangiformes,Teleostei,1,False,10
+Zebrias quagga,"(Kaup, 1858)",219838,Soleidae,Pleuronectiformes,Teleostei,1,False,10
+Ambassis vachellii,"Richardson, 1846",277740,Ambassidae,Mugiliformes,Teleostei,1,False,9
+Anguilla bicolor,"McClelland, 1844",217455,Anguillidae,Anguilliformes,Teleostei,1,False,9
+Apistus carinatus,"(Bloch & Schneider, 1801)",221440,Apistidae,Perciformes,Teleostei,1,False,9
+Ariomma indica,"(Day, 1871)",219752,Ariommatidae,Scombriformes,Teleostei,1,False,9
+Carcharhinus hemiodon,"(Müller & Henle, 1839)",271322,Carcharhinidae,Carcharhiniformes,Elasmobranchii,1,False,9
+Diploprion bifasciatus,"Cuvier, 1828",401375,Liopropomatidae,Perciformes,Teleostei,1,False,9
+Epinephelus areolatus,"(Forsskål, 1775)",218204,Epinephelidae,Perciformes,Teleostei,1,False,9
+Epinephelus chlorostigma,"(Valenciennes, 1828)",218199,Epinephelidae,Perciformes,Teleostei,1,False,9
+Favonigobius reichei,"(Bleeker, 1854)",280777,Gobiidae,Gobiiformes,Teleostei,1,False,9
+Gerres erythrourus,"(Bloch, 1791)",218533,Gerreidae,Gerreiformes,Teleostei,1,False,9
+Glaucostegus obtusus,"(Müller & Henle, 1841)",1022265,Glaucostegidae,Rhinopristiformes,Elasmobranchii,1,False,9
+Gymnothorax pseudothyrsoideus,"(Bleeker, 1853)",271878,Muraenidae,Anguilliformes,Teleostei,1,False,9
+Halichoeres nigrescens,"(Bloch & Schneider, 1801)",218995,Labridae,Labriformes,Teleostei,1,False,9
+Ilisha elongata,"(Anonymous [Bennett], 1830)",281160,Pristigasteridae,Clupeiformes,Teleostei,1,False,9
+Karalla daura,"(Cuvier, 1829)",713338,Leiognathidae,Gerreiformes,Teleostei,1,False,9
+Kathala axillaris,"(Cuvier, 1830)",281216,Sciaenidae,Eupercaria incertae sedis1,Teleostei,1,False,9
+Lagocephalus inermis,"(Temminck & Schlegel, 1850)",219955,Tetraodontidae,Tetraodontiformes,Teleostei,1,False,9
+Lutjanus erythropterus,"Bloch, 1790",276534,Lutjanidae,Eupercaria incertae sedis1,Teleostei,1,False,9
+Mene maculata,"(Bloch & Schneider, 1801)",218450,Menidae,Carangiformes,Teleostei,1,False,9
+Nandus nandus,"(Hamilton, 1822)",281633,Nandidae,Anabantiformes,Teleostei,0,False,9
+Osteomugil cunnesius,"(Valenciennes, 1836)",1042879,Mugilidae,Mugiliformes,Teleostei,1,False,9
+Plectorhinchus vittatus,"(Linnaeus, 1758)",218545,Haemulidae,Eupercaria incertae sedis1,Teleostei,1,False,9
+Pomadasys argenteus,"(Forsskål, 1775)",218570,Haemulidae,Eupercaria incertae sedis1,Teleostei,1,False,9
+Ratabulus tuberculatus,"(Cuvier, 1829)",1803738,Platycephalidae,Perciformes,Teleostei,1,False,9
+Insidiator macracanthus,"(Bleeker, 1869)",1871571,Platycephalidae,Perciformes,Teleostei,1,False,9
+Synaptura commersonnii,"(Lacepède, 1802)",274315,Soleidae,Pleuronectiformes,Teleostei,1,False,9
+Telatrygon zugei,"(Müller & Henle, 1841)",1013687,Dasyatidae,Myliobatiformes,Elasmobranchii,1,False,9
+Uranoscopus marmoratus,"Cuvier, 1829",274042,Uranoscopidae,Uranoscopiformes,Teleostei,1,False,9
+Ablennes hians,"(Valenciennes, 1846)",159246,Belonidae,Beloniformes,Teleostei,1,False,8
+Abudefduf bengalensis,"(Bloch, 1787)",212885,Pomacentridae,Ovalentaria incertae sedis,Teleostei,1,False,8
+Acanthocepola abbreviata,"(Valenciennes, 1835)",278762,Cepolidae,Priacanthiformes,Teleostei,1,False,8
+Yongeichthys nebulosus,"(Forsskål, 1775)",219605,Gobiidae,Gobiiformes,Teleostei,1,False,8
+Ambassis dussumieri,"Cuvier, 1828",220043,Ambassidae,Mugiliformes,Teleostei,1,False,8
+Atropus hedlandensis,"(Whitley, 1934)",1803657,Carangidae,Carangiformes,Teleostei,1,False,8
+Carcharhinus dussumieri,"(Müller & Henle, 1839)",217347,Carcharhinidae,Carcharhiniformes,Elasmobranchii,1,False,8
+Chaetodon octofasciatus,"Bloch, 1787",218746,Chaetodontidae,Chaetodontiformes,Teleostei,1,False,8
+Cirrhitichthys aureus,"(Temminck & Schlegel, 1842)",277544,Cirrhitidae,Centrarchiformes,Teleostei,1,False,8
+Cynoglossus semifasciatus,"Day, 1877",274224,Cynoglossidae,Pleuronectiformes,Teleostei,1,False,8
+Dactyloptena orientalis,"(Cuvier, 1829)",218158,Dactylopteridae,Dactylopteriformes,Teleostei,1,False,8
+Entomacrodus epalzeocheilos,"(Bleeker, 1859)",219283,Blenniidae,Blenniiformes,Teleostei,1,False,8
+Epinephelus merra,"Bloch, 1793",218228,Epinephelidae,Perciformes,Teleostei,1,False,8
+Eurypegasus draconis,"(Linnaeus, 1766)",218161,Pegasidae,Dactylopteriformes,Teleostei,1,False,8
+Gerres limbatus,"Cuvier, 1830",276959,Gerreidae,Gerreiformes,Teleostei,1,False,8
+Halichoeres binotopsis,"(Bleeker, 1849)",275751,Labridae,Labriformes,Teleostei,1,False,8
+Johnius amblycephalus,"(Bleeker, 1855)",218638,Sciaenidae,Eupercaria incertae sedis1,Teleostei,1,False,8
+Kurtus indicus,"Bloch, 1786",281237,Kurtidae,Apogoniformes,Teleostei,0,False,8
+Lobotes surinamensis,"(Bloch, 1790)",126973,Lobotidae,Lobotiformes,Teleostei,1,False,8
+Lutjanus quinquelineatus,"(Bloch, 1790)",218497,Lutjanidae,Eupercaria incertae sedis1,Teleostei,1,False,8
+Megalops cyprinoides,"(Broussonet, 1782)",212253,Megalopidae,Elopiformes,Teleostei,1,False,8
+Muraenichthys schultzei,"Bleeker, 1857",217574,Ophichthidae,Anguilliformes,Teleostei,1,False,8
+Narcine prodorsalis,"Bessednov, 1966",275397,Narcinidae,Torpediniformes,Elasmobranchii,1,False,8
+Nectamia fusca,"(Quoy & Gaimard, 1825)",398505,Apogonidae,Apogoniformes,Teleostei,1,False,8
+Oligolepis acutipennis,"(Valenciennes, 1837)",219521,Oxudercidae,Gobiiformes,Teleostei,1,False,8
+Pellona dayi,"Wongratana, 1983",277285,Pristigasteridae,Clupeiformes,Teleostei,1,False,8
+Platax orbicularis,"(Forsskål, 1775)",218711,Ephippidae,Ephippiformes,Teleostei,1,False,8
+Plotosus canius,"Hamilton, 1822",278694,Plotosidae,Siluriformes,Teleostei,1,False,8
+Pterois volitans,"(Linnaeus, 1758)",159559,Scorpaenidae,Perciformes,Teleostei,1,False,8
+Rhizoprionodon oligolinx,"Springer, 1964",217359,Carcharhinidae,Carcharhiniformes,Elasmobranchii,1,False,8
+Scolopsis bimaculata,"Rüppell, 1828",712733,Nemipteridae,Spariformes,Teleostei,1,False,8
+Synaptura albomaculata,"Kaup, 1858",274313,Soleidae,Pleuronectiformes,Teleostei,1,False,8
+Tenualosa toli,"(Valenciennes, 1847)",217454,Dorosomatidae,Clupeiformes,Teleostei,1,False,8
+Abudefduf vaigiensis,"(Quoy & Gaimard, 1825)",212879,Pomacentridae,Ovalentaria incertae sedis,Teleostei,1,False,7
+Acroteriobatus variegatus,"(Nair & Lal Mohan, 1973)",1012968,Rhinobatidae,Rhinopristiformes,Elasmobranchii,1,False,7
+Arius subrostratus,"Valenciennes, 1840",275585,Ariidae,Siluriformes,Teleostei,1,False,7
+Asterropteryx semipunctata,"Rüppell, 1830",277497,Gobiidae,Gobiiformes,Teleostei,1,False,7
+Callogobius maculipinnis,"(Fowler, 1918)",219408,Gobiidae,Gobiiformes,Teleostei,1,False,7
+Cheilinus chlorourus,"(Bloch, 1791)",218941,Labridae,Labriformes,Teleostei,1,False,7
+Cynoglossus macrolepidotus,"(Bleeker, 1851)",274209,Cynoglossidae,Pleuronectiformes,Teleostei,1,False,7
+Deveximentum ruconius,"(Hamilton, 1822)",1805566,Leiognathidae,Gerreiformes,Teleostei,1,False,7
+Dichotomyctere fluviatilis,"(Hamilton, 1822)",1013871,Tetraodontidae,Tetraodontiformes,Teleostei,0,False,7
+Encrasicholina heteroloba,"(Rüppell, 1837)",219980,Engraulidae,Clupeiformes,Teleostei,1,False,7
+Jaydia poeciloptera,"(Cuvier, 1828)",1059799,Apogonidae,Apogoniformes,Teleostei,1,False,7
+Pellona ditchela,"Valenciennes, 1847",212279,Pristigasteridae,Clupeiformes,Teleostei,1,False,7
+Plectorhinchus gibbosus,"(Lacepède, 1802)",218539,Haemulidae,Eupercaria incertae sedis1,Teleostei,1,False,7
+Plectorhinchus schotaf,"(Forsskål, 1775)",218551,Haemulidae,Eupercaria incertae sedis1,Teleostei,1,False,7
+Pomacanthus semicirculatus,"(Cuvier, 1831)",220003,Pomacanthidae,Chaetodontiformes,Teleostei,1,False,7
+Pomacentrus tripunctatus,"Cuvier, 1830",212968,Pomacentridae,Ovalentaria incertae sedis,Teleostei,1,False,7
+Psammogobius biocellatus,"(Valenciennes, 1837)",279206,Gobiidae,Gobiiformes,Teleostei,1,False,7
+Pseudorhombus elevatus,"Ogilby, 1912",220052,Paralichthyidae,Pleuronectiformes,Teleostei,1,False,7
+Rhina ancylostomus,"Bloch & Schneider, 1801",148846,Rhinidae,Rhinopristiformes,Elasmobranchii,1,False,7
+Sarda orientalis,"(Temminck & Schlegel, 1844)",219713,Scombridae,Scombriformes,Teleostei,1,False,7
+Scomberoides tala,"(Cuvier, 1832)",277037,Carangidae,Carangiformes,Teleostei,1,False,7
+Thryssa cultella,"(Hata & Motomura, 2019)",1495487,Engraulidae,Clupeiformes,Teleostei,1,False,7
+Trachinotus blochii,"(Lacepède, 1801)",151169,Carangidae,Carangiformes,Teleostei,1,False,7
+Trachinotus mookalee,"Cuvier, 1832",273295,Carangidae,Carangiformes,Teleostei,1,False,7
+Zebrasoma velifer,"(Bloch, 1795)",712902,Acanthuridae,Acanthuriformes,Teleostei,1,False,7
+Abudefduf saxatilis,"(Linnaeus, 1758)",159288,Pomacentridae,Ovalentaria incertae sedis,Teleostei,1,False,6
+Acanthopagrus berda,"(Forsskål, 1775)",218588,Sparidae,Spariformes,Teleostei,1,False,6
+Acanthostracion quadricornis,"(Linnaeus, 1758)",158920,Ostraciidae,Tetraodontiformes,Teleostei,1,False,6
+Acentrogobius ennorensis,"Menon & Rema Devi, 1980",278779,Gobiidae,Gobiiformes,Teleostei,1,False,6
+Acentrogobius janthinopterus,"(Bleeker, 1853)",278782,Gobiidae,Gobiiformes,Teleostei,1,False,6
+Aetobatus flagellum,"(Bloch & Schneider, 1801)",278241,Aetobatidae,Myliobatiformes,Elasmobranchii,1,False,6
+Aetomylaeus maculatus,"(Gray, 1834)",217428,Myliobatidae,Myliobatiformes,Elasmobranchii,1,False,6
+Ambassis ambassis,"(Lacepède, 1802)",277730,Ambassidae,Mugiliformes,Teleostei,1,False,6
+Anguilla marmorata,"Quoy & Gaimard, 1824",217457,Anguillidae,Anguilliformes,Teleostei,1,False,6
+Anodontostoma chacunda,"(Hamilton, 1822)",279626,Dorosomatidae,Clupeiformes,Teleostei,1,False,6
+Apolemichthys xanthurus,"(Bennett, 1833)",211789,Pomacanthidae,Chaetodontiformes,Teleostei,1,False,6
+Aprion virescens,"Valenciennes, 1830",212546,Lutjanidae,Eupercaria incertae sedis1,Teleostei,1,False,6
+Arius arius,"(Hamilton, 1822)",275569,Ariidae,Siluriformes,Teleostei,1,False,6
+Aulostomus chinensis,"(Linnaeus, 1766)",217964,Aulostomidae,Syngnathiformes,Teleostei,1,False,6
+Brachypterois serrulata,"(Richardson, 1846)",279987,Scorpaenidae,Perciformes,Teleostei,1,False,6
+Canthidermis maculata,"(Bloch, 1786)",127398,Balistidae,Tetraodontiformes,Teleostei,1,False,6
+Canthigaster petersii,"(Bianconi, 1854)",990515,Tetraodontidae,Tetraodontiformes,Teleostei,1,False,6
+Chaetodon decussatus,"Cuvier, 1829",273333,Chaetodontidae,Chaetodontiformes,Teleostei,1,False,6
+Chelmon rostratus,"(Linnaeus, 1758)",218758,Chaetodontidae,Chaetodontiformes,Teleostei,1,False,6
+Chiloscyllium griseum,"Müller & Henle, 1838",277829,Hemiscylliidae,Orectolobiformes,Elasmobranchii,1,False,6
+Chirocentrus nudus,"Swainson, 1839",212258,Chirocentridae,Clupeiformes,Teleostei,1,False,6
+Moolgarda tade,"(Fabricius, 1775)",1919411,Mugilidae,Mugiliformes,Teleostei,1,False,6
+Cymolutes lecluse,"(Quoy & Gaimard, 1824)",218968,Labridae,Labriformes,Teleostei,1,False,6
+Echidna delicatula,"(Kaup, 1856)",278677,Muraenidae,Anguilliformes,Teleostei,1,False,6
+Elagatis bipinnulata,"(Quoy & Gaimard, 1825)",126809,Carangidae,Carangiformes,Teleostei,1,False,6
+Elops machnata,"(Forsskål, 1775)",212252,Elopidae,Elopiformes,Teleostei,1,False,6
+Epinephelus longispinis,"(Kner, 1864)",218221,Epinephelidae,Perciformes,Teleostei,1,False,6
+Euleptorhamphus viridis,"(van Hasselt, 1823)",220012,Hemiramphidae,Beloniformes,Teleostei,1,False,6
+Galeocerdo cuvier,"(Péron & Lesueur, 1822)",105799,Galeocerdonidae,Carcharhiniformes,Elasmobranchii,1,False,6
+Halieutaea indica,"Annandale & Jenkins, 1910",279063,Ogcocephalidae,Lophiiformes,Teleostei,1,False,6
+Hippocampus trimaculatus,"Leach, 1814",212232,Syngnathidae,Syngnathiformes,Teleostei,1,False,6
+Jaydia truncata,"(Bleeker, 1855)",713309,Apogonidae,Apogoniformes,Teleostei,1,False,6
+Lethrinus crocineus,"Smith, 1959",212082,Lethrinidae,Spariformes,Teleostei,1,False,6
+Lethrinus microdon,"Valenciennes, 1830",212071,Lethrinidae,Spariformes,Teleostei,1,False,6
+Lutjanus kasmira,"(Forsskål, 1775)",218482,Lutjanidae,Eupercaria incertae sedis1,Teleostei,1,False,6
+Lutjanus lemniscatus,"(Valenciennes, 1828)",218485,Lutjanidae,Eupercaria incertae sedis1,Teleostei,1,False,6
+Mulloidichthys vanicolensis,"(Valenciennes, 1831)",218648,Mullidae,Mulliformes,Teleostei,1,False,6
+Nemipterus bipunctatus,"(Valenciennes, 1830)",218517,Nemipteridae,Spariformes,Teleostei,1,False,6
+Oligolepis formosanus,"(Nichols, 1958)",1524876,Oxudercidae,Gobiiformes,Teleostei,1,False,6
+Ophichthus apicalis,"(Anonymous [Bennett], 1830)",217588,Ophichthidae,Anguilliformes,Teleostei,1,False,6
+Ophichthus macrochir,"(Bleeker, 1853)",271963,Ophichthidae,Anguilliformes,Teleostei,1,False,6
+Opistognathus nigromarginatus,"Rüppell, 1830",219136,Opistognathidae,Ovalentaria incertae sedis,Teleostei,1,False,6
+Parapocryptes rictuosus,"(Valenciennes, 1837)",282100,Oxudercidae,Gobiiformes,Teleostei,1,False,6
+Parupeneus heptacantha,"(Lacepède, 1802)",1841078,Mullidae,Mulliformes,Teleostei,1,False,6
+Pentaprion longimanus,"(Cantor, 1849)",282213,Gerreidae,Gerreiformes,Teleostei,1,False,6
+Periophthalmus barbarus,"(Linnaeus, 1766)",277973,Oxudercidae,Gobiiformes,Teleostei,1,False,6
+Perulibatrachus aquilonarius,"Greenfield, 2005",389259,Batrachoididae,Batrachoidiformes,Teleostei,1,False,6
+Pisodonophis cancrivorus,"(Richardson, 1848)",217594,Ophichthidae,Anguilliformes,Teleostei,1,False,6
+Pomadasys guoraca,"(Cuvier, 1829)",218567,Haemulidae,Eupercaria incertae sedis1,Teleostei,1,False,6
+Pseudorhombus javanicus,"(Bleeker, 1853)",277079,Paralichthyidae,Pleuronectiformes,Teleostei,1,False,6
+Puntius sophore,"(Hamilton, 1822)",282518,Cyprinidae,Cypriniformes,Teleostei,0,False,6
+Rhynchorhamphus georgii,"(Valenciennes, 1847)",220015,Hemiramphidae,Beloniformes,Teleostei,1,False,6
+Rhynchorhamphus malabaricus,"Collette, 1976",278260,Hemiramphidae,Beloniformes,Teleostei,1,False,6
+Richardsonichthys leucogaster,"(Richardson, 1848)",215623,Tetrarogidae,Perciformes,Teleostei,1,False,6
+Sardinella jussieu,"(Lacepède, 1803)",272272,Dorosomatidae,Clupeiformes,Teleostei,1,False,6
+Scartelaos histophorus,"(Valenciennes, 1837)",282671,Oxudercidae,Gobiiformes,Teleostei,1,False,6
+Scarus ferrugineus,"Forsskål, 1775",219121,Labridae,Labriformes,Teleostei,1,False,6
+Seriolina nigrofasciata,"(Rüppell, 1829)",218438,Carangidae,Carangiformes,Teleostei,1,False,6
+Siganus lineatus,"(Valenciennes, 1835)",273916,Siganidae,Eupercaria incertae sedis1,Teleostei,1,False,6
+Sirembo jerdoni,"(Day, 1888)",282811,Ophidiidae,Ophidiiformes,Teleostei,1,False,6
+Sphyrna zygaena,"(Linnaeus, 1758)",105819,Sphyrnidae,Carcharhiniformes,Elasmobranchii,1,False,6
+Stethojulis trilineata,"(Bloch & Schneider, 1801)",219057,Labridae,Labriformes,Teleostei,1,False,6
+Stolephorus insularis,"Hardenberg, 1933",212284,Engraulidae,Clupeiformes,Teleostei,1,False,6
+Strongylura leiurus,"(Bleeker, 1850)",1841083,Belonidae,Beloniformes,Teleostei,1,False,6
+Thryssa purava,"(Hamilton, 1822)",275561,Engraulidae,Clupeiformes,Teleostei,1,False,6
+Torpedo sinuspersici,"Olfers, 1831",217380,Torpedinidae,Torpediniformes,Elasmobranchii,1,False,6
+Trachinotus botla,"(Shaw, 1803)",218442,Carangidae,Carangiformes,Teleostei,1,False,6
+Uranoscopus archionema,"Regan, 1921",219168,Uranoscopidae,Uranoscopiformes,Teleostei,1,False,6
+Xenentodon cancila,"(Hamilton, 1822)",283170,Belonidae,Beloniformes,Teleostei,0,False,6
+Acanthocepola indica,"(Day, 1888)",218873,Cepolidae,Priacanthiformes,Teleostei,1,False,5
+Acanthurus triostegus,"(Linnaeus, 1758)",219630,Acanthuridae,Acanthuriformes,Teleostei,1,False,5
+Acanthurus xanthopterus,"Valenciennes, 1835",219634,Acanthuridae,Acanthuriformes,Teleostei,1,False,5
+Aluterus scriptus,"(Osbeck, 1765)",159491,Monacanthidae,Tetraodontiformes,Teleostei,1,False,5
+Amblygobius semicinctus,"(Bennett, 1833)",219376,Gobiidae,Gobiiformes,Teleostei,1,False,5
+Amoya madraspatensis,"(Day, 1868)",277906,Gobiidae,Gobiiformes,Teleostei,1,False,5
+Anguilla bengalensis,"(Gray, 1831)",217456,Anguillidae,Anguilliformes,Teleostei,1,False,5
+Antennarius indicus,"Schultz, 1964",217841,Antennariidae,Lophiiformes,Teleostei,1,False,5
+Apogonichthyoides nigripinnis,"(Cuvier, 1828)",209390,Apogonidae,Apogoniformes,Teleostei,1,False,5
+Balistoides viridescens,"(Bloch & Schneider, 1801)",219875,Balistidae,Tetraodontiformes,Teleostei,1,False,5
+Carcharhinus melanopterus,"(Quoy & Gaimard, 1824)",105795,Carcharhinidae,Carcharhiniformes,Elasmobranchii,1,False,5
+Chaetodon vagabundus,"Linnaeus, 1758",218754,Chaetodontidae,Chaetodontiformes,Teleostei,1,False,5
+Cynoglossus dispar,"Day, 1877",274199,Cynoglossidae,Pleuronectiformes,Teleostei,1,False,5
+Drombus globiceps,"(Hora, 1923)",278095,Gobiidae,Gobiiformes,Teleostei,1,False,5
+Eleotris fusca,"(Forster, 1801)",219356,Eleotridae,Gobiiformes,Teleostei,1,False,5
+Epinephelus diacanthus,"(Valenciennes, 1828)",218236,Epinephelidae,Perciformes,Teleostei,1,False,5
+Epinephelus maculatus,"(Bloch, 1790)",273860,Epinephelidae,Perciformes,Teleostei,1,False,5
+Epinephelus radiatus,"(Day, 1868)",218222,Epinephelidae,Perciformes,Teleostei,1,False,5
+Equulites elongatus,"(Günther, 1874)",398517,Leiognathidae,Gerreiformes,Teleostei,1,False,5
+Gobiopsis woodsi,"Lachner & McKinney, 1978",277792,Gobiidae,Gobiiformes,Teleostei,1,False,5
+Gymnothorax flavimarginatus,"(Rüppell, 1830)",217495,Muraenidae,Anguilliformes,Teleostei,1,False,5
+Hippichthys spicifer,"(Rüppell, 1838)",218016,Syngnathidae,Syngnathiformes,Teleostei,1,False,5
+Iniistius cyanifrons,"(Valenciennes, 1840)",712760,Labridae,Labriformes,Teleostei,1,False,5
+Istiblennius dussumieri,"(Valenciennes, 1836)",219303,Blenniidae,Blenniiformes,Teleostei,1,False,5
+Istiompax indica,"(Cuvier, 1832)",712905,Istiophoridae,Carangiformes,Teleostei,1,False,5
+Johnius elongatus,"Lal Mohan, 1976",398547,Sciaenidae,Eupercaria incertae sedis1,Teleostei,1,False,5
+Kajikia audax,"(Philippi, 1887)",712907,Istiophoridae,Carangiformes,Teleostei,1,False,5
+Lagocephalus sceleratus,"(Gmelin, 1789)",219954,Tetraodontidae,Tetraodontiformes,Teleostei,1,False,5
+Leiognathus brevirostris,"(Valenciennes, 1835)",273618,Leiognathidae,Gerreiformes,Teleostei,1,False,5
+Lutjanus monostigma,"(Cuvier, 1828)",218474,Lutjanidae,Eupercaria incertae sedis1,Teleostei,1,False,5
+Mystus vittatus,"(Bloch, 1794)",281620,Bagridae,Siluriformes,Teleostei,0,False,5
+Oryzias melastigma,"(McClelland, 1839)",315132,Adrianichthyidae,Beloniformes,Teleostei,0,False,5
+Ostorhinchus aureus,"(Lacepède, 1802)",712648,Apogonidae,Apogoniformes,Teleostei,1,False,5
+Paramonacanthus choirocephalus,"(Bleeker, 1851)",278918,Monacanthidae,Tetraodontiformes,Teleostei,1,False,5
+Parapercis maculata,"(Bloch & Schneider, 1801)",219149,Pinguipedidae,Uranoscopiformes,Teleostei,1,False,5
+Parascolopsis eriomma,"(Jordan & Richardson, 1909)",214690,Nemipteridae,Spariformes,Teleostei,1,False,5
+Pennahia aneus,"(Bloch, 1793)",1577346,Sciaenidae,Eupercaria incertae sedis1,Teleostei,1,False,5
+Periophthalmus novemradiatus,"(Hamilton, 1822)",277979,Oxudercidae,Gobiiformes,Teleostei,1,False,5
+Petroscirtes mitratus,"Rüppell, 1830",219329,Blenniidae,Blenniiformes,Teleostei,1,False,5
+Plectorhinchus albovittatus,"(Rüppell, 1838)",218548,Haemulidae,Eupercaria incertae sedis1,Teleostei,1,False,5
+Pomacanthus imperator,"(Bloch, 1787)",220001,Pomacanthidae,Chaetodontiformes,Teleostei,1,False,5
+Pteropterus mombasae,"Smith, 1957",313250,Scorpaenidae,Perciformes,Teleostei,1,False,5
+Scorpaenopsis venosa,"(Cuvier, 1829)",218106,Scorpaenidae,Perciformes,Teleostei,1,False,5
+Solea indica,"Günther, 1862",558777,Soleidae,Pleuronectiformes,Teleostei,1,False,5
+Sphyraena barracuda,"(Edwards, 1771)",345843,Sphyraenidae,Sphyraeniformes,Teleostei,1,False,5
+Sphyraena pinguis,"Günther, 1874",273985,Sphyraenidae,Sphyraeniformes,Teleostei,1,False,5
+Sphyraena putnamae,"Jordan & Seale, 1905",212050,Sphyraenidae,Sphyraeniformes,Teleostei,1,False,5
+Synchiropus orientalis,"(Bloch & Schneider, 1801)",273255,Callionymidae,Callionymiformes,Teleostei,1,False,5
+Synodus indicus,"(Day, 1873)",217669,Synodontidae,Aulopiformes,Teleostei,1,False,5
+Thalassoma lunare,"(Linnaeus, 1758)",212209,Labridae,Labriformes,Teleostei,1,False,5
+Thryssa dussumieri,"(Valenciennes, 1848)",275553,Engraulidae,Clupeiformes,Teleostei,1,False,5
+Uranoscopus guttatus,"Cuvier, 1829",274039,Uranoscopidae,Uranoscopiformes,Teleostei,1,False,5
+Wallago attu,"(Bloch & Schneider, 1801)",283161,Siluridae,Siluriformes,Teleostei,0,False,5
+Xiphasia setifer,"Swainson, 1839",219345,Blenniidae,Blenniiformes,Teleostei,1,False,5
+Abudefduf sordidus,"(Forsskål, 1775)",212888,Pomacentridae,Ovalentaria incertae sedis,Teleostei,1,False,4
+Acentrogobius griseus,"(Day, 1876)",278781,Gobiidae,Gobiiformes,Teleostei,1,False,4
+Apogon coccineus,"Rüppell, 1838",209326,Apogonidae,Apogoniformes,Teleostei,1,False,4
+Apogonichthyoides uninotatus,"(Smith & Radcliffe, 1912)",209389,Apogonidae,Apogoniformes,Teleostei,1,False,4
+Arothron manilensis,"(Marion de Procé, 1822)",275384,Tetraodontidae,Tetraodontiformes,Teleostei,1,False,4
+Arothron nigropunctatus,"(Bloch & Schneider, 1801)",219921,Tetraodontidae,Tetraodontiformes,Teleostei,1,False,4
+Aurigequula fasciata,"(Lacepède, 1803)",1019864,Leiognathidae,Gerreiformes,Teleostei,1,False,4
+Bregmaceros mcclellandi,"Thompson, 1840",217740,Bregmacerotidae,Gadiformes,Teleostei,1,False,4
+Caesio cuning,"(Bloch, 1791)",278536,Caesionidae,Eupercaria incertae sedis1,Teleostei,1,False,4
+Canthigaster solandri,"(Richardson, 1845)",219945,Tetraodontidae,Tetraodontiformes,Teleostei,1,False,4
+Carcharhinus brevipinna,"(Müller & Henle, 1839)",105788,Carcharhinidae,Carcharhiniformes,Elasmobranchii,1,False,4
+Chaetodon auriga,"Forsskål, 1775",218730,Chaetodontidae,Chaetodontiformes,Teleostei,1,False,4
+Cheilopogon atrisignis,"(Jenkins, 1903)",217863,Exocoetidae,Beloniformes,Teleostei,1,False,4
+Cheilopogon spilopterus,"(Valenciennes, 1847)",272164,Exocoetidae,Beloniformes,Teleostei,1,False,4
+Colletteichthys flavipinnis,"Greenfield, Bineesh & Akhilesh, 2012",712494,Batrachoididae,Batrachoidiformes,Teleostei,1,False,4
+Moolgarda seheli,"(Fabricius, 1775)",309766,Mugilidae,Mugiliformes,Teleostei,1,False,4
+Cynoglossus bilineatus,"(Lacepède, 1802)",219846,Cynoglossidae,Pleuronectiformes,Teleostei,1,False,4
+Cynoglossus monopus,"(Bleeker, 1849)",274215,Cynoglossidae,Pleuronectiformes,Teleostei,1,False,4
+Dascyllus aruanus,"(Linnaeus, 1758)",212843,Pomacentridae,Ovalentaria incertae sedis,Teleostei,1,False,4
+Dendrophysa russelii,"(Cuvier, 1829)",280499,Sciaenidae,Eupercaria incertae sedis1,Teleostei,1,False,4
+Echidna nebulosa,"(Ahl, 1789)",217469,Muraenidae,Anguilliformes,Teleostei,1,False,4
+Epinephelus flavocaeruleus,"(Lacepède, 1802)",218203,Epinephelidae,Perciformes,Teleostei,1,False,4
+Epinephelus polyphekadion,"(Bleeker, 1849)",218197,Epinephelidae,Perciformes,Teleostei,1,False,4
+Gerres subfasciatus,"Cuvier, 1830",276969,Gerreidae,Gerreiformes,Teleostei,1,False,4
+Gymnothorax meleagris,"(Shaw, 1795)",217503,Muraenidae,Anguilliformes,Teleostei,1,False,4
+Gymnothorax pictus,"(Ahl, 1789)",217491,Muraenidae,Anguilliformes,Teleostei,1,False,4
+Gymnura micrura,"(Bloch & Schneider, 1801)",158529,Gymnuridae,Myliobatiformes,Elasmobranchii,1,False,4
+Halichoeres zeylonicus,"(Bennett, 1833)",218979,Labridae,Labriformes,Teleostei,1,False,4
+Heteromycteris oculus,"(Alcock, 1889)",278105,Soleidae,Pleuronectiformes,Teleostei,1,False,4
+Iago omanensis,"(Norman, 1939)",220021,Triakidae,Carcharhiniformes,Elasmobranchii,1,False,4
+Ilisha megaloptera,"(Swainson, 1839)",281166,Pristigasteridae,Clupeiformes,Teleostei,1,False,4
+Lagocephalus guentheri,"Miranda Ribeiro, 1915",219956,Tetraodontidae,Tetraodontiformes,Teleostei,1,False,4
+Lethrinus olivaceus,"Valenciennes, 1830",212069,Lethrinidae,Spariformes,Teleostei,1,False,4
+Lutjanus decussatus,"(Cuvier, 1828)",276530,Lutjanidae,Eupercaria incertae sedis1,Teleostei,1,False,4
+Lutjanus indicus,"Allen, White & Erdmann, 2013",835109,Lutjanidae,Eupercaria incertae sedis1,Teleostei,1,False,4
+Macrognathus aculeatus,"(Bloch, 1786)",281479,Mastacembelidae,Synbranchiformes,Teleostei,0,False,4
+Mastacembelus armatus,"(Lacepède, 1800)",281527,Mastacembelidae,Synbranchiformes,Teleostei,0,False,4
+Mugil curema,"Valenciennes, 1836",159416,Mugilidae,Mugiliformes,Teleostei,1,False,4
+Mystus keletius,"(Valenciennes, 1840)",1022385,Bagridae,Siluriformes,Teleostei,0,False,4
+Naso brachycentron,"(Valenciennes, 1835)",219664,Acanthuridae,Acanthuriformes,Teleostei,1,False,4
+Nectamia savayensis,"(Günther, 1872)",398508,Apogonidae,Apogoniformes,Teleostei,1,False,4
+Kyataphisa caelata,"(Valenciennes, 1840)",1909216,Ariidae,Siluriformes,Teleostei,1,False,4
+Neotrygon kuhlii,"(Müller & Henle, 1841)",398330,Dasyatidae,Myliobatiformes,Elasmobranchii,1,False,4
+Nuchequula blochii,"(Valenciennes, 1835)",398529,Leiognathidae,Gerreiformes,Teleostei,1,False,4
+Nuchequula gerreoides,"(Bleeker, 1851)",398531,Leiognathidae,Gerreiformes,Teleostei,1,False,4
+Parexocoetus brachypterus,"(Richardson, 1846)",217872,Exocoetidae,Beloniformes,Teleostei,1,False,4
+Parexocoetus mento,"(Valenciennes, 1847)",126388,Exocoetidae,Beloniformes,Teleostei,1,False,4
+Pennahia ovata,"Sasaki, 1996",282198,Sciaenidae,Eupercaria incertae sedis1,Teleostei,1,False,4
+Petroscirtes breviceps,"(Valenciennes, 1836)",219331,Blenniidae,Blenniiformes,Teleostei,1,False,4
+Petroscirtes variabilis,"Cantor, 1849",219332,Blenniidae,Blenniiformes,Teleostei,1,False,4
+Planiliza parsia,"(Hamilton, 1822)",1509460,Mugilidae,Mugiliformes,Teleostei,1,False,4
+Pogonoperca ocellata,"Günther, 1859",218269,Grammistidae,Perciformes,Teleostei,1,False,4
+Filistriatus sexfilis,"(Valenciennes, 1831)",1836616,Polynemidae,Polynemiformes,Teleostei,1,False,4
+Pristiapogon fraenatus,"(Valenciennes, 1832)",209369,Apogonidae,Apogoniformes,Teleostei,1,False,4
+Pristipomoides filamentosus,"(Valenciennes, 1830)",218511,Lutjanidae,Eupercaria incertae sedis1,Teleostei,1,False,4
+Pseudalutarius nasicornis,"(Temminck & Schlegel, 1850)",220074,Monacanthidae,Tetraodontiformes,Teleostei,1,False,4
+Rhinobatos annandalei,"Norman, 1926",271594,Rhinobatidae,Rhinopristiformes,Elasmobranchii,1,False,4
+Saurida gracilis,"(Quoy & Gaimard, 1824)",217662,Harpadontidae,Aulopiformes,Teleostei,1,False,4
+Scorpaenopsis ramaraoi,"Randall & Eschmeyer, 2002",277537,Scorpaenidae,Perciformes,Teleostei,1,False,4
+Sillaginopodys chondropus,"(Bleeker, 1849)",321525,Sillaginidae,Moroniformes,Teleostei,1,False,4
+Sirembo imberbis,"(Temminck & Schlegel, 1846)",282810,Ophidiidae,Ophidiiformes,Teleostei,1,False,4
+Strophidon tetraporus,"Huang & Liao in Huang et al., 2020",1494192,Muraenidae,Anguilliformes,Teleostei,1,False,4
+Taeniurops meyeni,"(Müller & Henle, 1841)",712972,Dasyatidae,Myliobatiformes,Elasmobranchii,1,False,4
+Trachinocephalus trachinus,"(Temminck & Schlegel, 1846)",308682,Synodontidae,Aulopiformes,Teleostei,1,False,4
+Trachyrhamphus bicoarctatus,"(Bleeker, 1857)",218045,Syngnathidae,Syngnathiformes,Teleostei,1,False,4
+Triacanthus nieuhofii,"Bleeker, 1852",283035,Triacanthidae,Tetraodontiformes,Teleostei,1,False,4
+Turrum fulvoguttatum,"(Forsskål, 1775)",1802015,Carangidae,Carangiformes,Teleostei,1,False,4
+Abudefduf septemfasciatus,"(Cuvier, 1830)",212878,Pomacentridae,Ovalentaria incertae sedis,Teleostei,1,False,3
+Abudefduf sexfasciatus,"(Lacepède, 1801)",159289,Pomacentridae,Ovalentaria incertae sedis,Teleostei,1,False,3
+Acanthopagrus pacificus,"Iwatsuki, Kume & Yoshino, 2010",712728,Sparidae,Spariformes,Teleostei,1,False,3
+Acanthurus blochii,"Valenciennes, 1835",219639,Acanthuridae,Acanthuriformes,Teleostei,1,False,3
+Acanthurus lineatus,"(Linnaeus, 1758)",159582,Acanthuridae,Acanthuriformes,Teleostei,1,False,3
+Acanthurus nigricauda,"Duncker & Mohr, 1929",219626,Acanthuridae,Acanthuriformes,Teleostei,1,False,3
+Acanthurus nigrofuscus,"(Forsskål, 1775)",219640,Acanthuridae,Acanthuriformes,Teleostei,1,False,3
+Aetobatus ocellatus,"(Kuhl, 1823)",278243,Aetobatidae,Myliobatiformes,Elasmobranchii,1,False,3
+Aetomylaeus nichofii,"(Bloch & Schneider, 1801)",278475,Myliobatidae,Myliobatiformes,Elasmobranchii,1,False,3
+Alepes melanoptera,"(Swainson, 1839)",273269,Carangidae,Carangiformes,Teleostei,1,False,3
+Amblycirrhitus pinos,"(Mowbray, 1927)",277569,Cirrhitidae,Centrarchiformes,Teleostei,1,False,3
+Amblyeleotris gymnocephala,"(Bleeker, 1853)",278968,Gobiidae,Gobiiformes,Teleostei,1,False,3
+Amphiprion sebae,"Bleeker, 1853",212772,Pomacentridae,Ovalentaria incertae sedis,Teleostei,1,False,3
+Aplocheilus parvus,"(Sundara Raj, 1916)",279653,Aplocheilidae,Cyprinodontiformes,Teleostei,0,False,3
+Archamia bleekeri,"(Günther, 1859)",279046,Apogonidae,Apogoniformes,Teleostei,1,False,3
+Ariosoma anago,"(Temminck & Schlegel, 1846)",217542,Congridae,Anguilliformes,Teleostei,1,False,3
+Balistes ellioti,"Day, 1889",275233,Balistidae,Tetraodontiformes,Teleostei,1,False,3
+Bathygobius fuscus,"(Rüppell, 1830)",209215,Gobiidae,Gobiiformes,Teleostei,1,False,3
+Bathygobius meggitti,"(Hora & Mukerji, 1936)",277630,Gobiidae,Gobiiformes,Teleostei,1,False,3
+Bathygobius ostreicola,"(Chaudhuri, 1916)",277632,Gobiidae,Gobiiformes,Teleostei,1,False,3
+Batrachomoeus trispinosus,"(Günther, 1861)",279883,Batrachoididae,Batrachoidiformes,Teleostei,1,False,3
+Caesio varilineata,"Carpenter, 1987",219988,Caesionidae,Eupercaria incertae sedis1,Teleostei,1,False,3
+Callionymus filamentosus,"Valenciennes, 1837",126791,Callionymidae,Callionymiformes,Teleostei,1,False,3
+Callionymus hindsii,"Richardson, 1844",273189,Callionymidae,Callionymiformes,Teleostei,1,False,3
+Callionymus margaretae,"Regan, 1905",273200,Callionymidae,Callionymiformes,Teleostei,1,False,3
+Callionymus sagitta,"Pallas, 1770",219775,Callionymidae,Callionymiformes,Teleostei,1,False,3
+Callogobius seshaiyai,"Jacob & Rangarajan, 1960",278885,Gobiidae,Gobiiformes,Teleostei,0,False,3
+Caranx melampygus,"Cuvier, 1833",218419,Carangidae,Carangiformes,Teleostei,1,False,3
+Chaetodon lineolatus,"Cuvier, 1831",218734,Chaetodontidae,Chaetodontiformes,Teleostei,1,False,3
+Chaetodon melannotus,"Bloch & Schneider, 1801",218743,Chaetodontidae,Chaetodontiformes,Teleostei,1,False,3
+Chaetodon plebeius,"Cuvier, 1831",273354,Chaetodontidae,Chaetodontiformes,Teleostei,1,False,3
+Chaetodon trifascialis,"Quoy & Gaimard, 1825",218719,Chaetodontidae,Chaetodontiformes,Teleostei,1,False,3
+Cheilinus trilobatus,"Lacepède, 1801",218944,Labridae,Labriformes,Teleostei,1,False,3
+Chloroscombrus chrysurus,"(Linnaeus, 1766)",159483,Carangidae,Carangiformes,Teleostei,1,False,3
+Cirrhitichthys aprinus,"(Cuvier, 1829)",218855,Cirrhitidae,Centrarchiformes,Teleostei,1,False,3
+Allocoris formosa,"(Bennett, 1830)",1843802,Labridae,Labriformes,Teleostei,1,False,3
+Corythoichthys haematopterus,"(Bleeker, 1851)",217991,Syngnathidae,Syngnathiformes,Teleostei,1,False,3
+Cynoglossus lida,"(Bleeker, 1851)",219857,Cynoglossidae,Pleuronectiformes,Teleostei,1,False,3
+Cyprinus carpio,"Linnaeus, 1758",154582,Cyprinidae,Cypriniformes,Teleostei,0,False,3
+Epinephelus sexfasciatus,"(Valenciennes, 1828)",273867,Epinephelidae,Perciformes,Teleostei,1,False,3
+Epinephelus tauvina,"(Forsskål, 1775)",218205,Epinephelidae,Perciformes,Teleostei,1,False,3
+Eubleekeria jonesi,"(James, 1971)",398524,Leiognathidae,Gerreiformes,Teleostei,1,False,3
+Filimanus similis,"Feltes, 1991",280784,Polynemidae,Polynemiformes,Teleostei,1,False,3
+Fusigobius neophytus,"(Günther, 1877)",219467,Gobiidae,Gobiiformes,Teleostei,1,False,3
+Gazza achlamys,"Jordan & Starks, 1917",278576,Leiognathidae,Gerreiformes,Teleostei,1,False,3
+Gerres macracanthus,"Bleeker, 1854",218523,Gerreidae,Gerreiformes,Teleostei,1,False,3
+Glaucostegus typus,"(Anonymous [Bennett], 1830)",280875,Glaucostegidae,Rhinopristiformes,Elasmobranchii,1,False,3
+Glossogobius kokius,"(Valenciennes, 1837)",276807,Gobiidae,Gobiiformes,Teleostei,1,False,3
+Gomphosus caeruleus,"Lacepède, 1801",218976,Labridae,Labriformes,Teleostei,1,False,3
+Grammistes sexlineatus,"(Thunberg, 1792)",211864,Grammistidae,Perciformes,Teleostei,1,False,3
+Gymnothorax buroensis,"(Bleeker, 1857)",217479,Muraenidae,Anguilliformes,Teleostei,1,False,3
+Gymnothorax fimbriatus,"(Bennett, 1832)",217499,Muraenidae,Anguilliformes,Teleostei,1,False,3
+Gymnothorax johnsoni,"(Smith, 1962)",217498,Muraenidae,Anguilliformes,Teleostei,1,False,3
+Gymnothorax punctatus,"Bloch & Schneider, 1801",217483,Muraenidae,Anguilliformes,Teleostei,1,False,3
+Gymnothorax thyrsoideus,"(Richardson, 1845)",271889,Muraenidae,Anguilliformes,Teleostei,1,False,3
+Halichoeres hortulanus,"(Lacepède, 1801)",218985,Labridae,Labriformes,Teleostei,1,False,3
+Halichoeres marginatus,"Rüppell, 1835",218991,Labridae,Labriformes,Teleostei,1,False,3
+Heniochus diphreutes,"Jordan, 1903",218763,Chaetodontidae,Chaetodontiformes,Teleostei,1,False,3
+Heniochus monoceros,"Cuvier, 1831",218764,Chaetodontidae,Chaetodontiformes,Teleostei,1,False,3
+Hexanematichthys sagor,"(Hamilton, 1822)",281076,Ariidae,Siluriformes,Teleostei,1,False,3
+Hippichthys cyanospilos,"(Bleeker, 1854)",218017,Syngnathidae,Syngnathiformes,Teleostei,1,False,3
+Hippocampus kelloggi,"Jordan & Snyder, 1901",212236,Syngnathidae,Syngnathiformes,Teleostei,1,False,3
+Hippocampus spinosissimus,"Weber, 1913",275210,Syngnathidae,Syngnathiformes,Teleostei,1,False,3
+Hyporhamphus quoyi,"(Valenciennes, 1847)",272192,Hemiramphidae,Beloniformes,Teleostei,1,False,3
+Ilisha obfuscata,"Wongratana, 1983",281168,Pristigasteridae,Clupeiformes,Teleostei,1,False,3
+Inegocia japonica,"(Cuvier, 1829)",281179,Platycephalidae,Perciformes,Teleostei,1,False,3
+Inimicus sinensis,"(Valenciennes, 1833)",212579,Synanceiidae,Perciformes,Teleostei,1,False,3
+Isurus oxyrinchus,"Rafinesque, 1810",105839,Lamnidae,Lamniformes,Elasmobranchii,1,False,3
+Labroides dimidiatus,"(Valenciennes, 1839)",219014,Labridae,Labriformes,Teleostei,1,False,3
+Laeops guentheri,"Alcock, 1890",278069,Bothidae,Pleuronectiformes,Teleostei,1,False,3
+Lepidamia multitaeniata,"(Cuvier, 1828)",311659,Apogonidae,Apogoniformes,Teleostei,1,False,3
+Lepturacanthus savala,"(Cuvier, 1829)",281334,Trichiuridae,Scombriformes,Teleostei,1,False,3
+Lethrinus mahsena,"(Forsskål, 1775)",212075,Lethrinidae,Spariformes,Teleostei,1,False,3
+Lutjanus vitta,"(Quoy & Gaimard, 1824)",218483,Lutjanidae,Eupercaria incertae sedis1,Teleostei,1,False,3
+Macrognathus aral,"(Bloch & Schneider, 1801)",281480,Mastacembelidae,Synbranchiformes,Teleostei,0,False,3
+Macrorhamphosodes platycheilus,"Fowler, 1934",278161,Triacanthodidae,Tetraodontiformes,Teleostei,1,False,3
+Makaira nigricans,"Lacepède, 1802",126950,Istiophoridae,Carangiformes,Teleostei,1,False,3
+Myripristis botche,"Cuvier, 1829",217922,Holocentridae,Holocentriformes,Teleostei,1,False,3
+Mystus cavasius,"(Hamilton, 1822)",281615,Bagridae,Siluriformes,Teleostei,0,False,3
+Nemipterus furcosus,"(Valenciennes, 1830)",278122,Nemipteridae,Spariformes,Teleostei,1,False,3
+Nemipterus zysron,"(Bleeker, 1856)",218519,Nemipteridae,Spariformes,Teleostei,1,False,3
+Nibea soldado,"(Lacepède, 1802)",281755,Sciaenidae,Eupercaria incertae sedis1,Teleostei,1,False,3
+Omobranchus zebra,"(Bleeker, 1868)",278026,Blenniidae,Blenniiformes,Teleostei,1,False,3
+Osteomugil perusii,"(Valenciennes, 1836)",1043605,Mugilidae,Mugiliformes,Teleostei,1,False,3
+Ostorhinchus angustatus,"(Smith & Radcliffe, 1911)",319874,Apogonidae,Apogoniformes,Teleostei,1,False,3
+Ostorhinchus cookii,"(MacLeay, 1881)",712654,Apogonidae,Apogoniformes,Teleostei,1,False,3
+Ostorhinchus pleuron,"(Fraser, 2005)",712683,Apogonidae,Apogoniformes,Teleostei,1,False,3
+Ostracion meleagris,"Shaw, 1796",219905,Ostraciidae,Tetraodontiformes,Teleostei,1,False,3
+Apocryptodon wirzi,"Koumans, 1937",313746,Oxudercidae,Gobiiformes,Teleostei,0,False,3
+Parablennius cyclops,"(Rüppell, 1830)",219324,Blenniidae,Blenniiformes,Teleostei,1,False,3
+Paranibea semiluctuosa,"(Cuvier, 1830)",282082,Sciaenidae,Eupercaria incertae sedis1,Teleostei,1,False,3
+Paraplagusia bilineata,"(Bloch, 1787)",219858,Cynoglossidae,Pleuronectiformes,Teleostei,1,False,3
+Paraplagusia bleekeri,"Kottelat, 2013",1803655,Cynoglossidae,Pleuronectiformes,Teleostei,1,False,3
+Paratrypauchen microcephalus,"(Bleeker, 1860)",398626,Oxudercidae,Gobiiformes,Teleostei,1,False,3
+Pardachirus pavoninus,"(Lacepède, 1802)",278364,Soleidae,Pleuronectiformes,Teleostei,1,False,3
+Parupeneus margaritatus,"Randall & Guézé, 1984",277818,Mullidae,Mulliformes,Teleostei,1,False,3
+Pastinachus sephen,"(Forsskål, 1775)",217419,Dasyatidae,Myliobatiformes,Elasmobranchii,1,False,3
+Pempheris mangula,"Cuvier, 1829",218703,Pempheridae,Pempheriformes,Teleostei,1,False,3
+Pinjalo pinjalo,"(Bleeker, 1850)",218506,Lutjanidae,Eupercaria incertae sedis1,Teleostei,1,False,3
+Pomadasys stridens,"(Forsskål, 1775)",126948,Haemulidae,Eupercaria incertae sedis1,Teleostei,1,False,3
+Psenes cyanophrys,"Valenciennes, 1833",159427,Nomeidae,Scombriformes,Teleostei,1,False,3
+Pseudosphromenus cupanus,"(Cuvier, 1831)",282476,Osphronemidae,Anabantiformes,Teleostei,0,False,3
+Pteragogus flagellifer,"(Valenciennes, 1839)",219052,Labridae,Labriformes,Teleostei,1,False,3
+Sauromuraenesox vorax,"Alcock, 1889",743001,Muraenesocidae,Anguilliformes,Teleostei,1,False,3
+Scartella emarginata,"(Günther, 1861)",219342,Blenniidae,Blenniiformes,Teleostei,1,False,3
+Scarus dubius,"Bennett, 1828",219094,Labridae,Labriformes,Teleostei,1,False,3
+Scorpaenopsis neglecta,"Heckel, 1837",277528,Scorpaenidae,Perciformes,Teleostei,1,False,3
+Sillaginopsis panijus,"(Hamilton, 1822)",282792,Sillaginidae,Moroniformes,Teleostei,1,False,3
+Sillago vincenti,"McKay, 1980",273955,Sillaginidae,Moroniformes,Teleostei,1,False,3
+Sphyraena forsteri,"Cuvier, 1829",212047,Sphyraenidae,Sphyraeniformes,Teleostei,1,False,3
+Stethojulis interrupta,"(Bleeker, 1851)",219063,Labridae,Labriformes,Teleostei,1,False,3
+Taenioides gracilis,"(Valenciennes, 1837)",219577,Oxudercidae,Gobiiformes,Teleostei,0,False,3
+Terapon theraps,"Cuvier, 1829",218349,Terapontidae,Centrarchiformes,Teleostei,1,False,3
+Thalassoma hardwicke,"(Bennett, 1830)",212217,Labridae,Labriformes,Teleostei,1,False,3
+Torquigener hypselogeneion,"(Bleeker, 1852)",219961,Tetraodontidae,Tetraodontiformes,Teleostei,1,False,3
+Trachyrhamphus longirostris,"Kaup, 1856",218046,Syngnathidae,Syngnathiformes,Teleostei,1,False,3
+Trichopodus trichopterus,"(Pallas, 1770)",955902,Osphronemidae,Anabantiformes,Teleostei,0,False,3
+Upeneus luzonius,"Jordan & Seale, 1907",273669,Mullidae,Mulliformes,Teleostei,1,False,3
+Upeneus oligospilus,"Lachner, 1954",304024,Mullidae,Mulliformes,Teleostei,1,False,3
+Uranoscopus affinis,"Cuvier, 1829",274028,Uranoscopidae,Uranoscopiformes,Teleostei,1,False,3
+Valenciennea wardii,"(Playfair, 1867)",219596,Gobiidae,Gobiiformes,Teleostei,1,False,3
+Xyrichtys rajagopalani,"Venkataramanujam, Venkataramani & Ramanathan, 1987",273606,Labridae,Labriformes,Teleostei,1,False,3
+Abantennarius coccineus,"(Lesson, 1831)",1605256,Antennariidae,Lophiiformes,Teleostei,1,False,2
+Abudefduf notatus,"(Day, 1870)",212870,Pomacentridae,Ovalentaria incertae sedis,Teleostei,1,False,2
+Acanthopagrus latus,"(Houttuyn, 1782)",218587,Sparidae,Spariformes,Teleostei,1,False,2
+Acanthoplesiops indicus,"(Day, 1888)",218347,Plesiopidae,Ovalentaria incertae sedis,Teleostei,1,False,2
+Acanthurus bariene,"Lesson, 1831",219637,Acanthuridae,Acanthuriformes,Teleostei,1,False,2
+Acanthurus gahhm,"(Forsskål, 1775)",219636,Acanthuridae,Acanthuriformes,Teleostei,1,False,2
+Acanthurus leucosternon,"Bennett, 1833",219628,Acanthuridae,Acanthuriformes,Teleostei,1,False,2
+Acanthurus pyroferus,"Kittlitz, 1834",219648,Acanthuridae,Acanthuriformes,Teleostei,1,False,2
+Acanthurus tennentii,"Günther, 1861",219632,Acanthuridae,Acanthuriformes,Teleostei,1,False,2
+Aethaloperca rogaa,"(Forsskål, 1775)",218168,Epinephelidae,Perciformes,Teleostei,1,False,2
+Aetobatus narinari,"(Euphrasen, 1790)",217426,Aetobatidae,Myliobatiformes,Elasmobranchii,1,False,2
+Albula argentea,"(Forster, 1801)",275407,Albulidae,Albuliformes,Teleostei,1,False,2
+Allenbatrachus grunniens,"(Linnaeus, 1758)",221345,Batrachoididae,Batrachoidiformes,Teleostei,1,False,2
+Alopias superciliosus,"Lowe, 1841",105835,Alopiidae,Lamniformes,Elasmobranchii,1,False,2
+Alopias vulpinus,"(Bonnaterre, 1788)",105836,Alopiidae,Lamniformes,Elasmobranchii,1,False,2
+Ambassis nalua,"(Hamilton, 1822)",277739,Ambassidae,Mugiliformes,Teleostei,1,False,2
+Amblychaeturichthys sciistius,"(Jordan & Snyder, 1901)",279574,Oxudercidae,Gobiiformes,Teleostei,1,False,2
+Amblyeleotris fontanesii,"(Bleeker, 1853)",278966,Gobiidae,Gobiiformes,Teleostei,1,False,2
+Amblygaster clupeoides,"Bleeker, 1849",278995,Dorosomatidae,Clupeiformes,Teleostei,1,False,2
+Amblyrhynchote honckenii,"(Bloch, 1785)",1805560,Tetraodontidae,Tetraodontiformes,Teleostei,1,False,2
+Amphiprion clarkii,"(Bennett, 1830)",212783,Pomacentridae,Ovalentaria incertae sedis,Teleostei,1,False,2
+Aphareus rutilans,"Cuvier, 1830",218468,Lutjanidae,Eupercaria incertae sedis1,Teleostei,1,False,2
+Apogonichthyoides atripes,"(Ogilby, 1916)",475103,Apogonidae,Apogoniformes,Teleostei,1,False,2
+Apogonichthyoides gardineri,"(Regan, 1908)",475086,Apogonidae,Apogoniformes,Teleostei,1,False,2
+Apogonichthyoides taeniatus,"(Cuvier, 1828)",209391,Apogonidae,Apogoniformes,Teleostei,1,False,2
+Apolemichthys xanthotis,"(Fraser-Brunner, 1950)",211791,Pomacanthidae,Chaetodontiformes,Teleostei,1,False,2
+Argyrops bleekeri,"Oshima, 1927",279055,Sparidae,Spariformes,Teleostei,1,False,2
+Ariosoma balearicum,"(Delaroche, 1809)",126283,Congridae,Anguilliformes,Teleostei,1,False,2
+Arius jella,"Day, 1877",275575,Ariidae,Siluriformes,Teleostei,1,False,2
+Scidorhombus tapeinosoma,"(Bleeker, 1865)",1920533,Bothidae,Pleuronectiformes,Teleostei,1,False,2
+Arothron caeruleopunctatus,"Matsuura, 1994",219922,Tetraodontidae,Tetraodontiformes,Teleostei,1,False,2
+Asterorhombus cocosensis,"(Bleeker, 1855)",277970,Bothidae,Pleuronectiformes,Teleostei,1,False,2
+Atherinomorus lacunosus,"(Forster, 1801)",126331,Atherinomoridae,Atheriniformes,Teleostei,1,False,2
+Atropus mentalis,"(Cuvier, 1833)",1803659,Carangidae,Carangiformes,Teleostei,1,False,2
+Aulopareia unicolor,"(Valenciennes, 1837)",279838,Gobiidae,Gobiiformes,Teleostei,0,False,2
+Balistapus undulatus,"(Park, 1797)",219874,Balistidae,Tetraodontiformes,Teleostei,1,False,2
+Bathycongrus nasicus,"(Alcock, 1894)",276871,Congridae,Anguilliformes,Teleostei,1,False,2
+Bathymyrus echinorhynchus,"Alcock, 1889",279207,Congridae,Anguilliformes,Teleostei,1,False,2
+Bembrops caudimacula,"Steindachner, 1876",219141,Bembropidae,Perciformes,Teleostei,1,False,2
+Bleekeria murtii,"Joshi, Zacharia & Kanthan, 2012",834985,Ammodytidae,Uranoscopiformes,Teleostei,1,False,2
+Bodianus neilli,"(Day, 1867)",273537,Labridae,Labriformes,Teleostei,1,False,2
+Bothus myriaster,"(Temminck & Schlegel, 1846)",219794,Bothidae,Pleuronectiformes,Teleostei,1,False,2
+Bothus pantherinus,"(Rüppell, 1830)",219795,Bothidae,Pleuronectiformes,Teleostei,1,False,2
+Brama orcini,"Cuvier, 1831",221417,Bramidae,Scombriformes,Teleostei,1,False,2
+Bregmaceros lanceolatus,"Shen, 1960",272293,Bregmacerotidae,Gadiformes,Teleostei,1,False,2
+Brotula multibarbata,"Temminck & Schlegel, 1846",217797,Brotulidae,Ophidiiformes,Teleostei,1,False,2
+Butis koilomatodon,"(Bleeker, 1849)",219352,Butidae,Gobiiformes,Teleostei,1,False,2
+Caesio caerulaurea,"Lacepède, 1801",219995,Caesionidae,Eupercaria incertae sedis1,Teleostei,1,False,2
+Caesio teres,"Seale, 1906",219996,Caesionidae,Eupercaria incertae sedis1,Teleostei,1,False,2
+Caesio xanthonota,"Bleeker, 1853",219994,Caesionidae,Eupercaria incertae sedis1,Teleostei,1,False,2
+Callionymus erythraeus,"Ninni, 1934",273179,Callionymidae,Callionymiformes,Teleostei,1,False,2
+Kaiwarinus equula,"(Temminck & Schlegel, 1844)",318687,Carangidae,Carangiformes,Teleostei,1,False,2
+Carangichthys oblongus,"(Cuvier, 1833)",316848,Carangidae,Carangiformes,Teleostei,1,False,2
+Caranx hippos,"(Linnaeus, 1766)",126803,Carangidae,Carangiformes,Teleostei,1,False,2
+Caranx papuensis,"Alleyne & MacLeay, 1877",218411,Carangidae,Carangiformes,Teleostei,1,False,2
+Centropyge multispinis,"(Playfair, 1867)",211774,Pomacanthidae,Chaetodontiformes,Teleostei,1,False,2
+Cephalopholis argus,"Schneider, 1801",218174,Epinephelidae,Perciformes,Teleostei,1,False,2
+Cephalopholis boenak,"(Bloch, 1790)",218182,Epinephelidae,Perciformes,Teleostei,1,False,2
+Cephalopholis leopardus,"(Lacepède, 1801)",218185,Epinephelidae,Perciformes,Teleostei,1,False,2
+Cephalopholis miniata,"(Forsskål, 1775)",218184,Epinephelidae,Perciformes,Teleostei,1,False,2
+Cephalopholis urodeta,"(Forster, 1801)",218181,Epinephelidae,Perciformes,Teleostei,1,False,2
+Chaetodon falcula,"Bloch, 1795",218726,Chaetodontidae,Chaetodontiformes,Teleostei,1,False,2
+Chaetodon gardineri,"Norman, 1939",273340,Chaetodontidae,Chaetodontiformes,Teleostei,1,False,2
+Chaetodon selene,"Bleeker, 1853",218749,Chaetodontidae,Chaetodontiformes,Teleostei,1,False,2
+Chaetodon xanthocephalus,"Bennett, 1833",218721,Chaetodontidae,Chaetodontiformes,Teleostei,1,False,2
+Chaunax penicillatus,"McCulloch, 1915",217856,Chaunacidae,Lophiiformes,Teleostei,1,False,2
+Cheilinus undulatus,"Rüppell, 1835",218945,Labridae,Labriformes,Teleostei,1,False,2
+Cheilio inermis,"(Forsskål, 1775)",218948,Labridae,Labriformes,Teleostei,1,False,2
+Cheilodipterus macrodon,"(Lacepède, 1802)",209373,Apogonidae,Apogoniformes,Teleostei,1,False,2
+Cheilodipterus quinquelineatus,"Cuvier, 1828",209371,Apogonidae,Apogoniformes,Teleostei,1,False,2
+Chelidoperca pleurospilus,"(Günther, 1880)",218192,Serranidae,Perciformes,Teleostei,1,False,2
+Chiloscyllium indicum,"(Gmelin, 1789)",367212,Hemiscylliidae,Orectolobiformes,Elasmobranchii,1,False,2
+Chlorurus gibbus,"(Rüppell, 1829)",219088,Labridae,Labriformes,Teleostei,1,False,2
+Chlorurus oedema,"(Snyder, 1909)",277508,Labridae,Labriformes,Teleostei,1,False,2
+Choerodon robustus,"(Günther, 1862)",218950,Labridae,Labriformes,Teleostei,1,False,2
+Choerodon typus,"(Bleeker, 1856)",1804087,Labridae,Labriformes,Teleostei,1,False,2
+Chromis viridis,"(Cuvier, 1830)",212811,Pomacentridae,Ovalentaria incertae sedis,Teleostei,1,False,2
+Chromogobius quadrivittatus,"(Steindachner, 1863)",126874,Gobiidae,Gobiiformes,Teleostei,1,False,2
+Chrysiptera biocellata,"(Quoy & Gaimard, 1825)",218784,Pomacentridae,Ovalentaria incertae sedis,Teleostei,1,False,2
+Cirrhitichthys bleekeri,"Day, 1874",277545,Cirrhitidae,Centrarchiformes,Teleostei,1,False,2
+Clarias batrachus,"(Linnaeus, 1758)",280201,Clariidae,Siluriformes,Teleostei,0,False,2
+Cociella crocodilus,"(Cuvier, 1829)",398453,Platycephalidae,Perciformes,Teleostei,1,False,2
+Cocotropus microps,"Johnson, 2004",277966,Aploactinidae,Perciformes,Teleostei,1,False,2
+Cocotropus roseus,"Day, 1875",277967,Aploactinidae,Perciformes,Teleostei,1,False,2
+Coilia dussumieri,"Valenciennes, 1848",219979,Engraulidae,Clupeiformes,Teleostei,1,False,2
+Congresox talabonoides,"(Bleeker, 1853)",220036,Muraenesocidae,Anguilliformes,Teleostei,1,False,2
+Coris dorsomacula,"Fowler, 1908",273554,Labridae,Labriformes,Teleostei,1,False,2
+Cottapistus cottoides,"(Linnaeus, 1758)",280404,Tetrarogidae,Perciformes,Teleostei,1,False,2
+Crossorhombus valderostratus,"(Alcock, 1890)",219798,Bothidae,Pleuronectiformes,Teleostei,1,False,2
+Cryptocentrus leonis,"Smith, 1931",278333,Gobiidae,Gobiiformes,Teleostei,1,False,2
+Cubiceps whiteleggii,"(Waite, 1894)",273680,Nomeidae,Scombriformes,Teleostei,1,False,2
+Cymolutes praetextatus,"(Quoy & Gaimard, 1834)",218967,Labridae,Labriformes,Teleostei,1,False,2
+Cynoglossus kopsii,"(Bleeker, 1851)",219856,Cynoglossidae,Pleuronectiformes,Teleostei,1,False,2
+Cynoglossus lingua,"Hamilton, 1822",154722,Cynoglossidae,Pleuronectiformes,Teleostei,1,False,2
+Cypselurus oligolepis,"(Bleeker, 1865)",217867,Exocoetidae,Beloniformes,Teleostei,1,False,2
+Cypselurus poecilopterus,"(Valenciennes, 1847)",217864,Exocoetidae,Beloniformes,Teleostei,1,False,2
+Dascyllus reticulatus,"(Richardson, 1846)",212844,Pomacentridae,Ovalentaria incertae sedis,Teleostei,1,False,2
+Dascyllus trimaculatus,"(Rüppell, 1829)",212846,Pomacentridae,Ovalentaria incertae sedis,Teleostei,1,False,2
+Decapterus macarellus,"(Cuvier, 1833)",126807,Carangidae,Carangiformes,Teleostei,1,False,2
+Decapterus macrosoma,"Bleeker, 1851",218426,Carangidae,Carangiformes,Teleostei,1,False,2
+Neochirus brachyptera,"(Cuvier, 1829)",1871495,Scorpaenidae,Perciformes,Teleostei,1,False,2
+Diaphus watasei,"Jordan & Starks, 1904",217691,Myctophidae,Myctophiformes,Teleostei,1,False,2
+Dipterygonotus balteatus,"(Valenciennes, 1830)",219997,Caesionidae,Eupercaria incertae sedis1,Teleostei,1,False,2
+Echinorhinus brucus,"(Bonnaterre, 1788)",105922,Echinorhinidae,Echinorhiniformes,Elasmobranchii,1,False,2
+Encheliophis homei,"(Richardson, 1846)",217827,Carapidae,Ophidiiformes,Teleostei,1,False,2
+Encrasicholina punctifer,"Fowler, 1938",219982,Engraulidae,Clupeiformes,Teleostei,1,False,2
+Enneapterygius fasciatus,"(Weber, 1909)",219178,Tripterygiidae,Blenniiformes,Teleostei,1,False,2
+Entomacrodus striatus,"(Valenciennes, 1836)",219282,Blenniidae,Blenniiformes,Teleostei,1,False,2
+Epinephelus erythrurus,"(Valenciennes, 1828)",273850,Epinephelidae,Perciformes,Teleostei,1,False,2
+Epinephelus fuscoguttatus,"(Forsskål, 1775)",218218,Epinephelidae,Perciformes,Teleostei,1,False,2
+Epinephelus latifasciatus,"(Temminck & Schlegel, 1842)",218214,Epinephelidae,Perciformes,Teleostei,1,False,2
+Epinephelus poecilonotus,"(Temminck & Schlegel, 1842)",218250,Epinephelidae,Perciformes,Teleostei,1,False,2
+Epinephelus spilotoceps,"Schultz, 1953",218244,Epinephelidae,Perciformes,Teleostei,1,False,2
+Equulites leuciscus,"(Günther, 1860)",398520,Leiognathidae,Gerreiformes,Teleostei,1,False,2
+Eridacnis radcliffei,"Smith, 1913",220034,Proscylliidae,Carcharhiniformes,Elasmobranchii,1,False,2
+Esomus danrica,"(Hamilton, 1822)",298263,Danionidae,Cypriniformes,Teleostei,0,False,2
+Etelis radiosus,"Anderson, 1981",276518,Lutjanidae,Eupercaria incertae sedis1,Teleostei,1,False,2
+Eupleurogrammus muticus,"(Gray, 1831)",280752,Trichiuridae,Scombriformes,Teleostei,1,False,2
+Favonigobius gymnauchen,"(Bleeker, 1860)",280772,Gobiidae,Gobiiformes,Teleostei,1,False,2
+Ferdauia ferdau,"(Fabricius, 1775)",1802000,Carangidae,Carangiformes,Teleostei,1,False,2
+Flavocaranx bajad,"(Fabricius, 1775)",1802008,Carangidae,Carangiformes,Teleostei,1,False,2
+Fowleria variegata,"(Valenciennes, 1832)",209403,Apogonidae,Apogoniformes,Teleostei,1,False,2
+Gerres infasciatus,"Iwatsuki & Kimura, 1998",276957,Gerreidae,Gerreiformes,Teleostei,1,False,2
+Gerres longirostris,"(Lacepède, 1801)",367242,Gerreidae,Gerreiformes,Teleostei,1,False,2
+Gerres oblongus,"Cuvier, 1830",218526,Gerreidae,Gerreiformes,Teleostei,1,False,2
+Gobiopsis macrostoma,"Steindachner, 1861",277788,Gobiidae,Gobiiformes,Teleostei,1,False,2
+Grammatobothus polyophthalmus,"(Bleeker, 1865)",280936,Grammatobothidae,Pleuronectiformes,Teleostei,1,False,2
+Gymnocranius grandoculis,"(Valenciennes, 1830)",218579,Lethrinidae,Spariformes,Teleostei,1,False,2
+Gymnocranius griseus,"(Temminck & Schlegel, 1843)",218576,Lethrinidae,Spariformes,Teleostei,1,False,2
+Gymnosarda unicolor,"(Rüppell, 1836)",219712,Scombridae,Scombriformes,Teleostei,1,False,2
+Gymnothorax monostigma,"(Regan, 1909)",271855,Muraenidae,Anguilliformes,Teleostei,1,False,2
+Gymnothorax randalli,"Smith & Böhlke, 1997",271880,Muraenidae,Anguilliformes,Teleostei,1,False,2
+Gymnothorax sagmacephalus,"Böhlke, 1997",271885,Muraenidae,Anguilliformes,Teleostei,1,False,2
+Halicampus grayi,"Kaup, 1856",277190,Syngnathidae,Syngnathiformes,Teleostei,1,False,2
+Halichoeres kneri,"Bleeker, 1862",308619,Labridae,Labriformes,Teleostei,1,False,2
+Halichoeres melanurus,"(Bleeker, 1851)",275776,Labridae,Labriformes,Teleostei,1,False,2
+Halichoeres scapularis,"(Bennett, 1832)",218990,Labridae,Labriformes,Teleostei,1,False,2
+Hemigymnus melapterus,"(Bloch, 1791)",218998,Labridae,Labriformes,Teleostei,1,False,2
+Hemiramphus archipelagicus,"Collette & Parin, 1978",272174,Hemiramphidae,Beloniformes,Teleostei,1,False,2
+Hemiramphus lutkei,"Valenciennes, 1847",220014,Hemiramphidae,Beloniformes,Teleostei,1,False,2
+Heniochus pleurotaenia,"Ahl, 1923",276749,Chaetodontidae,Chaetodontiformes,Teleostei,1,False,2
+Heniochus singularius,"Smith & Radcliffe, 1911",218766,Chaetodontidae,Chaetodontiformes,Teleostei,1,False,2
+Himantura marginata,"(Blyth, 1860)",298785,Dasyatidae,Myliobatiformes,Elasmobranchii,1,False,2
+Hippocampus mohnikei,"Bleeker, 1853",275202,Syngnathidae,Syngnathiformes,Teleostei,1,False,2
+Hirundichthys coromandelensis,"(Hornell, 1923)",217870,Exocoetidae,Beloniformes,Teleostei,1,False,2
+Histrio histrio,"(Linnaeus, 1758)",126533,Antennariidae,Lophiiformes,Teleostei,1,False,2
+Hologymnosus doliatus,"(Lacepède, 1801)",219001,Labridae,Labriformes,Teleostei,1,False,2
+Hypophthalmichthys molitrix,"(Valenciennes, 1844)",154319,Cyprinidae,Cypriniformes,Teleostei,0,False,2
+Ilisha kampeni,"(Weber & de Beaufort, 1913)",281163,Pristigasteridae,Clupeiformes,Teleostei,1,False,2
+Iniistius pavo,"(Valenciennes, 1840)",219004,Labridae,Labriformes,Teleostei,1,False,2
+Inimicus filamentosus,"(Cuvier, 1829)",212575,Synanceiidae,Perciformes,Teleostei,1,False,2
+Jaydia ellioti,"(Day, 1875)",209281,Apogonidae,Apogoniformes,Teleostei,1,False,2
+Jaydia lineata,"(Temminck & Schlegel, 1843)",1022238,Apogonidae,Apogoniformes,Teleostei,1,False,2
+Johnius carouna,"(Cuvier, 1830)",276102,Sciaenidae,Eupercaria incertae sedis1,Teleostei,1,False,2
+Johnius mannarensis,"Lal Mohan, 1971",276118,Sciaenidae,Eupercaria incertae sedis1,Teleostei,1,False,2
+Kumococius rodericensis,"(Cuvier, 1829)",218141,Platycephalidae,Perciformes,Teleostei,1,False,2
+Kyphosus vaigiensis,"(Quoy & Gaimard, 1825)",218706,Kyphosidae,Centrarchiformes,Teleostei,1,False,2
+Labeo catla,"(Hamilton, 1822)",1605292,Cyprinidae,Cypriniformes,Teleostei,0,False,2
+Labeo rohita,"(Hamilton, 1822)",281240,Cyprinidae,Cypriniformes,Teleostei,0,False,2
+Lagocephalus spadiceus,"(Richardson, 1845)",127415,Tetraodontidae,Tetraodontiformes,Teleostei,1,False,2
+Lalmohania velutina,"Hutchins, 1994",281269,Monacanthidae,Tetraodontiformes,Teleostei,1,False,2
+Lamiopsis temminckii,"(Müller & Henle, 1839)",281270,Carcharhinidae,Carcharhiniformes,Elasmobranchii,1,False,2
+Lamnostoma orientale,"(McClelland, 1844)",217570,Ophichthidae,Anguilliformes,Teleostei,1,False,2
+Equulites berbis,"(Valenciennes, 1835)",1865516,Leiognathidae,Gerreiformes,Teleostei,1,False,2
+Lepidocybium flavobrunneum,"(Smith, 1843)",126863,Lepidocybiidae,Scombriformes,Teleostei,1,False,2
+Leptomelanosoma indicum,"(Shaw, 1804)",281323,Polynemidae,Polynemiformes,Teleostei,1,False,2
+Leptoscarus vaigiensis,"(Quoy & Gaimard, 1824)",219091,Labridae,Labriformes,Teleostei,1,False,2
+Lethrinus harak,"(Forsskål, 1775)",212063,Lethrinidae,Spariformes,Teleostei,1,False,2
+Lethrinus variegatus,"Valenciennes, 1830",212076,Lethrinidae,Spariformes,Teleostei,1,False,2
+Lophiomus setigerus,"(Vahl, 1797)",217838,Lophiidae,Lophiiformes,Teleostei,1,False,2
+Lutjanus bengalensis,"(Bloch, 1790)",218484,Lutjanidae,Eupercaria incertae sedis1,Teleostei,1,False,2
+Lutjanus bohar,"(Forsskål, 1775)",218479,Lutjanidae,Eupercaria incertae sedis1,Teleostei,1,False,2
+Lutjanus ehrenbergii,"(Peters, 1869)",218489,Lutjanidae,Eupercaria incertae sedis1,Teleostei,1,False,2
+Lutjanus gibbus,"(Forsskål, 1775)",218480,Lutjanidae,Eupercaria incertae sedis1,Teleostei,1,False,2
+Lutjanus lunulatus,"(Park, 1797)",218492,Lutjanidae,Eupercaria incertae sedis1,Teleostei,1,False,2
+Lutjanus ophuysenii,"(Bleeker, 1860)",276545,Lutjanidae,Eupercaria incertae sedis1,Teleostei,1,False,2
+Lutjanus sanguineus,"(Cuvier, 1828)",218487,Lutjanidae,Eupercaria incertae sedis1,Teleostei,1,False,2
+Lutjanus stellatus,"Akazaki, 1983",276550,Lutjanidae,Eupercaria incertae sedis1,Teleostei,1,False,2
+Mobula kuhlii,"(Müller & Henle, 1841)",217436,Mobulidae,Myliobatiformes,Elasmobranchii,1,False,2
+Mobula tarapacana,"(Philippi, 1892)",105859,Mobulidae,Myliobatiformes,Elasmobranchii,1,False,2
+Mola mola,"(Linnaeus, 1758)",127405,Molidae,Tetraodontiformes,Teleostei,1,False,2
+Monocentris japonica,"(Houttuyn, 1782)",221357,Monocentridae,Trachichthyiformes,Teleostei,1,False,2
+Monodactylus kottelati,"Pethiyagoda, 1991",278303,Monodactylidae,Eupercaria incertae sedis1,Teleostei,1,False,2
+Monopterus albus,"(Zuiew, 1793)",281590,Synbranchidae,Synbranchiformes,Teleostei,1,False,2
+Myripristis formosa,"Randall & Greenfield, 1996",276195,Holocentridae,Holocentriformes,Teleostei,1,False,2
+Myripristis kuntee,"Valenciennes, 1831",217915,Holocentridae,Holocentriformes,Teleostei,1,False,2
+Myripristis murdjan,"(Forsskål, 1775)",217925,Holocentridae,Holocentriformes,Teleostei,1,False,2
+Nannocampus pictus,"(Duncker, 1915)",218028,Syngnathidae,Syngnathiformes,Teleostei,1,False,2
+Narcine lingula,"Richardson, 1846",275394,Narcinidae,Torpediniformes,Elasmobranchii,1,False,2
+Narcine maculata,"(Shaw, 1804)",367293,Narcinidae,Torpediniformes,Elasmobranchii,1,False,2
+Naso annulatus,"(Quoy & Gaimard, 1825)",219673,Acanthuridae,Acanthuriformes,Teleostei,1,False,2
+Naso brevirostris,"(Cuvier, 1829)",219671,Acanthuridae,Acanthuriformes,Teleostei,1,False,2
+Naso thynnoides,"(Cuvier, 1829)",219670,Acanthuridae,Acanthuriformes,Teleostei,1,False,2
+Naso tuberosus,"Lacepède, 1801",219675,Acanthuridae,Acanthuriformes,Teleostei,1,False,2
+Nemapteryx macronotacantha,"(Bleeker, 1846)",281662,Ariidae,Siluriformes,Teleostei,1,False,2
+Neomerinthe erostris,"(Alcock, 1896)",1019532,Scorpaenidae,Perciformes,Teleostei,1,False,2
+Neopomacentrus nemurus,"(Bleeker, 1857)",278914,Pomacentridae,Ovalentaria incertae sedis,Teleostei,1,False,2
+Obliquogobius cometes,"(Alcock, 1890)",281801,Gobiidae,Gobiiformes,Teleostei,1,False,2
+Omobranchus punctatus,"(Valenciennes, 1836)",219320,Blenniidae,Blenniiformes,Teleostei,1,False,2
+Ophichthus altipennis,"(Kaup, 1856)",271937,Ophichthidae,Anguilliformes,Teleostei,1,False,2
+Osteogeneiosus militaris,"(Linnaeus, 1758)",281947,Ariidae,Siluriformes,Teleostei,1,False,2
+Ostorhinchus flavus,"(Allen & Randall, 1993)",713304,Apogonidae,Apogoniformes,Teleostei,1,False,2
+Ostorhinchus moluccensis,"(Valenciennes, 1832)",319879,Apogonidae,Apogoniformes,Teleostei,1,False,2
+Ostracion cubicum,"Linnaeus, 1758",403462,Ostraciidae,Tetraodontiformes,Teleostei,1,False,2
+Ostracion rhinorhynchos,"Bleeker, 1851",278935,Ostraciidae,Tetraodontiformes,Teleostei,1,False,2
+Oxuderces dentatus,"Eydoux & Souleyet, 1850",281951,Oxudercidae,Gobiiformes,Teleostei,0,False,2
+Oxyurichthys auchenolepis,"Bleeker, 1876",273454,Oxudercidae,Gobiiformes,Teleostei,1,False,2
+Oxyurichthys paulae,"Pezold, 1998",273462,Oxudercidae,Gobiiformes,Teleostei,1,False,2
+Oxyurichthys tentacularis,"(Valenciennes, 1837)",219529,Oxudercidae,Gobiiformes,Teleostei,1,False,2
+Pampus cinereus,"(Bloch, 1795)",273994,Stromateidae,Scombriformes,Teleostei,1,False,2
+Panna microdon,"(Bleeker, 1849)",281987,Sciaenidae,Eupercaria incertae sedis1,Teleostei,1,False,2
+Parabothus polylepis,"(Alcock, 1889)",282006,Bothidae,Pleuronectiformes,Teleostei,1,False,2
+Paracentropogon longispinis,"(Cuvier, 1829)",277236,Tetrarogidae,Perciformes,Teleostei,1,False,2
+Aulopareia ocellata,"(Day, 1873)",1909159,Gobiidae,Gobiiformes,Teleostei,1,False,2
+Paramonacanthus nipponensis,"(Kamohara, 1939)",278925,Monacanthidae,Tetraodontiformes,Teleostei,1,False,2
+Parapercis alboguttata,"(Günther, 1872)",219153,Pinguipedidae,Uranoscopiformes,Teleostei,1,False,2
+Parapercis xanthozona,"(Bleeker, 1849)",219144,Pinguipedidae,Uranoscopiformes,Teleostei,1,False,2
+Parupeneus cyclostomus,"(Lacepède, 1801)",218665,Mullidae,Mulliformes,Teleostei,1,False,2
+Parupeneus macronemus,"(Lacepède, 1801)",277817,Mullidae,Mulliformes,Teleostei,1,False,2
+Parupeneus trifasciatus,"(Lacepède, 1801)",277826,Mullidae,Mulliformes,Teleostei,1,False,2
+Pegasus volitans,"Linnaeus, 1758",218163,Pegasidae,Dactylopteriformes,Teleostei,1,False,2
+Pempheris molucca,"Cuvier, 1829",277061,Pempheridae,Pempheriformes,Teleostei,1,False,2
+Pempheris nesogallica,"Cuvier, 1831",1022632,Pempheridae,Pempheriformes,Teleostei,1,False,2
+Phoxocampus belcheri,"(Kaup, 1856)",218031,Syngnathidae,Syngnathiformes,Teleostei,1,False,2
+Physiculus argyropastus,"Alcock, 1894",272484,Moridae,Gadiformes,Teleostei,1,False,2
+Pinjalo lewisi,"Randall, Allen & Anderson, 1987",277116,Lutjanidae,Eupercaria incertae sedis1,Teleostei,1,False,2
+Planiliza carinata,"(Valenciennes, 1836)",1509483,Mugilidae,Mugiliformes,Teleostei,1,False,2
+Platax pinnatus,"(Linnaeus, 1758)",218712,Ephippidae,Ephippiformes,Teleostei,1,False,2
+Plectorhinchus ceylonensis,"(Smith, 1956)",273482,Haemulidae,Eupercaria incertae sedis1,Teleostei,1,False,2
+Plectorhinchus diagrammus,"(Linnaeus, 1758)",273486,Haemulidae,Eupercaria incertae sedis1,Teleostei,1,False,2
+Plectorhinchus lineatus,"(Linnaeus, 1758)",273489,Haemulidae,Eupercaria incertae sedis1,Teleostei,1,False,2
+Plectorhinchus pictus,"(Tortonese, 1936)",367252,Haemulidae,Eupercaria incertae sedis1,Teleostei,1,False,2
+Stegastes lacrymatus,"(Quoy & Gaimard, 1825)",1551095,Pomacentridae,Ovalentaria incertae sedis,Teleostei,1,False,2
+Plicofollis argyropleuron,"(Valenciennes, 1840)",282296,Ariidae,Siluriformes,Teleostei,1,False,2
+Plicofollis layardi,"(Günther, 1866)",1043427,Ariidae,Siluriformes,Teleostei,1,False,2
+Polydactylus microstoma,"(Bleeker, 1851)",309705,Polynemidae,Polynemiformes,Teleostei,1,False,2
+Polynemus paradiseus,"Linnaeus, 1758",276918,Polynemidae,Polynemiformes,Teleostei,1,False,2
+Pomacentrus caeruleus,"Quoy & Gaimard, 1825",212993,Pomacentridae,Ovalentaria incertae sedis,Teleostei,1,False,2
+Pomadasys furcatus,"(Bloch & Schneider, 1801)",218558,Haemulidae,Eupercaria incertae sedis1,Teleostei,1,False,2
+Pristipomoides typus,"Bleeker, 1852",218507,Lutjanidae,Eupercaria incertae sedis1,Teleostei,1,False,2
+Pristotis obtusirostris,"(Günther, 1862)",277180,Pomacentridae,Ovalentaria incertae sedis,Teleostei,1,False,2
+Pseudamia amblyuroptera,"(Bleeker, 1856)",276896,Apogonidae,Apogoniformes,Teleostei,1,False,2
+Pseudanthias marcia,"Randall & Hoover, 1993",277467,Anthiadidae,Perciformes,Teleostei,1,False,2
+Pseudobalistes flavimarginatus,"(Rüppell, 1829)",219884,Balistidae,Tetraodontiformes,Teleostei,1,False,2
+Ptereleotris cyanops,"Kodeeswaran & Praveenraj, 2020",1494053,Gobiidae,Gobiiformes,Teleostei,1,False,2
+Pterocaesio chrysozona,"(Cuvier, 1830)",213662,Caesionidae,Eupercaria incertae sedis1,Teleostei,1,False,2
+Pterocaesio pisang,"(Bleeker, 1853)",213658,Caesionidae,Eupercaria incertae sedis1,Teleostei,1,False,2
+Pterocaesio tile,"(Cuvier, 1830)",213656,Caesionidae,Eupercaria incertae sedis1,Teleostei,1,False,2
+Pteroidichthys amboinensis,"Bleeker, 1856",282501,Scorpaenidae,Perciformes,Teleostei,1,False,2
+Pteropterus antennatus,"(Bloch, 1787)",1877675,Scorpaenidae,Perciformes,Teleostei,1,False,2
+Pteropterus radiatus,"(Cuvier, 1829)",401019,Scorpaenidae,Perciformes,Teleostei,1,False,2
+Pterotolithus maculatus,"(Cuvier, 1830)",282507,Sciaenidae,Eupercaria incertae sedis1,Teleostei,1,False,2
+Puntius amphibius,"(Valenciennes, 1842)",282514,Cyprinidae,Cypriniformes,Teleostei,0,False,2
+Ranzania laevis,"(Pennant, 1776)",127406,Molidae,Tetraodontiformes,Teleostei,1,False,2
+Rastrelliger brachysoma,"(Bleeker, 1851)",273807,Scombridae,Scombriformes,Teleostei,1,False,2
+Rastrelliger faughni,"Matsui, 1967",273808,Scombridae,Scombriformes,Teleostei,1,False,2
+Rhinecanthus rectangulus,"(Bloch & Schneider, 1801)",219886,Balistidae,Tetraodontiformes,Teleostei,1,False,2
+Rhinobatos schlegelii,"Müller & Henle, 1841",213640,Rhinobatidae,Rhinopristiformes,Elasmobranchii,1,False,2
+Rhinoptera javanica,"Müller & Henle, 1841",217429,Rhinopteridae,Myliobatiformes,Elasmobranchii,1,False,2
+Ostracion nasus,"Bloch, 1785",219906,Ostraciidae,Tetraodontiformes,Teleostei,1,False,2
+Samaris cristatus,"Gray, 1831",219818,Samaridae,Pleuronectiformes,Teleostei,1,False,2
+Sargocentron praslin,"(Lacepède, 1802)",217945,Holocentridae,Holocentriformes,Teleostei,1,False,2
+Saurida lessepsianus,"Russell, Golani & Tikochinski, 2015",932880,Harpadontidae,Aulopiformes,Teleostei,1,False,2
+Saurida nebulosa,"Valenciennes, 1850",217664,Harpadontidae,Aulopiformes,Teleostei,1,False,2
+Scarus quoyi,"Valenciennes, 1840",276058,Labridae,Labriformes,Teleostei,1,False,2
+Scolecenchelys macroptera,"(Bleeker, 1857)",282718,Ophichthidae,Anguilliformes,Teleostei,1,False,2
+Scolopsis aurata,"(Park, 1797)",276784,Nemipteridae,Spariformes,Teleostei,1,False,2
+Scolopsis taeniata,"(Cuvier, 1830)",712735,Nemipteridae,Spariformes,Teleostei,1,False,2
+Scolopsis xenochrous,"Günther, 1872",276792,Nemipteridae,Spariformes,Teleostei,1,False,2
+Scorpaena cardinalis,"Solander & Richardson, 1842",274702,Scorpaenidae,Perciformes,Teleostei,1,False,2
+Scyris indica,"Rüppell, 1830",1888072,Carangidae,Carangiformes,Teleostei,1,False,2
+Sillago soringa,"Dutt & Sujatha, 1982",273954,Sillaginidae,Moroniformes,Teleostei,1,False,2
+Solea elongata,"Day, 1877",219832,Soleidae,Pleuronectiformes,Teleostei,1,False,2
+Solea ovata,"Richardson, 1846",274311,Soleidae,Pleuronectiformes,Teleostei,1,False,2
+Sorsogona melanoptera,"Knapp & Wongratana, 1987",311606,Platycephalidae,Perciformes,Teleostei,1,False,2
+Stegastes lividus,"(Forster, 1801)",218848,Pomacentridae,Ovalentaria incertae sedis,Teleostei,1,False,2
+Stolephorus tamilensis,"Gangan, Pavan-Kumar, Jahageerdar & Jaiswar, 2020",1494190,Engraulidae,Clupeiformes,Teleostei,1,False,2
+Strongylura incisa,"(Valenciennes, 1846)",275981,Belonidae,Beloniformes,Teleostei,1,False,2
+Sufflamen chrysopterum,"(Bloch & Schneider, 1801)",276851,Balistidae,Tetraodontiformes,Teleostei,1,False,2
+Sunagocia carbunculus,"(Valenciennes, 1833)",712557,Platycephalidae,Perciformes,Teleostei,1,False,2
+Synanceia verrucosa,"Bloch & Schneider, 1801",215627,Synanceiidae,Perciformes,Teleostei,1,False,2
+Synodus dermatogenys,"Fowler, 1912",217667,Synodontidae,Aulopiformes,Teleostei,1,False,2
+Synodus sageneus,"Waite, 1905",272138,Synodontidae,Aulopiformes,Teleostei,1,False,2
+Systomus sarana,"(Hamilton, 1822)",321753,Cyprinidae,Cypriniformes,Teleostei,0,False,2
+Taeniamia fucata,"(Cantor, 1849)",1010872,Apogonidae,Apogoniformes,Teleostei,1,False,2
+Taeniamia macroptera,"(Cuvier, 1828)",1022618,Apogonidae,Apogoniformes,Teleostei,1,False,2
+Tetraroge nigra,"(Cuvier, 1829)",1526388,Tetrarogidae,Perciformes,Teleostei,1,False,2
+Thalassoma jansenii,"(Bleeker, 1856)",273582,Labridae,Labriformes,Teleostei,1,False,2
+Thryssa polybranchialis,"Wongratana, 1983",275560,Engraulidae,Clupeiformes,Teleostei,1,False,2
+Thunnus obesus,"(Lowe, 1839)",127028,Scombridae,Scombriformes,Teleostei,1,False,2
+Thysanophrys celebica,"(Bleeker, 1855)",218157,Platycephalidae,Perciformes,Teleostei,1,False,2
+Thysanophrys chiltonae,"Schultz, 1966",218156,Platycephalidae,Perciformes,Teleostei,1,False,2
+Torpedo panthera,"Olfers, 1831",217381,Torpedinidae,Torpediniformes,Elasmobranchii,1,False,2
+Torquigener brevipinnis,"(Regan, 1903)",278265,Tetraodontidae,Tetraodontiformes,Teleostei,1,False,2
+Trichogaster fasciata,"Bloch & Schneider, 1801",315877,Osphronemidae,Anabantiformes,Teleostei,0,False,2
+Tripodichthys angustifrons,"(Hollard, 1854)",283055,Triacanthidae,Tetraodontiformes,Teleostei,1,False,2
+Turrum coeruleopinnatum,"(Rüppell, 1830)",1802011,Carangidae,Carangiformes,Teleostei,1,False,2
+Tylosurus melanotus,"(Bleeker, 1850)",213650,Belonidae,Beloniformes,Teleostei,1,False,2
+Upeneus guttatus,"(Day, 1868)",1013371,Mullidae,Mulliformes,Teleostei,1,False,2
+Upeneus japonicus,"(Houttuyn, 1782)",218694,Mullidae,Mulliformes,Teleostei,1,False,2
+Upeneus supravittatus,"Uiblein & Heemstra, 2010",474986,Mullidae,Mulliformes,Teleostei,1,False,2
+Upeneus taeniopterus,"Cuvier, 1829",218685,Mullidae,Mulliformes,Teleostei,1,False,2
+Uranoscopus cognatus,"Cantor, 1849",274034,Uranoscopidae,Uranoscopiformes,Teleostei,1,False,2
+Uraspis helvola,"(Forster, 1801)",218449,Carangidae,Carangiformes,Teleostei,1,False,2
+Uraspis uraspis,"(Günther, 1860)",218448,Carangidae,Carangiformes,Teleostei,1,False,2
+Variola albimarginata,"Baissac, 1953",218305,Epinephelidae,Perciformes,Teleostei,1,False,2
+Variola louti,"(Forsskål, 1775)",218304,Epinephelidae,Perciformes,Teleostei,1,False,2
+Velifer hypselopterus,"Bleeker, 1879",217887,Veliferidae,Lampriformes,Teleostei,1,False,2
+Xanthichthys ringens,"(Linnaeus, 1758)",159486,Balistidae,Tetraodontiformes,Teleostei,1,False,2
+Xyrichtys novacula,"(Linnaeus, 1758)",126971,Labridae,Labriformes,Teleostei,1,False,2
+Zanclus cornutus,"(Linnaeus, 1758)",220083,Zanclidae,Acanthuriformes,Teleostei,1,False,2
+Zebrias synapturoides,"(Jenkins, 1910)",277590,Soleidae,Pleuronectiformes,Teleostei,1,False,2
