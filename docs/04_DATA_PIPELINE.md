@@ -55,7 +55,7 @@ Rough bounding box: lat 7.9–13.6, lon 76.9–80.6. Clip land-only points by re
 | Month range | 1–12 or NULL | Critical |
 | Source coverage | 100% of rows have a source_id | Critical |
 | Image licence | 100% of images have author + licence | Critical |
-| Landing totals | The group sum equals the PDF total (±1 t) for each CMFRI year | Critical |
+| Landing totals | The group sum equals the PDF total (±5 t, since CMFRI rounds its totals) for each CMFRI year | Critical |
 | Spelling variants | Fuzzy match (rapidfuzz ≥ 92) between species names that differ, written to a report for review | Warning |
 | Tamil coverage | % of species with a preferred `ta` name | Info (target ≥ 60%) |
 | Image coverage | % of species with a primary image | Info (target ≥ 70%) |
