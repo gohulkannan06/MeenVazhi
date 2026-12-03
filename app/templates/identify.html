@@ -1,0 +1,100 @@
+{% extends "base.html" %}
+{% from "_macros.html" import species_card with context %}
+{% block title %}{{ t('identify_title') }}{% endblock %}
+{% set SHAPE_SVG = {
+  'fusiform':  'M4 20 Q20 6 44 14 L56 6 L54 20 L56 34 L44 26 Q20 34 4 20Z',
+  'elongated': 'M2 20 Q24 13 48 18 L58 12 L56 20 L58 28 L48 22 Q24 27 2 20Z',
+  'deep':      'M8 20 Q20 0 40 12 L54 6 L52 20 L54 34 L40 28 Q20 40 8 20Z',
+  'eel':       'M2 22 Q12 12 22 20 T42 20 T58 18 L58 22 Q50 26 42 24 T22 24 T2 24Z',
+  'flatfish':  'M6 20 Q22 4 44 12 L56 8 L56 32 L44 28 Q22 36 6 20Z M14 16 a2 2 0 1 0 0.1 0 M18 13 a2 2 0 1 0 0.1 0',
+  'ray':       'M30 6 Q52 16 58 22 Q40 24 32 26 L30 38 L28 26 Q20 24 2 22 Q8 16 30 6Z',
+  'shark':     'M2 22 Q20 14 40 18 L36 6 L46 18 L54 10 L52 22 L58 32 L46 24 Q20 30 2 22Z'
+} %}
+{% macro chip(name, value, label, svg=None) %}
+  <input type="radio" class="btn-check" name="{{ name }}" id="{{ name }}-{{ value or 'any' }}" value="{{ value }}"
+         autocomplete="off" {{ 'checked' if (args.get(name) or '') == value }}>
+  <label class="btn btn-outline-primary id-chip" for="{{ name }}-{{ value or 'any' }}">
+    {% if svg %}<svg viewBox="0 0 60 40" aria-hidden="true"><path d="{{ svg }}"/></svg>{% endif %}
+    <span>{{ label }}</span>
+  </label>
+{% endmacro %}
+
+{% block content %}
+<div class="container pt-4">
+  <h1 class="h3">{{ t('identify_title') }}</h1>
+  <p class="text-muted">{{ t('identify_intro') }}</p>
+  {% for e in errors %}<div class="alert alert-warning py-2">{{ e }}</div>{% endfor %}
+
+  <form id="identify-form" action="{{ url_for('web.identify_page') }}" class="mb-4">
+    <fieldset class="mb-3">
+      <legend class="h6">{{ t('q_shape') }}</legend>
+      <div class="d-flex flex-wrap gap-2">
+        {{ chip('shape', '', t('any')) }}
+        {% for s in ['fusiform', 'elongated', 'deep', 'eel', 'flatfish', 'ray', 'shark'] %}{{ chip('shape', s, t('shape_' ~ s), SHAPE_SVG[s]) }}{% endfor %}
+      </div>
+    </fieldset>
+    <fieldset class="mb-3">
+      <legend class="h6">{{ t('q_size') }}</legend>
+      <div class="d-flex flex-wrap gap-2">
+        {{ chip('size', '', t('any')) }}
+        {% for s in ['small', 'medium', 'large'] %}{{ chip('size', s, t('size_' ~ s)) }}{% endfor %}
+      </div>
+    </fieldset>
+    <fieldset class="mb-3">
+      <legend class="h6">{{ t('q_water') }}</legend>
+      <div class="d-flex flex-wrap gap-2">
+        {{ chip('water', '', t('any')) }}
+        {% for s in ['surface', 'bottom', 'reef'] %}{{ chip('water', s, t('water_' ~ s)) }}{% endfor %}
+      </div>
+    </fieldset>
+    <fieldset class="mb-3">
+      <legend class="h6">{{ t('q_where') }}</legend>
+      <div class="row g-2" style="max-width: 560px">
+        <div class="col-7">
+          <select class="form-select" name="location" aria-label="{{ t('choose_location') }}">
+            <option value="">{{ t('all_locations') }}</option>
+            {% for l in locations %}
+              <option value="{{ l.slug }}" {{ 'selected' if args.get('location') == l.slug }}>{{ pick(l.name_ta, l.name_en) }}</option>
+            {% endfor %}
+          </select>
+        </div>
+        <div class="col-5">
+          <select class="form-select" name="month" aria-label="{{ t('choose_month') }}">
+            <option value="">{{ t('any') }}</option>
+            {% for m in range(1, 13) %}
+              <option value="{{ m }}" {{ 'selected' if args.get('month') == m|string }}>{{ month_name(m) }}</option>
+            {% endfor %}
+          </select>
+        </div>
+      </div>
+    </fieldset>
+    <button class="btn btn-primary" type="submit">{{ t('find_matches') }}</button>
+    <a class="btn btn-link" href="{{ url_for('web.identify_page') }}">{{ t('clear') }}</a>
+  </form>
+
+  <div id="identify-results">
+  {% if view is none %}
+    <div class="alert alert-light border">{{ t('identify_prompt') }}</div>
+  {% else %}
+    <h2 class="h5">{{ t('n_matches', n=view.total) }}</h2>
+    {% if not view.results %}<div class="alert alert-light border">{{ t('no_results') }}</div>{% endif %}
+    <div class="row row-cols-2 row-cols-md-3 row-cols-xl-5 g-3">
+      {% for s in view.results %}<div class="col">{{ species_card(s, show_evidence=False) }}</div>{% endfor %}
+    </div>
+    <p class="small text-muted mt-3">{{ t('identify_note') }}</p>
+  {% endif %}
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script>
+  // Re-run the search as soon as a chip changes; the form still works without JS.
+  document.querySelectorAll("#identify-form input, #identify-form select").forEach(el =>
+    el.addEventListener("change", () => {
+      const f = document.getElementById("identify-form");
+      const params = new URLSearchParams(new FormData(f));
+      [...params.keys()].forEach(k => { if (!params.get(k)) params.delete(k); });
+      location.search = params.toString();
+    }));
+</script>
+{% endblock %}

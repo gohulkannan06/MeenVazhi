@@ -35,6 +35,11 @@ def ensure_downloaded() -> None:
             path.write_bytes(res.content)
 
 
+# FishBase BodyShapeI -> the app's identify-by-features vocabulary
+SHAPES = {"elongated": "elongated", "fusiform / normal": "fusiform", "short and / or deep": "deep",
+          "eel-like": "eel", "other": "other", "other (see remarks)": "other"}
+
+
 def clean(name: str | None) -> str:
     return " ".join((name or "").replace("\xa0", " ").split())
 
@@ -53,11 +58,11 @@ def main() -> None:
 
     facts = con.execute("""
         select o.scientific_name, fb.SpecCode, fb.FBname, fb.Length, fb.DepthRangeShallow, fb.DepthRangeDeep,
-               fb.DemersPelag, fb.Importance
+               fb.DemersPelag, fb.Importance, fb.BodyShapeI
         from ours o join fb on lower(fb.Genus || ' ' || fb.Species) = lower(o.scientific_name)
     """).fetchall()
     fact_rows = []
-    for sci, code, fbname, length, dmin, dmax, habitat, importance in facts:
+    for sci, code, fbname, length, dmin, dmax, habitat, importance, shape in facts:
         fact_rows.append({
             "scientific_name": sci, "fishbase_spec_code": code, "fb_name": clean(fbname),
             "max_length_cm": length if length else "",
@@ -65,6 +70,7 @@ def main() -> None:
             "depth_max_m": int(dmax) if dmax is not None else "",
             "habitat": habitat if habitat and habitat != "unknown" else "",
             "fishery_importance": clean(importance),
+            "body_shape": SHAPES.get((shape or "").lower(), ""),
         })
     write_csv(PROCESSED / "species_facts.csv", fact_rows)
 

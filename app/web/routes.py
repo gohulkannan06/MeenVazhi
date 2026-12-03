@@ -60,6 +60,19 @@ def search_page():
     return render_template("search.html", q=q, results=results)
 
 
+@bp.get("/identify")
+def identify_page():
+    from ..services.identify import identify, parse_filters
+
+    kw, errors = parse_filters(request.args)
+    if errors:
+        kw = {}
+    chosen = any(v is not None for v in kw.values())
+    view = identify(**kw) if chosen else None
+    return render_template("identify.html", view=view, args=request.args, locations=_locations(),
+                           errors=errors)
+
+
 @bp.get("/map")
 def map_page():
     locs = _locations()

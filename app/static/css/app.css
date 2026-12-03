@@ -89,3 +89,7 @@ html[lang="ta"] body { line-height: 1.65; }
 @media (max-width: 576px) {
   .species-card .ta { font-size: 1rem; }
 }
+
+/* identify-by-features chips */
+.id-chip { display: inline-flex; flex-direction: column; align-items: center; gap: .15rem; min-width: 6.5rem; font-size: .85rem; }
+.id-chip svg { width: 60px; height: 40px; fill: currentColor; opacity: .85; }

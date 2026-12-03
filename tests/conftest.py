@@ -25,12 +25,14 @@ def _seed():
     db.session.flush()
 
     vanjiram = Species(scientific_name="Scomberomorus commerson", aphia_id=127026, family="Scombridae",
-                       resource_group_id=seer.id)
+                       resource_group_id=seer.id, taxon_group="finfish", order_name="Scombriformes",
+                       body_shape="fusiform", max_length_cm=240, habitat="reef-associated")
     vanjiram.names = [SpeciesName(lang="en", name="Narrow-barred Spanish mackerel", is_preferred=True),
                       SpeciesName(lang="ta", name="வஞ்சிரம்", is_preferred=True),
                       SpeciesName(lang="ta_latn", name="Vanjiram", is_preferred=True)]
     whale = Species(scientific_name="Rhincodon typus", aphia_id=105847, family="Rhincodontidae",
-                    taxon_group="shark_ray")
+                    taxon_group="shark_ray", order_name="Orectolobiformes", max_length_cm=2000,
+                    habitat="pelagic-oceanic")
     whale.names = [SpeciesName(lang="en", name="Whale shark", is_preferred=True)]
     whale.conservation = ConservationStatus(wpa_schedule="I", note_en="Protected")
     db.session.add_all([vanjiram, whale])

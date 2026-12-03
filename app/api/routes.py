@@ -112,3 +112,13 @@ def offline_pack(slug: str):
     meta = catalogue.meta()
     return {"location": loc.to_dict(), "data_version": meta["data_version"], "lang": current_lang(),
             "species_ids": species_ids, "page_urls": page_urls, "image_urls": image_urls}
+
+
+@bp.get("/identify")
+def identify_species():
+    from ..services.identify import identify, parse_filters
+
+    kw, errors = parse_filters(request.args)
+    if errors:
+        abort(400, description="; ".join(errors))
+    return identify(**kw)
