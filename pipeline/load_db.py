@@ -11,8 +11,10 @@ import sys
 from app import create_app
 from app.extensions import db
 from app.models import (ConservationStatus, DataMeta, FishingBanPeriod, Image, Location, Occurrence,
-                        ResourceGroup, Source, Species, SpeciesName, StateLanding)
+                        ResourceGroup, Sighting, Source, Species, SpeciesName, StateLanding)
 from pipeline.common import MANUAL, PROCESSED, read_csv
+from pipeline.literature import INPUT as LIT_INPUT
+from pipeline.literature import validate as validate_literature
 
 LOAD_ORDER_DELETE = [Occurrence, StateLanding, Image, SpeciesName, ConservationStatus, Species,
                      ResourceGroup, FishingBanPeriod, Location, DataMeta, Source]
@@ -22,8 +24,21 @@ def taxon_group(class_name: str) -> str:
     return "shark_ray" if class_name in ("Elasmobranchii", "Holocephali") else "finfish"
 
 
+def _stash_sightings() -> list[dict]:
+    """Sightings are user data: remember them by stable keys before the catalogue is rebuilt."""
+    rows = []
+    for s in Sighting.query.all():
+        sp = db.session.get(Species, s.species_id) if s.species_id else None
+        loc = db.session.get(Location, s.location_id)
+        rows.append({c.name: getattr(s, c.name) for c in Sighting.__table__.columns}
+                    | {"_sci": sp.scientific_name if sp else None, "_slug": loc.slug if loc else None})
+    db.session.query(Sighting).delete()
+    return rows
+
+
 def load() -> dict:
     counts = {}
+    stashed = _stash_sightings()
     for model in LOAD_ORDER_DELETE:
         db.session.query(model).delete()
 
@@ -152,11 +167,16 @@ def load() -> dict:
     counts["images"] = n_img
 
     n_occ = 0
-    for fname in ("occurrences_obis_gbif.csv", "occurrences_literature.csv"):
+    lit_rows = []
+    if LIT_INPUT.exists():
+        lit_rows, lit_errors = validate_literature(read_csv(LIT_INPUT))
+        for e in lit_errors:
+            print("  literature_records.csv skipped", e)
+    for fname in ("occurrences_obis_gbif.csv", "literature_records.csv"):
         path = PROCESSED / fname
-        if not path.exists():
+        if fname == "occurrences_obis_gbif.csv" and not path.exists():
             continue
-        for r in read_csv(path):
+        for r in (read_csv(path) if fname.startswith("occurrences") else lit_rows):
             sp = species.get(r["scientific_name"])
             if not sp:
                 continue
@@ -169,6 +189,26 @@ def load() -> dict:
                 quantity_kg=r.get("quantity_kg") or None, notes=r.get("notes") or None))
             n_occ += 1
     counts["occurrences"] = n_occ
+    db.session.flush()
+
+    n_sight = 0
+    for row in stashed:
+        loc = locs.get(row.pop("_slug"))
+        sci = row.pop("_sci")
+        if loc is None:
+            print(f"  sighting {row['id']} dropped: its location no longer exists")
+            continue
+        row["location_id"] = loc.id
+        row["species_id"] = species[sci].id if sci in species else None
+        s = Sighting(**row)
+        db.session.add(s)
+        n_sight += 1
+        if s.status == "approved" and s.species_id:
+            db.session.add(Occurrence(species_id=s.species_id, location_id=loc.id, month=s.observed_on.month,
+                                      year=s.observed_on.year, evidence_type="field_observation",
+                                      confidence="low", source_id=src["COMMUNITY_SIGHTINGS"].id,
+                                      record_count=1, external_ref=f"sighting:{s.id}"))
+    counts["sightings kept"] = n_sight
 
     for r in read_csv(MANUAL / "fishing_ban_periods.csv"):
         db.session.add(FishingBanPeriod(coast=r["coast"], start_month=int(r["start_month"]),

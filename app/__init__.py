@@ -1,7 +1,7 @@
 from flask import Flask
 
 from .config import Config
-from .extensions import db, migrate
+from .extensions import db, limiter, login_manager, migrate
 
 
 def create_app(config_class: type = Config) -> Flask:
@@ -12,7 +12,12 @@ def create_app(config_class: type = Config) -> Flask:
     db.init_app(app)
     from . import models  # noqa: F401  (register tables with SQLAlchemy)
     migrate.init_app(app, db)
+    login_manager.init_app(app)
+    limiter.init_app(app)
+    if not (app.debug or app.testing) and app.config["SECRET_KEY"] == "dev-only-not-secret":
+        app.logger.warning("SECRET_KEY is the development default; set it in .env before deploying")
 
+    from .admin.routes import bp as admin_bp
     from .api.routes import bp as api_bp
     from .pwa import bp as pwa_bp
     from .web.routes import bp as web_bp
@@ -20,8 +25,13 @@ def create_app(config_class: type = Config) -> Flask:
     app.register_blueprint(api_bp, url_prefix="/api")
     app.register_blueprint(web_bp)
     app.register_blueprint(pwa_bp)
+    app.register_blueprint(admin_bp)
+
+    from .cli import register_cli
+    register_cli(app)
 
     from . import i18n
+    from .security import csrf_token
     from .models import DataMeta
 
     @app.context_processor
@@ -30,7 +40,7 @@ def create_app(config_class: type = Config) -> Flask:
             row = db.session.get(DataMeta, "data_version")
             return row.meta_value if row else None
         return {"t": i18n.translate, "month_name": i18n.month_name, "pick": i18n.pick,
-                "lang": i18n.current_lang(), "data_version": data_version}
+                "lang": i18n.current_lang(), "data_version": data_version, "csrf_token": csrf_token}
 
     @app.get("/health")
     def health():

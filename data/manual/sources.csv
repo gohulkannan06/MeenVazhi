@@ -12,3 +12,5 @@ TEAM_SEED,MeenVazhi team seed list of commercially important species with common
 TN_FISHING_BAN,Annual fishing ban period for mechanised boats (Tamil Nadu east and west coasts) - verify against current G.O.,,Govt. of Tamil Nadu / Ministry of Fisheries,2026,https://fisheries.tn.gov.in,government,,2026-12-03
 WPA_1972,"Wildlife (Protection) Act, 1972, Schedule I (as amended 2022) - verify species list against gazette",,Govt. of India (MoEFCC),2022,https://moef.gov.in,government,,2026-12-03
 FISHBASE,FishBase (species facts and common names; release 04/2025),"Froese, R. and D. Pauly (eds.)",FishBase.org,2025,https://www.fishbase.se,dataset,CC-BY-NC 3.0,2026-12-03
+INATURALIST,iNaturalist taxon photos (Creative Commons licensed; photographer credited per image),,iNaturalist,2026,https://www.inaturalist.org,dataset,Per-photo CC licence,2026-12-03
+COMMUNITY_SIGHTINGS,MeenVazhi community sightings (moderated by the project team),,MeenVazhi,,,field,Contributors agree to share for research,

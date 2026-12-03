@@ -1,0 +1,21 @@
+{% extends "admin/_base.html" %}
+{% block title %}Import records{% endblock %}
+{% block admin %}
+<h1 class="h4">Import literature / landing / field records</h1>
+<p>Upload a CSV with the columns of <code>data/manual/literature_records.csv</code>
+  (see <code>docs/DATA_ENTRY.md</code>). Nothing is saved unless every row passes.
+  Each source must already be listed in <code>sources.csv</code> and loaded.</p>
+<form method="post" enctype="multipart/form-data" class="d-flex gap-2 mb-4">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+  <input class="form-control w-auto" type="file" name="file" accept=".csv,text/csv" required>
+  <button class="btn btn-primary">Validate and import</button>
+</form>
+{% if result %}
+  {% if result.saved %}
+    <div class="alert alert-success">{{ result.good }} rows saved to literature_records.csv; {{ result.loaded }} loaded into the database now.</div>
+  {% else %}
+    <div class="alert alert-warning">{{ result.errors|length }} of {{ result.total }} rows have problems. Nothing was saved.</div>
+    <ul class="small">{% for e in result.errors %}<li>{{ e }}</li>{% endfor %}</ul>
+  {% endif %}
+{% endif %}
+{% endblock %}

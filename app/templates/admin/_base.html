@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container pt-4">
+  {% if current_user.is_authenticated %}
+  <div class="d-flex align-items-center gap-3 mb-3 border-bottom pb-2">
+    <strong>Admin</strong>
+    <a href="{{ url_for('admin.dashboard') }}">Dashboard</a>
+    <a href="{{ url_for('admin.sightings') }}">Sightings</a>
+    <a href="{{ url_for('admin.import_records') }}">Import records</a>
+    <form class="ms-auto" method="post" action="{{ url_for('admin.logout') }}">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+      <button class="btn btn-sm btn-outline-secondary">Log out {{ current_user.username }}</button>
+    </form>
+  </div>
+  {% endif %}
+  {% with msgs = get_flashed_messages(with_categories=true) %}
+    {% for cat, m in msgs %}<div class="alert alert-{{ cat }} py-2">{{ m }}</div>{% endfor %}
+  {% endwith %}
+  {% block admin %}{% endblock %}
+</div>
+{% endblock %}

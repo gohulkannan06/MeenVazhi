@@ -2,10 +2,11 @@ from datetime import date
 
 from flask import Blueprint, abort, make_response, redirect, render_template, request, url_for
 
-from ..extensions import db
+from ..extensions import db, limiter
 from ..i18n import LANGS
 from ..models import Location, Source, Species
 from ..services import catalogue
+from ..security import csrf_protect
 from ..services.search import search
 
 bp = Blueprint("web", __name__)
@@ -71,6 +72,32 @@ def identify_page():
     view = identify(**kw) if chosen else None
     return render_template("identify.html", view=view, args=request.args, locations=_locations(),
                            errors=errors)
+
+
+@bp.route("/sighting", methods=["GET", "POST"])
+@limiter.limit("5 per hour", methods=["POST"])
+@csrf_protect
+def sighting():
+    """Anyone can report a fish they saw; it shows up only after an admin approves it."""
+    from ..services.sightings import SightingError, submit
+
+    error, done = None, False
+    form = request.form if request.method == "POST" else request.args
+    if request.method == "POST":
+        if form.get("website"):  # honeypot field, hidden from people
+            abort(400)
+        try:
+            submit(form.get("location", ""), form.get("observed_on", ""), form.get("species_id"),
+                   form.get("species_text", ""), form.get("observer_name", ""), form.get("notes", ""),
+                   request.files.get("photo"))
+            done = True
+        except SightingError as exc:
+            error = str(exc)
+    sp = None
+    if form.get("species_id", "").isdigit():
+        sp = db.session.get(Species, int(form["species_id"]))
+    return render_template("sighting.html", locations=_locations(), form=form, error=error, done=done,
+                           sp=catalogue.species_card(sp) if sp else None, today=date.today().isoformat())
 
 
 @bp.get("/map")

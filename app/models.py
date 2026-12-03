@@ -5,6 +5,8 @@ from datetime import datetime, timezone
 
 from sqlalchemy import CheckConstraint, Enum, UniqueConstraint
 
+from flask_login import UserMixin
+
 from .extensions import db
 
 EVIDENCE_TYPES = ("landing_record", "literature", "occurrence_record", "checklist", "field_observation")
@@ -241,7 +243,7 @@ class Sighting(db.Model):
     created_at = db.Column(db.DateTime, default=_now)
 
 
-class Admin(db.Model):
+class Admin(UserMixin, db.Model):
     __tablename__ = "admins"
     id = db.Column(db.Integer, primary_key=True)
     username = db.Column(db.String(60), unique=True, nullable=False)

@@ -1,0 +1,20 @@
+{% extends "admin/_base.html" %}
+{% block title %}Admin{% endblock %}
+{% block admin %}
+<h1 class="h4">Dashboard</h1>
+<div class="row g-3 mb-4">
+  {% for label, n in [('Species', meta.counts.species), ('Locations', meta.counts.locations),
+                      ('Occurrence rows', meta.counts.occurrences),
+                      ('Sightings waiting', by_status.get('pending', 0))] %}
+  <div class="col-6 col-md-3"><div class="card"><div class="card-body">
+    <div class="small text-muted">{{ label }}</div><div class="fs-3">{{ n }}</div></div></div></div>
+  {% endfor %}
+</div>
+<p>Data version <code>{{ meta.data_version }}</code>, updated {{ meta.last_updated }}.
+   Approving sightings or importing records raises the version so installed apps offer an update.</p>
+<h2 class="h6">Evidence rows by type</h2>
+<table class="table table-sm w-auto">
+  {% for k, v in evidence | dictsort %}<tr><td>{{ k }}</td><td class="text-end">{{ v }}</td></tr>{% endfor %}
+</table>
+<p class="small text-muted">Run <code>python -m pipeline.qa</code> for the full data-quality report.</p>
+{% endblock %}

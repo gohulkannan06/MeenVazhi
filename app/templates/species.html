@@ -55,6 +55,7 @@
       {% set feat = pick(sp.facts.identifying_features_ta, sp.facts.identifying_features_en) %}
       {% if feat %}<p class="mt-3">{{ feat }}</p>{% endif %}
       <button class="btn btn-sm btn-outline-secondary mt-3" type="button" id="share-btn">↗ {{ t('share') }}</button>
+      <a class="btn btn-sm btn-outline-primary mt-3" href="{{ url_for('web.sighting', species_id=sp.id) }}">📷 {{ t('seen_this') }}</a>
     </div>
   </div>
 

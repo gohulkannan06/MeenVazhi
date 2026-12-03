@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% block title %}{{ t('sighting_title') }}{% endblock %}
+{% block content %}
+<div class="container pt-4" style="max-width: 640px">
+  <h1 class="h3">{{ t('sighting_title') }}</h1>
+  {% if done %}
+    <div class="alert alert-success">✅ {{ t('sighting_thanks') }}</div>
+    <a class="btn btn-outline-primary" href="{{ url_for('web.sighting') }}">{{ t('sighting_another') }}</a>
+  {% else %}
+  <p class="text-muted">{{ t('sighting_intro') }}</p>
+  {% if error %}<div class="alert alert-warning">{{ t(error) }}</div>{% endif %}
+  <form method="post" enctype="multipart/form-data" action="{{ url_for('web.sighting') }}">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <div class="d-none" aria-hidden="true"><input name="website" tabindex="-1" autocomplete="off"></div>
+    {% if sp %}
+      <input type="hidden" name="species_id" value="{{ sp.id }}">
+      <div class="alert alert-light border">🐟 <strong>{{ pick(sp.ta, sp.en) or sp.scientific }}</strong>
+        <em class="text-muted">{{ sp.scientific }}</em></div>
+    {% else %}
+      <div class="mb-3">
+        <label class="form-label" for="species_text">{{ t('sighting_species') }}</label>
+        <input class="form-control" id="species_text" name="species_text" maxlength="150" required
+               value="{{ form.get('species_text', '') }}" placeholder="{{ t('search_placeholder') }}">
+      </div>
+    {% endif %}
+    <div class="row g-3 mb-3">
+      <div class="col-sm-7">
+        <label class="form-label" for="location">{{ t('choose_location') }}</label>
+        <select class="form-select" id="location" name="location" required>
+          <option value=""></option>
+          {% for l in locations %}
+          <option value="{{ l.slug }}" {{ 'selected' if form.get('location') == l.slug }}>{{ pick(l.name_ta, l.name_en) }}</option>
+          {% endfor %}
+        </select>
+      </div>
+      <div class="col-sm-5">
+        <label class="form-label" for="observed_on">{{ t('sighting_date') }}</label>
+        <input class="form-control" type="date" id="observed_on" name="observed_on" required max="{{ today }}"
+               value="{{ form.get('observed_on', today) }}">
+      </div>
+    </div>
+    <div class="mb-3">
+      <label class="form-label" for="photo">{{ t('sighting_photo') }}</label>
+      <input class="form-control" type="file" id="photo" name="photo" accept="image/*" capture="environment">
+      <div class="form-text">{{ t('sighting_photo_help') }}</div>
+    </div>
+    <div class="mb-3">
+      <label class="form-label" for="notes">{{ t('sighting_notes') }}</label>
+      <textarea class="form-control" id="notes" name="notes" maxlength="500" rows="2">{{ form.get('notes', '') }}</textarea>
+    </div>
+    <div class="mb-3">
+      <label class="form-label" for="observer_name">{{ t('sighting_name') }}</label>
+      <input class="form-control" id="observer_name" name="observer_name" maxlength="100" value="{{ form.get('observer_name', '') }}">
+      <div class="form-text">{{ t('sighting_name_help') }}</div>
+    </div>
+    <button class="btn btn-primary btn-lg" type="submit">{{ t('sighting_submit') }}</button>
+  </form>
+  {% endif %}
+</div>
+{% endblock %}

@@ -24,8 +24,13 @@ class Config:
     SQLALCHEMY_ENGINE_OPTIONS = {"pool_pre_ping": True}
     JSON_AS_ASCII = False  # keep Tamil text readable in JSON responses
     MAX_CONTENT_LENGTH = 5 * 1024 * 1024  # 5 MB uploads (sightings photos)
+    UPLOAD_DIR = BASE_DIR / "instance" / "uploads"  # outside /static: photos are shown to admins only
+    SESSION_COOKIE_HTTPONLY = True
+    SESSION_COOKIE_SAMESITE = "Lax"
+    SESSION_COOKIE_SECURE = os.getenv("SESSION_COOKIE_SECURE", "0") == "1"  # set 1 behind HTTPS
 
 
 class TestConfig(Config):
     TESTING = True
     SQLALCHEMY_DATABASE_URI = "sqlite:///:memory:"
+    RATELIMIT_ENABLED = False

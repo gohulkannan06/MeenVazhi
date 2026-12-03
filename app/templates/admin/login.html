@@ -1,0 +1,13 @@
+{% extends "admin/_base.html" %}
+{% block title %}Admin login{% endblock %}
+{% block admin %}
+<form method="post" class="mx-auto" style="max-width: 360px">
+  <h1 class="h4">Admin login</h1>
+  <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+  <div class="mb-2"><label class="form-label" for="u">Username</label>
+    <input class="form-control" id="u" name="username" autocomplete="username" required></div>
+  <div class="mb-3"><label class="form-label" for="p">Password</label>
+    <input class="form-control" id="p" type="password" name="password" autocomplete="current-password" required></div>
+  <button class="btn btn-primary w-100">Log in</button>
+</form>
+{% endblock %}

@@ -1,0 +1,43 @@
+{% extends "admin/_base.html" %}
+{% block title %}Sightings{% endblock %}
+{% block admin %}
+<h1 class="h4">Sightings</h1>
+<ul class="nav nav-pills mb-3">
+  {% for st in ['pending', 'approved', 'rejected'] %}
+  <li class="nav-item"><a class="nav-link {{ 'active' if st == status }}" href="{{ url_for('admin.sightings', status=st) }}">{{ st|capitalize }}</a></li>
+  {% endfor %}
+</ul>
+{% if not rows %}<p class="text-muted">Nothing here.</p>{% endif %}
+{% for s in rows %}
+<div class="card mb-3"><div class="card-body d-flex flex-wrap gap-3">
+  {% if s.photo_path %}
+    <a href="{{ url_for('admin.sighting_photo', sid=s.id) }}" target="_blank">
+      <img src="{{ url_for('admin.sighting_photo', sid=s.id) }}" alt="sighting photo" style="width: 180px; border-radius: .5rem"></a>
+  {% endif %}
+  <div class="flex-grow-1">
+    <div><strong>#{{ s.id }}</strong> · {{ locs[s.location_id].name_en }} · {{ s.observed_on }}
+      <span class="text-muted small">· sent {{ s.created_at.strftime('%Y-%m-%d') }}{% if s.observer_name %} by {{ s.observer_name }}{% endif %}</span></div>
+    <div>Species: {% if s.species_id %}<a href="{{ url_for('web.species', species_id=s.species_id) }}">#{{ s.species_id }}</a>{% endif %}
+      {% if s.species_text %}“{{ s.species_text }}”{% endif %}</div>
+    {% if s.notes %}<div class="small">{{ s.notes }}</div>{% endif %}
+    {% if status != 'rejected' %}
+    <form class="d-flex flex-wrap gap-2 mt-2" method="post" action="{{ url_for('admin.moderate', sid=s.id, action='approve', status=status) }}">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+      {% if not s.species_id %}
+      <select name="species_id" class="form-select form-select-sm w-auto" required>
+        <option value="">Choose species…</option>
+        {% for g in guesses.get(s.id, []) %}<option value="{{ g.id }}">{{ g.scientific_name }} ({{ g.preferred_name('en') or '' }})</option>{% endfor %}
+      </select>
+      <input name="species_id" class="form-control form-control-sm w-auto" placeholder="or species id" inputmode="numeric">
+      {% endif %}
+      {% if status == 'pending' %}<button class="btn btn-sm btn-success">Approve</button>{% endif %}
+    </form>
+    <form class="mt-2" method="post" action="{{ url_for('admin.moderate', sid=s.id, action='reject', status=status) }}">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+      <button class="btn btn-sm btn-outline-danger">Reject</button>
+    </form>
+    {% endif %}
+  </div>
+</div></div>
+{% endfor %}
+{% endblock %}
