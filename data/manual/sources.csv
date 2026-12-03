@@ -5,3 +5,9 @@ CMFRI_TN_2017,Marine fish landings in Tamil Nadu for the year 2017 (in tonnes),,
 CMFRI_TN_2018,Marine fish landings in Tamil Nadu for the year 2018 (in tonnes),,ICAR-CMFRI,2019,https://cmfri.org.in/tamilnadu2018,government,Cite ICAR-CMFRI,2026-12-03
 CMFRI_PY_2015,Marine fish landings in Puducherry for the year 2015 (in tonnes),,ICAR-CMFRI,2016,https://cmfri.org.in/po2015,government,Cite ICAR-CMFRI,2026-12-03
 CMFRI_MFIS265_2025,Temporal trends and recent patterns in marine fish landings of Tamil Nadu and Puducherry (MFIS Technical & Extension Series No. 265),"Varghese, E.; Jayasankar, J.; Vinod, K.; et al.",ICAR-CMFRI,2025,https://eprints.cmfri.org.in/19888/,publication,Cite ICAR-CMFRI,2026-12-03
+OBIS_API,Ocean Biodiversity Information System (OBIS) occurrence records,,OBIS / IOC-UNESCO,2026,https://obis.org,api,Per-dataset (CC0 / CC-BY / CC-BY-NC),2026-12-03
+GBIF_API,GBIF occurrence search API records,,GBIF.org,2026,https://www.gbif.org,api,Per-record (CC0 / CC-BY / CC-BY-NC),2026-12-03
+WORMS,World Register of Marine Species (taxonomy and accepted names),WoRMS Editorial Board,VLIZ,2026,https://www.marinespecies.org,api,CC-BY 4.0,2026-12-03
+TEAM_SEED,MeenVazhi team seed list of commercially important species with commonly used Tamil names (NOT yet field-verified),MeenVazhi team,,2026,,expert,,2026-12-03
+TN_FISHING_BAN,Annual fishing ban period for mechanised boats (Tamil Nadu east and west coasts) - verify against current G.O.,,Govt. of Tamil Nadu / Ministry of Fisheries,2026,https://fisheries.tn.gov.in,government,,2026-12-03
+WPA_1972,"Wildlife (Protection) Act, 1972, Schedule I (as amended 2022) - verify species list against gazette",,Govt. of India (MoEFCC),2022,https://moef.gov.in,government,,2026-12-03

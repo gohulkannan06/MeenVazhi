@@ -10,6 +10,7 @@ def create_app(config_class: type = Config) -> Flask:
     app.json.ensure_ascii = False  # Tamil text stays readable in API responses
 
     db.init_app(app)
+    from . import models  # noqa: F401  (register tables with SQLAlchemy)
     migrate.init_app(app, db)
 
     from .api.routes import bp as api_bp

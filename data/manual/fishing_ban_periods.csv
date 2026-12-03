@@ -1,0 +1,3 @@
+coast,start_month,start_day,end_month,end_day,applies_to,source_code
+East,4,15,6,14,Mechanised and motorised trawl boats (61 days) - verify current G.O.,TN_FISHING_BAN
+West,6,1,7,31,Mechanised boats on the west coast incl. Kanyakumari district - verify current G.O.,TN_FISHING_BAN
