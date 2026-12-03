@@ -121,6 +121,20 @@ def load() -> dict:
     db.session.flush()
     counts["species"] = len(species)
 
+    iucn_path = PROCESSED / "species_iucn.csv"
+    n_iucn = 0
+    if iucn_path.exists() and "IUCN_REDLIST" in src:
+        for r in read_csv(iucn_path):
+            sp = species.get(r["scientific_name"])
+            if not sp:
+                continue
+            cons = sp.conservation or ConservationStatus(wpa_schedule="none", source_id=src["IUCN_REDLIST"].id)
+            cons.iucn_category = r["iucn_category"]
+            cons.iucn_year = int(r["iucn_year"]) if r["iucn_year"] else None
+            sp.conservation = cons
+            n_iucn += 1
+    counts["iucn"] = n_iucn
+
     # FishBase facts and names (seed names stay preferred; FishBase names are alternatives).
     facts_path = PROCESSED / "species_facts.csv"
     if facts_path.exists():

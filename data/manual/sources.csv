@@ -14,3 +14,4 @@ WPA_1972,"Wildlife (Protection) Act, 1972, Schedule I (as amended 2022) - verify
 FISHBASE,FishBase (species facts and common names; release 04/2025),"Froese, R. and D. Pauly (eds.)",FishBase.org,2025,https://www.fishbase.se,dataset,CC-BY-NC 3.0,2026-12-03
 INATURALIST,iNaturalist taxon photos (Creative Commons licensed; photographer credited per image),,iNaturalist,2026,https://www.inaturalist.org,dataset,Per-photo CC licence,2026-12-03
 COMMUNITY_SIGHTINGS,MeenVazhi community sightings (moderated by the project team),,MeenVazhi,,,field,Contributors agree to share for research,
+IUCN_REDLIST,The IUCN Red List of Threatened Species (global assessments via API v4),,IUCN,2026,https://www.iucnredlist.org,api,Cite IUCN; non-commercial use,
