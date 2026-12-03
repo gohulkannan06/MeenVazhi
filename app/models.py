@@ -1,7 +1,7 @@
 """SQLAlchemy models. Mirrors db/schema.sql (MySQL 8); also runs on SQLite for development."""
 from __future__ import annotations
 
-from datetime import datetime
+from datetime import datetime, timezone
 
 from sqlalchemy import CheckConstraint, Enum, UniqueConstraint
 
@@ -11,6 +11,10 @@ EVIDENCE_TYPES = ("landing_record", "literature", "occurrence_record", "checklis
 CONFIDENCE = ("high", "medium", "low")
 
 # SMALLINT in MySQL (matches db/schema.sql); INTEGER in SQLite so primary keys auto-increment.
+def _now() -> datetime:
+    return datetime.now(timezone.utc)
+
+
 SmallId = db.SmallInteger().with_variant(db.Integer(), "sqlite")
 
 
@@ -97,8 +101,8 @@ class Species(db.Model):
     has_spots_or_bars = db.Column(db.Boolean)
     fishery_importance = db.Column(db.String(60))
     facts_source_id = db.Column(db.Integer, db.ForeignKey("sources.id"))
-    created_at = db.Column(db.DateTime, default=datetime.utcnow)
-    updated_at = db.Column(db.DateTime, default=datetime.utcnow, onupdate=datetime.utcnow)
+    created_at = db.Column(db.DateTime, default=_now)
+    updated_at = db.Column(db.DateTime, default=_now, onupdate=_now)
 
     resource_group = db.relationship("ResourceGroup")
     names = db.relationship("SpeciesName", backref="species", cascade="all, delete-orphan")
@@ -157,7 +161,7 @@ class Occurrence(db.Model):
     record_count = db.Column(db.Integer, nullable=False, default=1)
     quantity_kg = db.Column(db.Numeric(12, 2))
     notes = db.Column(db.String(500))
-    created_at = db.Column(db.DateTime, default=datetime.utcnow)
+    created_at = db.Column(db.DateTime, default=_now)
 
     species = db.relationship("Species")
     location = db.relationship("Location")
@@ -234,7 +238,7 @@ class Sighting(db.Model):
     status = db.Column(Enum("pending", "approved", "rejected", name="sighting_status"),
                        nullable=False, default="pending")
     reviewed_by = db.Column(db.Integer)
-    created_at = db.Column(db.DateTime, default=datetime.utcnow)
+    created_at = db.Column(db.DateTime, default=_now)
 
 
 class Admin(db.Model):
@@ -242,7 +246,7 @@ class Admin(db.Model):
     id = db.Column(db.Integer, primary_key=True)
     username = db.Column(db.String(60), unique=True, nullable=False)
     password_hash = db.Column(db.String(255), nullable=False)
-    created_at = db.Column(db.DateTime, default=datetime.utcnow)
+    created_at = db.Column(db.DateTime, default=_now)
 
 
 class DataMeta(db.Model):
