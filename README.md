@@ -1,2 +1,62 @@
-# -
-MeenVazhi (fish guide)is a bilingual web app (PWA) that shows the marine fish species recorded at coastal locations in Tamil Nadu and Puducherry, by month. Each species has its Tamil, English and scientific names, photos, identifying features and the source of every record. Saved locations stay readable without an internet connection.
+# 🐟 MeenVazhi · மீன்வழி
+
+**Which fish, where, and when along the Tamil Nadu & Puducherry coast.**
+**உங்கள் கடற்கரையில், இந்த மாதம், எந்த மீன்?**
+
+MeenVazhi ("fish guide") is a bilingual web app (PWA). It shows the marine fish species recorded at coastal locations in Tamil Nadu and Puducherry, month by month. Each species has its Tamil, English and scientific names, photos, identifying features and the source of every record. Saved locations stay readable without an internet connection.
+
+மீன்வழி என்பது தமிழ்நாடு மற்றும் புதுச்சேரி கடற்கரைப் பகுதிகளில் பதிவு செய்யப்பட்ட கடல் மீன் இனங்களை இடம் மற்றும் மாதம் வாரியாகக் காட்டும் இணையச் செயலி. ஒவ்வொரு மீனுக்கும் தமிழ், ஆங்கிலம், அறிவியல் பெயர்கள், படங்கள், அடையாளக் குறிப்புகள் மற்றும் தரவு ஆதாரங்கள் வழங்கப்படுகின்றன. இணைய இணைப்பு இல்லாதபோதும் சேமித்த தகவல்களைப் பார்க்கலாம்.
+
+> ⚠️ Records show documented past presence, not guaranteed availability on any day.
+> குறிப்பு: இவை கடந்த காலப் பதிவுகள் மட்டுமே; குறிப்பிட்ட நாளில் அந்த மீன் கிடைக்கும் என்பதற்கான உத்தரவாதம் அல்ல.
+
+*Internship project · NIT Puducherry, Karaikal · Mentor: Dr. Kumaran*
+
+---
+
+## Tech stack
+- **Backend:** Python 3.12, Flask, SQLAlchemy and MySQL 8
+- **Frontend:** Bootstrap 5, vanilla JS, Leaflet and Chart.js
+- **Offline support (PWA):** service worker, Cache Storage and IndexedDB
+- **Data pipeline:** pandas, WoRMS, FishBase, GBIF/OBIS and CMFRI publications
+
+## Quick start (local)
+```powershell
+# 1. Prerequisites: Python 3.12, MySQL 8, Git
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+
+# 2. Database
+mysql -u root -p < db/schema.sql
+copy .env.example .env      # then edit DATABASE_URL and SECRET_KEY
+
+# 3. Run
+flask --app wsgi run
+# open http://127.0.0.1:5000/health  ->  {"status": "ok", "db": "ok"}
+```
+If MySQL isn't set up yet, leave `DATABASE_URL` empty. The app then falls back to a local SQLite file for development.
+
+## Project layout
+```
+app/            Flask application (api, web blueprints, models, static, templates)
+db/schema.sql   MySQL 8 schema (utf8mb4, Tamil-safe)
+data/manual/    Hand-curated CSVs (locations, literature records, Tamil names)
+data/processed/ Clean CSVs produced by the pipeline
+pipeline/       Data collection and cleaning scripts
+docs/           Execution plan, dataset sources, architecture
+tests/          pytest suite
+```
+
+## Documentation
+The full plan is in [`docs/`](docs/00_README.md). It covers the dataset sources, database design, the 4-week schedule, PWA design, risks and the report outline.
+
+## Data sources and credits
+The data comes from:
+- **ICAR-CMFRI:** landing estimates and publications
+- **WoRMS** and **FishBase**
+- **GBIF** and **OBIS**
+- **Zoological Survey of India**
+- field observations at Karaikal fishing harbour
+
+Each record in the app links to its source. Images are shown with their author and licence.
