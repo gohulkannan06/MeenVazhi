@@ -1,0 +1,11 @@
+slug,name_en,name_ta,district,state,coast,location_type,latitude,longitude,radius_km,incois_sector,coords_verified
+chennai-kasimedu,Chennai (Kasimedu Fishing Harbour),காசிமேடு மீன்பிடித் துறைமுகம்,Chennai,Tamil Nadu,East,fishing_harbour,13.123,80.296,25,,no
+pulicat,Pulicat (Pazhaverkadu),பழவேற்காடு,Tiruvallur,Tamil Nadu,East,landing_centre,13.416,80.318,25,,no
+cuddalore,Cuddalore Fishing Harbour,கடலூர் மீன்பிடித் துறைமுகம்,Cuddalore,Tamil Nadu,East,fishing_harbour,11.710,79.775,25,,no
+puducherry,Puducherry Fishing Harbour (Thengaithittu),புதுச்சேரி மீன்பிடித் துறைமுகம் (தேங்காய்த்திட்டு),Puducherry,Puducherry,East,fishing_harbour,11.910,79.830,25,,no
+karaikal,Karaikal Fishing Harbour,காரைக்கால் மீன்பிடித் துறைமுகம்,Karaikal,Puducherry,East,fishing_harbour,10.930,79.845,25,,no
+nagapattinam,Nagapattinam Fishing Harbour,நாகப்பட்டினம் மீன்பிடித் துறைமுகம்,Nagapattinam,Tamil Nadu,East,fishing_harbour,10.770,79.850,25,,no
+mandapam-rameswaram,Mandapam / Rameswaram,மண்டபம் / இராமேஸ்வரம்,Ramanathapuram,Tamil Nadu,East,region,9.285,79.130,30,,no
+thoothukudi,Thoothukudi Fishing Harbour,தூத்துக்குடி மீன்பிடித் துறைமுகம்,Thoothukudi,Tamil Nadu,East,fishing_harbour,8.800,78.160,25,,no
+kanyakumari,Kanyakumari,கன்னியாகுமரி,Kanyakumari,Tamil Nadu,East,landing_centre,8.080,77.550,20,,no
+colachel,Colachel Fishing Harbour,குளச்சல் மீன்பிடித் துறைமுகம்,Kanyakumari,Tamil Nadu,West,fishing_harbour,8.175,77.255,20,,no
