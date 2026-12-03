@@ -1,0 +1,142 @@
+{% extends "base.html" %}
+{% block title %}{{ sp.ta or sp.en or sp.scientific }}{% endblock %}
+{% block meta %}
+<meta property="og:title" content="{{ sp.ta or '' }} {{ sp.en or '' }} ({{ sp.scientific }}) · MeenVazhi">
+<meta property="og:description" content="{{ t('where_when') }}">
+{% if sp.images %}<meta property="og:image" content="{{ sp.images[0].medium }}">{% endif %}
+{% endblock %}
+{% block content %}
+<div class="container pt-4">
+  <a href="javascript:history.back()" class="small">← {{ t('back') }}</a>
+
+  {% if sp.conservation and sp.conservation.wpa_schedule == 'I' %}
+    <div class="protected-banner p-3 rounded my-3">
+      <strong>⛔ {{ t('protected') }}</strong><br>
+      {{ pick(sp.conservation.note_ta, sp.conservation.note_en) }}
+    </div>
+  {% endif %}
+
+  <div class="row g-4 mt-1">
+    <div class="col-md-5">
+      {% if sp.images %}
+        {% set im = sp.images[0] %}
+        <img src="{{ im.medium }}" class="img-fluid rounded" alt="{{ sp.en or sp.scientific }}">
+        <div class="small text-muted mt-1">© {{ im.author }} · {{ im.licence }}</div>
+      {% else %}
+        <div class="species-thumb rounded" style="aspect-ratio: 4/3">🐟 {{ t('no_photo') }}</div>
+      {% endif %}
+    </div>
+    <div class="col-md-7">
+      {% if sp.ta %}
+        <h1 class="h2 mb-0" lang="ta">{{ sp.ta }}
+          <button class="btn btn-sm btn-outline-primary tts-btn ms-2 align-middle" type="button"
+                  data-say="{{ sp.ta }}" title="{{ t('listen') }}">🔊 {{ t('listen') }}</button>
+        </h1>
+        {% if sp.ta_latn %}<div class="text-muted">{{ sp.ta_latn }}</div>{% endif %}
+        {% set ta_names = sp.names | selectattr('lang', 'equalto', 'ta') | list %}
+        {% if ta_names and not (ta_names | selectattr('field_verified') | list) %}
+          <div class="small text-warning-emphasis">({{ t('unverified') }})</div>
+        {% endif %}
+      {% endif %}
+      <div class="{{ 'h4 mt-2' if sp.ta else 'h2' }}">{{ sp.en or '' }}</div>
+      <div class="fs-5 fst-italic">{{ sp.scientific }} <span class="small fst-normal text-muted">{{ sp.authority or '' }}</span></div>
+
+      <table class="table table-sm mt-3 mb-0">
+        <tbody>
+          <tr><th scope="row">{{ t('family') }}</th><td>{{ sp.family or '—' }}</td></tr>
+          <tr><th scope="row">{{ t('order') }}</th><td>{{ sp.order or '—' }}</td></tr>
+          {% if sp.resource_group %}<tr><th scope="row">{{ t('resource_group') }}</th><td>{{ sp.resource_group }}</td></tr>{% endif %}
+          {% if sp.facts.max_length_cm %}<tr><th scope="row">{{ t('max_length') }}</th><td>{{ sp.facts.max_length_cm }} cm</td></tr>{% endif %}
+          {% if sp.facts.depth_min_m is not none and sp.facts.depth_max_m %}<tr><th scope="row">{{ t('depth') }}</th><td>{{ sp.facts.depth_min_m }}–{{ sp.facts.depth_max_m }} m</td></tr>{% endif %}
+          {% if sp.facts.habitat %}<tr><th scope="row">{{ t('habitat') }}</th><td>{{ sp.facts.habitat }}</td></tr>{% endif %}
+          {% if sp.conservation and sp.conservation.iucn and sp.conservation.iucn != 'NE' %}<tr><th scope="row">IUCN</th><td>{{ sp.conservation.iucn }}</td></tr>{% endif %}
+        </tbody>
+      </table>
+      {% set feat = pick(sp.facts.identifying_features_ta, sp.facts.identifying_features_en) %}
+      {% if feat %}<p class="mt-3">{{ feat }}</p>{% endif %}
+      <button class="btn btn-sm btn-outline-secondary mt-3" type="button" id="share-btn">↗ {{ t('share') }}</button>
+    </div>
+  </div>
+
+  <h2 class="h5 mt-5">{{ t('seasonality') }}</h2>
+  {% set maxc = season.rows | map(attribute='counts') | map('max') | max %}
+  <div class="table-responsive">
+    <table class="heat">
+      <thead><tr><th class="loc"></th>{% for m in range(1, 13) %}<th>{{ month_name(m, short=True) }}</th>{% endfor %}</tr></thead>
+      <tbody>
+        {% for r in season.rows %}
+          <tr>
+            <th class="loc"><a href="{{ url_for('web.location', slug=r.location, month=1) }}">{{ pick(r.name_ta, r.name_en) }}</a></th>
+            {% for c in r.counts %}
+              {% if c %}
+                <td style="background: rgba(11,93,122,{{ '%.2f' | format(0.25 + 0.75 * c / (maxc or 1)) }})"
+                    title="{{ c }} {{ t('records') }}"><a class="text-white text-decoration-none"
+                    href="{{ url_for('web.location', slug=r.location, month=loop.index) }}">{{ c }}</a></td>
+              {% else %}<td class="zero">0</td>{% endif %}
+            {% endfor %}
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <p class="disclaimer mt-1">{{ t('seasonality_note') }}</p>
+
+  {% if sp.group_landings %}
+    <h2 class="h5 mt-4">{{ t('group_landings', group=sp.resource_group) }}</h2>
+    <div style="max-width: 720px"><canvas id="groupLandings" height="160"></canvas></div>
+  {% endif %}
+
+  {% if sp.names | length > 3 %}
+    <h2 class="h5 mt-4">{{ t('other_names') }}</h2>
+    <ul class="small">
+      {% for n in sp.names %}<li>{{ n.name }} <span class="text-muted">({{ n.lang }}{{ ', ' ~ n.region_note if n.region_note }})</span></li>{% endfor %}
+    </ul>
+  {% endif %}
+
+  <h2 class="h5 mt-4">{{ t('sources') }}</h2>
+  <ul class="small">
+    {% for s in sp.sources %}
+      <li>{% if s.url %}<a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.title }}</a>{% else %}{{ s.title }}{% endif %}
+        {% if s.publisher %} · {{ s.publisher }}{% endif %}{% if s.year %} ({{ s.year }}){% endif %}</li>
+    {% endfor %}
+  </ul>
+  <p class="disclaimer">⚠️ {{ t('disclaimer') }}</p>
+</div>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='vendor/chartjs/chart.umd.min.js') }}"></script>
+<script>
+  // Tamil pronunciation (Web Speech API); hidden if the device has no speech support.
+  document.querySelectorAll("[data-say]").forEach(btn => {
+    if (!("speechSynthesis" in window)) { btn.remove(); return; }
+    btn.addEventListener("click", () => {
+      const u = new SpeechSynthesisUtterance(btn.dataset.say);
+      u.lang = "ta-IN";
+      const v = speechSynthesis.getVoices().find(v => v.lang && v.lang.startsWith("ta"));
+      if (v) u.voice = v;
+      speechSynthesis.cancel(); speechSynthesis.speak(u);
+    });
+  });
+  document.getElementById("share-btn").addEventListener("click", async () => {
+    const data = { title: document.title, url: location.href };
+    if (navigator.share) { try { await navigator.share(data); } catch (e) {} }
+    else { await navigator.clipboard.writeText(location.href); alert("Link copied"); }
+  });
+  {% if sp.group_landings %}
+  (function () {
+    const rows = {{ sp.group_landings | tojson }};
+    const years = [...new Set(rows.map(r => r.year))].sort();
+    const states = [...new Set(rows.map(r => r.state))];
+    const colours = { "Tamil Nadu": "#0b5d7a", "Puducherry": "#e0a100" };
+    new Chart(document.getElementById("groupLandings"), {
+      type: "bar",
+      data: { labels: years, datasets: states.map(st => ({
+        label: st, backgroundColor: colours[st],
+        data: years.map(y => (rows.find(r => r.year === y && r.state === st) || {}).tonnes ?? null) })) },
+      options: { scales: { y: { beginAtZero: true } },
+                 plugins: { subtitle: { display: true, text: "Source: ICAR-CMFRI landing estimates" } } }
+    });
+  })();
+  {% endif %}
+</script>
+{% endblock %}

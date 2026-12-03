@@ -1,0 +1,30 @@
+{% macro species_card(s, show_evidence=True) %}
+<a class="species-card" href="{{ url_for('web.species', species_id=s.id) }}">
+  <div class="species-thumb">
+    {% if s.thumb %}<img src="{{ s.thumb }}" alt="{{ s.en or s.scientific }}" loading="lazy">
+    {% else %}<span>🐟 {{ t('no_photo') }}</span>{% endif %}
+  </div>
+  <div class="body">
+    {% if s.ta %}<div class="ta" lang="ta">{{ s.ta }}</div>{% endif %}
+    {% if s.en %}<div class="{{ 'small' if s.ta else 'fw-semibold' }}">{{ s.en }}</div>{% endif %}
+    <div class="sci">{{ s.scientific }}</div>
+    {% if s.protected %}<span class="ev-badge badge-protected">⛔ {{ t('protected_short') }}</span>{% endif %}
+    {% if show_evidence and s.evidence_types %}
+      <div class="mt-1">
+        {% for e in s.evidence_types %}<span class="ev-badge ev-{{ e }}">{{ t('evidence_' ~ e) }}</span>{% endfor %}
+      </div>
+      <div class="small text-muted mt-1">
+        {{ s.n_records }} {{ t('records') }}{% if s.latest_year %} · {{ t('latest') }} {{ s.latest_year }}{% endif %}
+      </div>
+    {% endif %}
+  </div>
+</a>
+{% endmacro %}
+
+{% macro month_select(name, selected) %}
+<select class="form-select form-select-lg" name="{{ name }}" id="{{ name }}">
+  {% for m in range(1, 13) %}
+    <option value="{{ m }}" {{ 'selected' if m == selected }}>{{ month_name(m) }}</option>
+  {% endfor %}
+</select>
+{% endmacro %}

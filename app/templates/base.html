@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b5d7a">
+  <title>{% block title %}{{ t('app_name') }}{% endblock %} · MeenVazhi</title>
+  <meta name="description" content="{{ t('tagline') }}">
+  {% block meta %}{% endblock %}
+  <link rel="stylesheet" href="{{ url_for('static', filename='vendor/bootstrap/bootstrap.min.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/app.css') }}">
+  {% block head %}{% endblock %}
+</head>
+<body>
+<nav class="navbar navbar-expand-md navbar-mv navbar-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="{{ url_for('web.index') }}">
+      <span aria-hidden="true">🐟</span>
+      <span class="brand-ta">மீன்வழி</span><span class="d-none d-sm-inline opacity-75">MeenVazhi</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"
+            aria-controls="nav" aria-expanded="false" aria-label="Menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav me-auto">
+        {% set ep = request.endpoint %}
+        <li class="nav-item"><a class="nav-link {{ 'active' if ep == 'web.index' }}" href="{{ url_for('web.index') }}">{{ t('nav_home') }}</a></li>
+        <li class="nav-item"><a class="nav-link {{ 'active' if ep == 'web.map_page' }}" href="{{ url_for('web.map_page') }}">{{ t('nav_map') }}</a></li>
+        <li class="nav-item"><a class="nav-link {{ 'active' if ep == 'web.search_page' }}" href="{{ url_for('web.search_page') }}">{{ t('nav_search') }}</a></li>
+        <li class="nav-item"><a class="nav-link {{ 'active' if ep == 'web.sources' }}" href="{{ url_for('web.sources') }}">{{ t('nav_sources') }}</a></li>
+        <li class="nav-item"><a class="nav-link {{ 'active' if ep == 'web.about' }}" href="{{ url_for('web.about') }}">{{ t('nav_about') }}</a></li>
+      </ul>
+      <form class="d-flex my-2 my-md-0 me-md-2" action="{{ url_for('web.search_page') }}" role="search">
+        <input class="form-control form-control-sm" type="search" name="q" placeholder="{{ t('search_placeholder') }}"
+               aria-label="{{ t('nav_search') }}">
+      </form>
+      <a class="btn btn-sm btn-light" href="{{ url_for('web.set_lang', code='en' if lang == 'ta' else 'ta', next=request.full_path) }}">
+        {{ t('switch_lang') }}
+      </a>
+    </div>
+  </div>
+</nav>
+
+<main>
+  {% block content %}{% endblock %}
+</main>
+
+<footer class="footer container py-4 mt-4 border-top">
+  <p class="mb-1">⚠️ {{ t('disclaimer') }}</p>
+  <p class="mb-0">
+    {{ t('data_version') }}: {{ data_version() or '—' }} ·
+    <a href="{{ url_for('web.sources') }}">{{ t('nav_sources') }}</a> ·
+    NIT Puducherry, Karaikal
+  </p>
+</footer>
+
+<script src="{{ url_for('static', filename='vendor/bootstrap/bootstrap.bundle.min.js') }}"></script>
+{% block scripts %}{% endblock %}
+</body>
+</html>

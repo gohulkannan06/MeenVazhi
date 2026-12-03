@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}{{ t('nav_map') }}{% endblock %}
+{% block head %}
+<link rel="stylesheet" href="{{ url_for('static', filename='vendor/leaflet/leaflet.css') }}">
+{% endblock %}
+{% block content %}
+<div class="container pt-3">
+  <h1 class="h4">{{ t('nav_map') }} · {{ month_name(this_month) }}</h1>
+  <div id="map" aria-label="{{ t('nav_map') }}"></div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='vendor/leaflet/leaflet.js') }}"></script>
+<script>
+  window.MV_LOCATIONS = {{ loc_dicts | tojson }};
+  window.MV_COUNTS = {{ counts | tojson }};
+  window.MV_MONTH = {{ this_month }};
+  window.MV_LANG = "{{ lang }}";
+</script>
+<script src="{{ url_for('static', filename='js/map.js') }}"></script>
+<script>MV.drawMap("map");</script>
+{% endblock %}

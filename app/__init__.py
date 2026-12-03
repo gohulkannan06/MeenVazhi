@@ -19,6 +19,17 @@ def create_app(config_class: type = Config) -> Flask:
     app.register_blueprint(api_bp, url_prefix="/api")
     app.register_blueprint(web_bp)
 
+    from . import i18n
+    from .models import DataMeta
+
+    @app.context_processor
+    def inject_i18n():
+        def data_version():
+            row = db.session.get(DataMeta, "data_version")
+            return row.meta_value if row else None
+        return {"t": i18n.translate, "month_name": i18n.month_name, "pick": i18n.pick,
+                "lang": i18n.current_lang(), "data_version": data_version}
+
     @app.get("/health")
     def health():
         from sqlalchemy import text

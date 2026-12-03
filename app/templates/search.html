@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% from "_macros.html" import species_card with context %}
+{% block title %}{{ t('search_title') }}{% endblock %}
+{% block content %}
+<div class="container pt-4">
+  <h1 class="h3">{{ t('search_title') }}</h1>
+  <form class="mb-4" action="{{ url_for('web.search_page') }}" role="search">
+    <div class="input-group input-group-lg">
+      <input class="form-control" type="search" name="q" value="{{ q }}" autofocus
+             placeholder="{{ t('search_placeholder') }}" aria-label="{{ t('search_title') }}">
+      <button class="btn btn-primary" type="submit">🔍</button>
+    </div>
+    <div class="form-text">vanjiram · வஞ்சிரம் · seer fish · Scomberomorus</div>
+  </form>
+  {% if q and not results %}
+    <div class="alert alert-light border">{{ t('no_results') }}</div>
+  {% endif %}
+  <div class="row row-cols-2 row-cols-md-3 row-cols-xl-5 g-3">
+    {% for s in results %}<div class="col">{{ species_card(s, show_evidence=False) }}</div>{% endfor %}
+  </div>
+</div>
+{% endblock %}

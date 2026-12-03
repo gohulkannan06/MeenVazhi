@@ -28,6 +28,11 @@ def meta() -> dict:
     }
 
 
+def location_species_count(location: Location) -> int:
+    return (db.session.query(func.count(func.distinct(Occurrence.species_id)))
+            .filter(Occurrence.location_id == location.id).scalar() or 0)
+
+
 def species_card(sp: Species) -> dict:
     img = sp.primary_image()
     return {

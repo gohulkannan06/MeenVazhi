@@ -1,14 +1,66 @@
-<!DOCTYPE html>
-<html lang="ta">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MeenVazhi · மீன்வழி</title>
-</head>
-<body>
-  <h1>🐟 MeenVazhi · மீன்வழி</h1>
-  <p>Which fish, where, and when along the Tamil Nadu &amp; Puducherry coast.</p>
-  <p>உங்கள் கடற்கரையில், இந்த மாதம், எந்த மீன்?</p>
-  <p><small>Under construction. The full UI arrives in Week 2.</small></p>
-</body>
-</html>
+{% extends "base.html" %}
+{% from "_macros.html" import month_select with context %}
+{% block head %}
+<link rel="stylesheet" href="{{ url_for('static', filename='vendor/leaflet/leaflet.css') }}">
+{% endblock %}
+{% block content %}
+<section class="hero py-5 mb-4">
+  <div class="container">
+    <h1 class="display-6 mb-1">🐟 மீன்வழி · MeenVazhi</h1>
+    <p class="lead mb-4">{{ t('tagline') }}</p>
+    <form class="row g-2 align-items-end" action="{{ url_for('web.go') }}">
+      <div class="col-12 col-md-5">
+        <label class="form-label" for="location">{{ t('choose_location') }}</label>
+        <select class="form-select form-select-lg" name="location" id="location" required>
+          {% for l in locations %}
+            <option value="{{ l.slug }}" {{ 'selected' if l.slug == 'karaikal' }}>
+              {{ pick(l.name_ta, l.name_en) }} ({{ counts[l.slug] }} {{ t('species_count') }})
+            </option>
+          {% endfor %}
+        </select>
+      </div>
+      <div class="col-7 col-md-4">
+        <label class="form-label" for="month">{{ t('choose_month') }}</label>
+        {{ month_select('month', this_month) }}
+      </div>
+      <div class="col-5 col-md-3">
+        <button class="btn btn-light btn-lg w-100 fw-semibold" type="submit">{{ t('show_fish') }}</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<div class="container">
+  <div class="row g-4">
+    <div class="col-lg-7">
+      <div id="mini-map" aria-label="{{ t('nav_map') }}"></div>
+    </div>
+    <div class="col-lg-5">
+      <h2 class="h5">{{ t('all_locations') }}</h2>
+      <div class="list-group">
+        {% for l in locations %}
+          <a class="list-group-item list-group-item-action d-flex justify-content-between align-items-center"
+             href="{{ url_for('web.location', slug=l.slug, month=this_month) }}">
+            <span>
+              <span class="fw-semibold">{{ pick(l.name_ta, l.name_en) }}</span><br>
+              <small class="text-muted">{{ pick(l.name_en, l.name_ta) if lang == 'ta' else l.name_ta }} · {{ l.district }}</small>
+            </span>
+            <span class="badge text-bg-light">{{ counts[l.slug] }}</span>
+          </a>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='vendor/leaflet/leaflet.js') }}"></script>
+<script>
+  window.MV_LOCATIONS = {{ loc_dicts | tojson }};
+  window.MV_COUNTS = {{ counts | tojson }};
+  window.MV_MONTH = {{ this_month }};
+  window.MV_LANG = "{{ lang }}";
+</script>
+<script src="{{ url_for('static', filename='js/map.js') }}"></script>
+<script>MV.drawMap("mini-map");</script>
+{% endblock %}

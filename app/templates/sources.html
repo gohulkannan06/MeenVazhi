@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}{{ t('sources_title') }}{% endblock %}
+{% block content %}
+<div class="container pt-4">
+  <h1 class="h3">{{ t('sources_title') }}</h1>
+  <p class="text-muted">Every record in MeenVazhi links to one of these sources.</p>
+  <div class="table-responsive">
+    <table class="table table-sm align-middle">
+      <thead><tr><th>Source</th><th>Publisher</th><th>Year</th><th>Type</th><th>Licence</th></tr></thead>
+      <tbody>
+        {% for s in sources %}
+          <tr>
+            <td>{% if s.url %}<a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.title }}</a>{% else %}{{ s.title }}{% endif %}
+              {% if s.authors %}<div class="small text-muted">{{ s.authors }}</div>{% endif %}</td>
+            <td>{{ s.publisher or '—' }}</td>
+            <td>{{ s.pub_year or '—' }}</td>
+            <td><span class="badge text-bg-light">{{ s.source_type }}</span></td>
+            <td class="small">{{ s.licence or '—' }}</td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <p class="small text-muted">Map tiles © OpenStreetMap contributors · Sea conditions: Open-Meteo Marine API.</p>
+</div>
+{% endblock %}
