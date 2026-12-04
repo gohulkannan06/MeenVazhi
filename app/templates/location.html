@@ -1,12 +1,15 @@
 {% extends "base.html" %}
-{% from "_macros.html" import species_card with context %}
+{% from "_macros.html" import species_card, icon with context %}
 {% block title %}{{ pick(loc.name_ta, loc.name_en) }} · {{ month_name(month) }}{% endblock %}
 {% block content %}
-<div class="container pt-4">
-  <div class="d-flex flex-wrap justify-content-between align-items-end gap-2 mb-3">
-    <div>
+<div class="container pt-3 pt-md-4">
+  <section class="iso-card pad d-flex flex-wrap justify-content-between align-items-center gap-3 mb-3">
+    <div class="d-flex align-items-center gap-3">
+      <span class="icon-tile">{{ icon('anchor') }}</span>
+      <div>
       <h1 class="h3 mb-0">{{ pick(loc.name_ta, loc.name_en) }}</h1>
       <div class="text-muted">{{ loc.name_en if lang == 'ta' else loc.name_ta }} · {{ loc.district }}, {{ loc.state }}</div>
+      </div>
     </div>
     <form action="{{ url_for('web.go') }}" class="d-flex gap-2">
       <input type="hidden" name="month" value="{{ month }}">
@@ -16,7 +19,7 @@
         {% endfor %}
       </select>
     </form>
-  </div>
+  </section>
 
   <div id="saved-stamp" class="alert alert-info py-2 small d-none" data-slug="{{ loc.slug }}"></div>
 
@@ -29,16 +32,17 @@
   </nav>
 
   {% if view.ban %}
-    <div class="ban-banner p-3 rounded mb-3">
-      <strong>🚫 {{ t('ban_title') }}</strong><br>
-      {{ t('ban_text', coast=t('coast_' ~ view.ban.coast), **{'from': view.ban['from'], 'to': view.ban.to}) }}
+    <div class="ban-banner mb-3">
+      {{ icon('warning') }}
+      <div><strong class="d-block">{{ t('ban_title') }}</strong>
+      {{ t('ban_text', coast=t('coast_' ~ view.ban.coast), **{'from': view.ban['from'], 'to': view.ban.to}) }}</div>
     </div>
   {% endif %}
 
   <div class="row g-4">
     <div class="col-lg-9">
-      <h2 class="h5">{{ t('documented_in', month=month_name(month)) }}
-        <span class="badge text-bg-secondary">{{ view.documented | length }}</span></h2>
+      <h2 class="section-title mt-0">{{ icon('verified') }}{{ t('documented_in', month=month_name(month)) }}
+        <span class="chip">{{ view.documented | length }}</span></h2>
       {% if view.documented %}
         <div class="row row-cols-2 row-cols-md-3 row-cols-xl-4 g-3 mb-4">
           {% for s in view.documented %}<div class="col">{{ species_card(s) }}</div>{% endfor %}
@@ -48,13 +52,13 @@
       {% endif %}
 
       {% if view.checklist_only %}
-        <h2 class="h5 mt-4">{{ t('known_area') }}
-          <span class="badge text-bg-secondary">{{ view.checklist_only | length }}</span></h2>
+        <h2 class="section-title">{{ icon('checklist') }}{{ t('known_area') }}
+          <span class="chip">{{ view.checklist_only | length }}</span></h2>
         <div class="row row-cols-2 row-cols-md-3 row-cols-xl-4 g-3">
           {% for s in view.checklist_only %}<div class="col">{{ species_card(s) }}</div>{% endfor %}
         </div>
       {% endif %}
-      <p class="disclaimer mt-3">⚠️ {{ t('disclaimer') }}</p>
+      <p class="disclaimer mt-3">{{ icon('info') }} {{ t('disclaimer') }}</p>
     </div>
 
     <aside class="col-lg-3">
@@ -69,21 +73,21 @@
       </div>
       <div class="card mb-3" id="weather-card" data-lat="{{ loc.latitude }}" data-lon="{{ loc.longitude }}">
         <div class="card-body">
-          <h3 class="h6">🌊 {{ t('marine_conditions') }}</h3>
+          <h3 class="h6">{{ icon('air') }} {{ t('marine_conditions') }}</h3>
           <div class="weather-values small">{{ t('loading') }}</div>
           <p class="small text-danger mb-0 mt-2">{{ t('not_safety') }}</p>
         </div>
       </div>
       <div class="card mb-3" data-pack="{{ loc.slug }}">
         <div class="card-body">
-          <h3 class="h6">📥 {{ t('offline_pack_title') }}</h3>
+          <h3 class="h6">{{ icon('cloud_download') }} {{ t('offline_pack_title') }}</h3>
           <p class="small text-muted mb-2">{{ t('offline_pack_text') }}</p>
           <button class="btn btn-primary btn-sm w-100" type="button">{{ t('save_offline') }}</button>
           <div class="pack-status small mt-2 text-muted"></div>
         </div>
       </div>
       <a class="btn btn-outline-primary btn-sm w-100" target="_blank" rel="noopener"
-         href="https://incois.gov.in/MarineFisheries/PfzAdvisory">{{ t('pfz_link') }} ↗</a>
+         href="https://incois.gov.in/MarineFisheries/PfzAdvisory">{{ t('pfz_link') }} {{ icon('open_in_new') }}</a>
     </aside>
   </div>
 </div>

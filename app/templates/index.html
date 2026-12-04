@@ -1,13 +1,43 @@
 {% extends "base.html" %}
-{% from "_macros.html" import month_select with context %}
+{% from "_macros.html" import month_select, icon with context %}
 {% block head %}
 <link rel="stylesheet" href="{{ url_for('static', filename='vendor/leaflet/leaflet.css') }}">
 {% endblock %}
 {% block content %}
-<section class="hero py-5 mb-4">
-  <div class="container">
-    <h1 class="display-6 mb-1">🐟 மீன்வழி · MeenVazhi</h1>
-    <p class="lead mb-4">{{ t('tagline') }}</p>
+<div class="container pt-3 pt-md-4">
+  <section class="iso-card pad hero-card mb-3">
+    <div class="d-flex flex-wrap gap-2 mb-2">
+      <span class="chip solid">{{ icon('calendar_month') }}{{ month_name(this_month) }}</span>
+      <span class="chip">{{ icon('location_on') }}{{ t('home_stats', l=locations | length, s=n_species) }}</span>
+    </div>
+    <h1 class="mb-3">{{ t('home_title') }}</h1>
+    <form action="{{ url_for('web.search_page') }}" role="search">
+      <div class="search-field">
+        {{ icon('search') }}
+        <input class="form-control form-control-lg" type="search" name="q" placeholder="{{ t('search_placeholder') }}"
+               aria-label="{{ t('nav_search') }}" required>
+      </div>
+      <div class="form-text">{{ t('search_hint') }}</div>
+    </form>
+  </section>
+
+  <div class="row row-cols-2 g-3 mb-3">
+    <div class="col">
+      <a class="iso-card quick" href="{{ url_for('web.identify_page') }}">
+        <span class="icon-tile">{{ icon('tune') }}</span>
+        <strong>{{ t('quick_features') }}</strong><small>{{ t('quick_features_sub') }}</small>
+      </a>
+    </div>
+    <div class="col">
+      <a class="iso-card quick coral" href="{{ url_for('web.photo_id') }}">
+        <span class="icon-tile">{{ icon('photo_camera') }}</span>
+        <strong>{{ t('quick_photo') }}</strong><small>{{ t('quick_photo_sub') }}</small>
+      </a>
+    </div>
+  </div>
+
+  <section class="iso-card pad mb-4">
+    <h2 class="h5">{{ t('find_by_month') }}</h2>
     <form class="row g-2 align-items-end" action="{{ url_for('web.go') }}">
       <div class="col-12 col-md-5">
         <label class="form-label" for="location">{{ t('choose_location') }}</label>
@@ -19,38 +49,46 @@
           {% endfor %}
         </select>
       </div>
-      <div class="col-7 col-md-4">
+      <div class="col-12 col-sm-6 col-md-4">
         <label class="form-label" for="month">{{ t('choose_month') }}</label>
         {{ month_select('month', this_month) }}
       </div>
-      <div class="col-5 col-md-3">
-        <button class="btn btn-light btn-lg w-100 fw-semibold" type="submit">{{ t('show_fish') }}</button>
+      <div class="col-12 col-sm-6 col-md-3">
+        <button class="btn btn-coral btn-lg w-100" type="submit">{{ t('show_fish') }}{{ icon('arrow_forward') }}</button>
       </div>
     </form>
-  </div>
-</section>
+  </section>
 
-<div class="container">
+  <div class="d-flex justify-content-between align-items-center mb-2">
+    <h2 class="h5 mb-0">{{ t('harbours') }}</h2>
+    <a class="fw-semibold text-decoration-none" href="{{ url_for('web.map_page') }}">{{ t('nav_map') }} {{ icon('arrow_forward') }}</a>
+  </div>
   <div class="row g-4">
-    <div class="col-lg-7">
-      <div id="mini-map" aria-label="{{ t('nav_map') }}"></div>
-    </div>
+    <div class="col-lg-7"><div id="mini-map" aria-label="{{ t('nav_map') }}"></div></div>
     <div class="col-lg-5">
-      <h2 class="h5">{{ t('all_locations') }}</h2>
       <div class="list-group">
         {% for l in locations %}
-          <a class="list-group-item list-group-item-action d-flex justify-content-between align-items-center"
+          <a class="list-group-item list-group-item-action d-flex justify-content-between align-items-center gap-3"
              href="{{ url_for('web.location', slug=l.slug, month=this_month) }}">
-            <span>
-              <span class="fw-semibold">{{ pick(l.name_ta, l.name_en) }}</span><br>
-              <small class="text-muted">{{ pick(l.name_en, l.name_ta) if lang == 'ta' else l.name_ta }} · {{ l.district }}</small>
+            <span class="d-flex align-items-center gap-3">
+              <span class="icon-tile">{{ icon('location_on') }}</span>
+              <span><span class="fw-semibold d-block">{{ pick(l.name_ta, l.name_en) }}</span>
+                <small class="text-muted">{{ l.name_en if lang == 'ta' else l.name_ta }} · {{ l.district }}</small></span>
             </span>
-            <span class="badge text-bg-light">{{ counts[l.slug] }}</span>
+            <span class="d-flex align-items-center gap-1"><span class="chip">{{ counts[l.slug] }}</span>{{ icon('chevron_right') }}</span>
           </a>
         {% endfor %}
       </div>
     </div>
   </div>
+
+  <section class="iso-card pad d-flex align-items-center justify-content-between gap-3 mt-4">
+    <div class="d-flex gap-3 align-items-center">
+      <span class="icon-tile">{{ icon('cloud_off') }}</span>
+      <div><strong class="d-block">{{ t('offline_card_title') }}</strong><small class="text-muted">{{ t('offline_card_text') }}</small></div>
+    </div>
+    <a class="btn btn-outline-primary" href="{{ url_for('pwa.offline') }}">{{ t('open') }}</a>
+  </section>
 </div>
 {% endblock %}
 {% block scripts %}

@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% from "_macros.html" import evidence_badge, icon with context %}
 {% block title %}{{ t('about_title') }}{% endblock %}
 {% block content %}
 <div class="container pt-4" style="max-width: 820px">
@@ -7,14 +8,14 @@
     இடம் மற்றும் மாதம் வாரியாகக் காட்டும் இணையச் செயலி.</p>
   <p>MeenVazhi shows the marine fish species documented at coastal locations in Tamil Nadu and Puducherry,
     month by month. Every record says <strong>how we know it</strong>:</p>
-  <ul>
-    <li><span class="ev-badge ev-landing_record">{{ t('evidence_landing_record') }}</span> recorded in fish landings at or near the location</li>
-    <li><span class="ev-badge ev-literature">{{ t('evidence_literature') }}</span> reported in a published study</li>
-    <li><span class="ev-badge ev-occurrence_record">{{ t('evidence_occurrence_record') }}</span> a dated, geo-referenced record from OBIS or GBIF within the location's radius</li>
-    <li><span class="ev-badge ev-checklist">{{ t('evidence_checklist') }}</span> listed for the area, month not documented</li>
-    <li><span class="ev-badge ev-field_observation">{{ t('evidence_field_observation') }}</span> seen and photographed by the project team</li>
+  <ul class="iso-card pad list-unstyled d-grid gap-2">
+    <li>{{ evidence_badge('landing_record') }} recorded in fish landings at or near the location</li>
+    <li>{{ evidence_badge('literature') }} reported in a published study</li>
+    <li>{{ evidence_badge('occurrence_record') }} a dated, geo-referenced record from OBIS or GBIF within the location's radius</li>
+    <li>{{ evidence_badge('checklist') }} listed for the area, month not documented</li>
+    <li>{{ evidence_badge('field_observation') }} seen and photographed by the project team</li>
   </ul>
-  <div class="alert alert-warning">⚠️ {{ t('disclaimer') }}</div>
+  <div class="ban-banner mb-4">{{ icon('warning') }}<div>{{ t('disclaimer') }}</div></div>
   <h2 class="h5">Data</h2>
   <ul>
     <li>{{ meta.counts.locations }} locations · {{ meta.counts.species }} species · {{ meta.counts.occurrences }} location-month records</li>

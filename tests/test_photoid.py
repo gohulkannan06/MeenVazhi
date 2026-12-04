@@ -54,7 +54,8 @@ def _post(client, data):
     return client.post("/photo-id?lang=en", data={"csrf_token": token} | data, content_type="multipart/form-data")
 
 
-def test_page_without_model_says_unavailable(client):
+def test_page_without_model_says_unavailable(app, client, tmp_path):
+    app.config["PHOTOID_MODEL_DIR"] = str(tmp_path)  # empty: this machine may have a published model in models/
     r = client.get("/photo-id?lang=en")
     assert r.status_code == 200 and "not switched on" in r.get_data(as_text=True)
 

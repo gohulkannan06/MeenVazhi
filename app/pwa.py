@@ -10,12 +10,13 @@ from .models import DataMeta
 
 bp = Blueprint("pwa", __name__)
 SW_SOURCE = Path(__file__).parent / "sw.js"
-APP_VERSION = "1"  # bump when shell files change in a way the data version does not capture
+APP_VERSION = "2"  # bump when shell files change in a way the data version does not capture
 
 SHELL_STATIC = [
     "vendor/bootstrap/bootstrap.min.css", "vendor/bootstrap/bootstrap.bundle.min.js",
     "vendor/leaflet/leaflet.css", "vendor/leaflet/leaflet.js", "vendor/chartjs/chart.umd.min.js",
-    "vendor/fonts/noto-sans-tamil-400.woff2", "vendor/fonts/noto-sans-tamil-700.woff2",
+    "vendor/fonts/inter-latin-var.woff2", "vendor/fonts/noto-sans-tamil-tamil-var.woff2",
+    "vendor/fonts/material-symbols-subset.woff2", "img/brand/mark.svg",
     "css/app.css", "js/offline.js", "js/map.js", "js/weather.js",
     "icons/icon-192.png", "icons/icon-512.png", "icons/favicon-32.png",
     "i18n/en.json", "i18n/ta.json",

@@ -6,6 +6,7 @@ species named here against `docs/REPORT_DATA.md` after the last data load, since
 ## Before you start (the day before)
 - [ ] The deployed site opens over HTTPS on the demo phone. Install it to the home screen.
 - [ ] Save **Thoothukudi** and **Karaikal** for offline use. Check that the "saved on" date shows on the location page.
+- [ ] Run `python -m ml.publish` on the demo machine so Photo ID is switched on; keep two fish photos in the phone gallery.
 - [ ] Have one admin login ready. Submit a test sighting from the phone and leave it **pending**, so the
       moderation step has something to show.
 - [ ] Screen-record the whole run once, to use as the backup video.
@@ -23,6 +24,7 @@ species named here against `docs/REPORT_DATA.md` after the last data load, since
 | 4:10 | Open **Chennai** and find the **spotted seahorse** (*Hippocampus kuda*) | The **Schedule I, do not catch** warning. "Seahorses really are recorded here, and the app tells fishers that they are protected." |
 | 4:50 | Select April or May on a location page | The fishing-ban banner. "This links to the drop in landings in April to June that CMFRI reports." |
 | 5:20 | **Identify**: tap shape, then size, then water | "Three taps take you from hundreds of species to a short list. Only traits that FishBase documents are used, not guesses about colour." |
+| 5:45 | **Photo ID**: choose a clear fish photo from the gallery (rehearse with the same file) | "The app names one species only when it is confident; otherwise it shows candidates. On photos from people it never trained on, the first answer is right about 85% of the time." Quote the numbers from `docs/MODEL_CARD.md`, and say harbour photos have not been measured. Needs a connection. |
 | 6:10 | Turn on **airplane mode**. Open Thoothukudi, a month and a species | "The saved location still works, and it says when the data was saved. This matters at sea and at harbours with weak signal." |
 | 7:00 | Still offline: **Report a sighting**, then submit | "With no signal, the sighting is kept on the phone." Turn airplane mode off: a toast says it was sent for review. |
 | 7:40 | **Admin**: open the pending sighting and approve it with the species chosen | "A person checks it first. Once approved, it becomes a low-confidence field observation, and installed apps are told the data changed." |

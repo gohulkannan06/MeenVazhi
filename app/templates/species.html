@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% from "_macros.html" import icon with context %}
 {% block title %}{{ sp.ta or sp.en or sp.scientific }}{% endblock %}
 {% block meta %}
 <meta property="og:title" content="{{ sp.ta or '' }} {{ sp.en or '' }} ({{ sp.scientific }}) · MeenVazhi">
@@ -7,12 +8,12 @@
 {% endblock %}
 {% block content %}
 <div class="container pt-4">
-  <a href="javascript:history.back()" class="small">← {{ t('back') }}</a>
+  <a href="javascript:history.back()" class="btn btn-sm btn-outline-primary">{{ icon('arrow_back') }}{{ t('back') }}</a>
 
   {% if sp.conservation and sp.conservation.wpa_schedule == 'I' %}
-    <div class="protected-banner p-3 rounded my-3">
-      <strong>⛔ {{ t('protected') }}</strong><br>
-      {{ pick(sp.conservation.note_ta, sp.conservation.note_en) }}
+    <div class="protected-banner my-3" role="alert">
+      {{ icon('gavel') }}
+      <div><strong class="d-block">{{ t('protected') }}</strong>{{ pick(sp.conservation.note_ta, sp.conservation.note_en) }}</div>
     </div>
   {% endif %}
 
@@ -20,17 +21,20 @@
     <div class="col-md-5">
       {% if sp.images %}
         {% set im = sp.images[0] %}
-        <img src="{{ im.medium }}" class="img-fluid rounded" alt="{{ sp.en or sp.scientific }}">
-        <div class="small text-muted mt-1">© {{ im.author }} · {{ im.licence }}</div>
+        <figure class="iso-card profile-photo mb-0">
+          <img src="{{ im.medium }}" alt="{{ sp.en or sp.scientific }}">
+          <figcaption class="credit">{{ icon('photo_camera') }} © {{ im.author }} · {{ im.licence }}</figcaption>
+        </figure>
       {% else %}
-        <div class="species-thumb rounded" style="aspect-ratio: 4/3">🐟 {{ t('no_photo') }}</div>
+        <div class="species-thumb iso-card" style="aspect-ratio: 4/3">{{ icon('photo_camera') }}{{ t('no_photo') }}</div>
       {% endif %}
     </div>
     <div class="col-md-7">
+      <div class="iso-card pad">
       {% if sp.ta %}
         <h1 class="h2 mb-0" lang="ta">{{ sp.ta }}
           <button class="btn btn-sm btn-outline-primary tts-btn ms-2 align-middle" type="button"
-                  data-say="{{ sp.ta }}" title="{{ t('listen') }}">🔊 {{ t('listen') }}</button>
+                  data-say="{{ sp.ta }}" title="{{ t('listen') }}">{{ icon('volume_up') }}{{ t('listen') }}</button>
         </h1>
         {% if sp.ta_latn %}<div class="text-muted">{{ sp.ta_latn }}</div>{% endif %}
         {% set ta_names = sp.names | selectattr('lang', 'equalto', 'ta') | list %}
@@ -41,28 +45,29 @@
       <div class="{{ 'h4 mt-2' if sp.ta else 'h2' }}">{{ sp.en or '' }}</div>
       <div class="fs-5 fst-italic">{{ sp.scientific }} <span class="small fst-normal text-muted">{{ sp.authority or '' }}</span></div>
 
-      <table class="table table-sm mt-3 mb-0">
-        <tbody>
-          <tr><th scope="row">{{ t('family') }}</th><td>{{ sp.family or '—' }}</td></tr>
-          <tr><th scope="row">{{ t('order') }}</th><td>{{ sp.order or '—' }}</td></tr>
-          {% if sp.resource_group %}<tr><th scope="row">{{ t('resource_group') }}</th><td>{{ sp.resource_group }}</td></tr>{% endif %}
-          {% if sp.facts.max_length_cm %}<tr><th scope="row">{{ t('max_length') }}</th><td>{{ sp.facts.max_length_cm }} cm</td></tr>{% endif %}
-          {% if sp.facts.depth_min_m is not none and sp.facts.depth_max_m %}<tr><th scope="row">{{ t('depth') }}</th><td>{{ sp.facts.depth_min_m }}–{{ sp.facts.depth_max_m }} m</td></tr>{% endif %}
-          {% if sp.facts.habitat %}<tr><th scope="row">{{ t('habitat') }}</th><td>{{ sp.facts.habitat }}</td></tr>{% endif %}
-          {% if sp.facts.waters %}<tr><th scope="row">{{ t('waters') }}</th><td>{% for w in sp.facts.waters %}{{ t('waters_' ~ w) }}{{ ', ' if not loop.last }}{% endfor %}{% if 'marine' not in sp.facts.waters %}<div class="small text-muted">{{ t('inland_note') }}</div>{% endif %}</td></tr>{% endif %}
-          {% if sp.conservation and sp.conservation.iucn and sp.conservation.iucn != 'NE' %}<tr><th scope="row">{{ t('iucn_label') }}</th><td><span class="badge iucn-{{ sp.conservation.iucn }}">{{ sp.conservation.iucn }}</span> {{ t('iucn_' ~ sp.conservation.iucn) }}{% if sp.conservation.iucn_year %} <small class="text-muted">({{ t('assessed') }} {{ sp.conservation.iucn_year }})</small>{% endif %}</td></tr>{% endif %}
-        </tbody>
-      </table>
+      <dl class="facts mt-3">
+        <div><dt>{{ t('family') }}</dt><dd>{{ sp.family or '—' }}</dd></div>
+        <div><dt>{{ t('order') }}</dt><dd>{{ sp.order or '—' }}</dd></div>
+        {% if sp.facts.max_length_cm %}<div><dt>{{ t('max_length') }}</dt><dd>{{ '%g' | format(sp.facts.max_length_cm) }} cm</dd></div>{% endif %}
+        {% if sp.facts.depth_min_m is not none and sp.facts.depth_max_m %}<div><dt>{{ t('depth') }}</dt><dd>{{ sp.facts.depth_min_m }}–{{ sp.facts.depth_max_m }} m</dd></div>{% endif %}
+        {% if sp.facts.habitat %}<div><dt>{{ t('habitat') }}</dt><dd>{{ sp.facts.habitat }}</dd></div>{% endif %}
+        {% if sp.resource_group %}<div><dt>{{ t('resource_group') }}</dt><dd>{{ sp.resource_group }}</dd></div>{% endif %}
+        {% if sp.facts.waters %}<div class="{{ 'wide' if 'marine' not in sp.facts.waters }}"><dt>{{ t('waters') }}</dt><dd>{% for w in sp.facts.waters %}{{ t('waters_' ~ w) }}{{ ', ' if not loop.last }}{% endfor %}{% if 'marine' not in sp.facts.waters %}<div class="small mt-1"><span class="ev-badge badge-inland">{{ icon('water') }}{{ t('inland_short') }}</span> <span class="text-muted fw-normal">{{ t('inland_note') }}</span></div>{% endif %}</dd></div>{% endif %}
+        {% if sp.conservation and sp.conservation.iucn and sp.conservation.iucn != 'NE' %}<div class="wide"><dt>{{ t('iucn_label') }}</dt><dd><span class="badge iucn-{{ sp.conservation.iucn }}">{{ sp.conservation.iucn }}</span> {{ t('iucn_' ~ sp.conservation.iucn) }}{% if sp.conservation.iucn_year %} <small class="text-muted">({{ t('assessed') }} {{ sp.conservation.iucn_year }})</small>{% endif %}</dd></div>{% endif %}
+      </dl>
       {% set feat = pick(sp.facts.identifying_features_ta, sp.facts.identifying_features_en) %}
       {% if feat %}<p class="mt-3">{{ feat }}</p>{% endif %}
-      <button class="btn btn-sm btn-outline-secondary mt-3" type="button" id="share-btn">↗ {{ t('share') }}</button>
-      <a class="btn btn-sm btn-outline-primary mt-3" href="{{ url_for('web.sighting', species_id=sp.id) }}">📷 {{ t('seen_this') }}</a>
+      <div class="d-flex flex-wrap gap-3 mt-3">
+        <a class="btn btn-coral" href="{{ url_for('web.sighting', species_id=sp.id) }}">{{ icon('add_a_photo') }}{{ t('seen_this') }}</a>
+        <button class="btn btn-outline-primary" type="button" id="share-btn">{{ icon('share') }}{{ t('share') }}</button>
+      </div>
+      </div>
     </div>
   </div>
 
-  <h2 class="h5 mt-5">{{ t('seasonality') }}</h2>
+  <h2 class="section-title">{{ icon('calendar_month') }}{{ t('seasonality') }}</h2>
   {% set maxc = season.rows | map(attribute='counts') | map('max') | max %}
-  <div class="table-responsive">
+  <div class="table-responsive iso-card p-2">
     <table class="heat">
       <thead><tr><th class="loc"></th>{% for m in range(1, 13) %}<th>{{ month_name(m, short=True) }}</th>{% endfor %}</tr></thead>
       <tbody>
@@ -89,20 +94,20 @@
   {% endif %}
 
   {% if sp.names | length > 3 %}
-    <h2 class="h5 mt-4">{{ t('other_names') }}</h2>
+    <h2 class="section-title">{{ icon('language') }}{{ t('other_names') }}</h2>
     <ul class="small">
       {% for n in sp.names %}<li>{{ n.name }} <span class="text-muted">({{ n.lang }}{{ ', ' ~ n.region_note if n.region_note }})</span></li>{% endfor %}
     </ul>
   {% endif %}
 
-  <h2 class="h5 mt-4">{{ t('sources') }}</h2>
+  <h2 class="section-title">{{ icon('menu_book') }}{{ t('sources') }}</h2>
   <ul class="small">
     {% for s in sp.sources %}
       <li>{% if s.url %}<a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.title }}</a>{% else %}{{ s.title }}{% endif %}
         {% if s.publisher %} · {{ s.publisher }}{% endif %}{% if s.year %} ({{ s.year }}){% endif %}</li>
     {% endfor %}
   </ul>
-  <p class="disclaimer">⚠️ {{ t('disclaimer') }}</p>
+  <p class="disclaimer">{{ icon('info') }} {{ t('disclaimer') }}</p>
 </div>
 {% endblock %}
 {% block scripts %}

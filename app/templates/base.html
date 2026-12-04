@@ -1,3 +1,4 @@
+{% from "_macros.html" import icon %}
 <!DOCTYPE html>
 <html lang="{{ lang }}">
 <head>
@@ -8,53 +9,63 @@
   <meta name="description" content="{{ t('tagline') }}">
   {% block meta %}{% endblock %}
   <link rel="manifest" href="{{ url_for('pwa.manifest') }}">
+  <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='img/brand/mark.svg') }}">
   <link rel="icon" type="image/png" href="{{ url_for('static', filename='icons/favicon-32.png') }}">
   <link rel="apple-touch-icon" href="{{ url_for('static', filename='icons/apple-touch-icon.png') }}">
+  <script>
+    // light / dark follows the device
+    (function () {
+      var mq = window.matchMedia("(prefers-color-scheme: dark)");
+      function apply() { document.documentElement.setAttribute("data-bs-theme", mq.matches ? "dark" : "light"); }
+      apply(); if (mq.addEventListener) mq.addEventListener("change", apply);
+    })();
+  </script>
   <link rel="stylesheet" href="{{ url_for('static', filename='vendor/bootstrap/bootstrap.min.css') }}">
   <link rel="stylesheet" href="{{ url_for('static', filename='css/app.css') }}">
   {% block head %}{% endblock %}
 </head>
 <body>
-<nav class="navbar navbar-expand-md navbar-mv navbar-dark sticky-top">
-  <div class="container">
-    <a class="navbar-brand d-flex align-items-center gap-2" href="{{ url_for('web.index') }}">
-      <span aria-hidden="true">🐟</span>
-      <span class="brand-ta">மீன்வழி</span><span class="d-none d-sm-inline opacity-75">MeenVazhi</span>
+{% set ep = request.endpoint %}
+{% set links = [
+  ('web.index', 'nav_home', 'home'), ('web.map_page', 'nav_map', 'map'), ('web.search_page', 'nav_search', 'search'),
+  ('web.identify_page', 'nav_identify', 'tune'), ('web.photo_id', 'nav_photoid', 'photo_camera'),
+  ('web.sources', 'nav_sources', 'menu_book'), ('web.about', 'nav_about', 'info') ] %}
+<header class="topbar">
+  <div class="container inner">
+    <a class="brand" href="{{ url_for('web.index') }}">
+      <span class="mark"><img src="{{ url_for('static', filename='img/brand/mark.svg') }}" alt=""></span>
+      <span><span class="ta" lang="ta">மீன்வழி</span><span class="en">MeenVazhi</span></span>
     </a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"
-            aria-controls="nav" aria-expanded="false" aria-label="Menu">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="nav">
-      <ul class="navbar-nav me-auto">
-        {% set ep = request.endpoint %}
-        <li class="nav-item"><a class="nav-link {{ 'active' if ep == 'web.index' }}" href="{{ url_for('web.index') }}">{{ t('nav_home') }}</a></li>
-        <li class="nav-item"><a class="nav-link {{ 'active' if ep == 'web.map_page' }}" href="{{ url_for('web.map_page') }}">{{ t('nav_map') }}</a></li>
-        <li class="nav-item"><a class="nav-link {{ 'active' if ep == 'web.search_page' }}" href="{{ url_for('web.search_page') }}">{{ t('nav_search') }}</a></li>
-        <li class="nav-item"><a class="nav-link {{ 'active' if ep == 'web.identify_page' }}" href="{{ url_for('web.identify_page') }}">{{ t('nav_identify') }}</a></li>
-        <li class="nav-item"><a class="nav-link {{ 'active' if ep == 'web.photo_id' }}" href="{{ url_for('web.photo_id') }}">{{ t('nav_photoid') }}</a></li>
-        <li class="nav-item"><a class="nav-link {{ 'active' if ep == 'web.sources' }}" href="{{ url_for('web.sources') }}">{{ t('nav_sources') }}</a></li>
-        <li class="nav-item"><a class="nav-link {{ 'active' if ep == 'web.about' }}" href="{{ url_for('web.about') }}">{{ t('nav_about') }}</a></li>
-      </ul>
-      <form class="d-flex my-2 my-md-0 me-md-2" action="{{ url_for('web.search_page') }}" role="search">
-        <input class="form-control form-control-sm" type="search" name="q" placeholder="{{ t('search_placeholder') }}"
-               aria-label="{{ t('nav_search') }}">
-      </form>
-      <button id="install-btn" class="btn btn-sm btn-warning me-2 d-none" type="button">⬇ {{ t('install') }}</button>
-      <a class="btn btn-sm btn-light" href="{{ url_for('web.set_lang', code='en' if lang == 'ta' else 'ta', next=request.full_path) }}">
-        {{ t('switch_lang') }}
-      </a>
+    <ul class="topnav">
+      {% for endpoint, key, _ in links %}
+      <li><a class="{{ 'active' if ep == endpoint }}" href="{{ url_for(endpoint) }}">{{ t(key) }}</a></li>
+      {% endfor %}
+    </ul>
+    <div class="d-flex align-items-center gap-2">
+      <button id="install-btn" class="btn btn-sm btn-coral d-none" type="button">{{ icon('install_mobile') }}<span class="d-none d-sm-inline">{{ t('install') }}</span></button>
+      <div class="lang-toggle" role="group" aria-label="Language / மொழி">
+        <a href="{{ url_for('web.set_lang', code='ta', next=request.full_path) }}" aria-current="{{ 'true' if lang == 'ta' else 'false' }}" lang="ta">தமிழ்</a>
+        <a href="{{ url_for('web.set_lang', code='en', next=request.full_path) }}" aria-current="{{ 'true' if lang == 'en' else 'false' }}" lang="en">English</a>
+      </div>
+      <button class="icon-btn d-lg-none" type="button" data-bs-toggle="collapse" data-bs-target="#drawer"
+              aria-controls="drawer" aria-expanded="false" aria-label="{{ t('nav_more') }}">{{ icon('expand_more') }}</button>
     </div>
   </div>
-</nav>
+  <div class="collapse drawer d-lg-none" id="drawer">
+    <div class="container py-2">
+      {% for endpoint, key, ico in links %}<a href="{{ url_for(endpoint) }}">{{ icon(ico) }}{{ t(key) }}</a>{% endfor %}
+      <a href="{{ url_for('web.sighting') }}">{{ icon('add_a_photo') }}{{ t('report_sighting') }}</a>
+    </div>
+  </div>
+</header>
 
-<div id="offline-banner" class="alert alert-warning rounded-0 mb-0 py-2 text-center d-none">📴 {{ t('offline_banner') }}</div>
+<div id="offline-banner" class="alert alert-warning rounded-0 mb-0 py-2 text-center d-none">{{ icon('wifi_off') }} {{ t('offline_banner') }}</div>
 <main>
   {% block content %}{% endblock %}
 </main>
 
 <footer class="footer container py-4 mt-4 border-top">
-  <p class="mb-1">⚠️ {{ t('disclaimer') }}</p>
+  <p class="mb-1">{{ icon('info') }} {{ t('disclaimer') }}</p>
   <p class="mb-0">
     {{ t('data_version') }}: {{ data_version() or '—' }} ·
     <a href="{{ url_for('web.sources') }}">{{ t('nav_sources') }}</a> ·
@@ -62,6 +73,14 @@
     NIT Puducherry, Karaikal
   </p>
 </footer>
+
+<nav class="dock" aria-label="{{ t('nav_more') }}">
+  <a class="{{ 'active' if ep == 'web.index' }}" href="{{ url_for('web.index') }}">{{ icon('home') }}{{ t('nav_home') }}</a>
+  <a class="{{ 'active' if ep == 'web.map_page' }}" href="{{ url_for('web.map_page') }}">{{ icon('map') }}{{ t('nav_map') }}</a>
+  <a class="main-action" href="{{ url_for('web.photo_id') }}">{{ icon('photo_camera') }}{{ t('nav_photoid') }}</a>
+  <a class="{{ 'active' if ep == 'web.identify_page' }}" href="{{ url_for('web.identify_page') }}">{{ icon('tune') }}{{ t('nav_identify') }}</a>
+  <a class="{{ 'active' if ep == 'pwa.offline' }}" href="{{ url_for('pwa.offline') }}">{{ icon('cloud_download') }}{{ t('nav_offline') }}</a>
+</nav>
 
 <script src="{{ url_for('static', filename='vendor/bootstrap/bootstrap.bundle.min.js') }}"></script>
 <script>

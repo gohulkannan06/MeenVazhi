@@ -4,7 +4,7 @@
 <div class="container pt-4">
   <h1 class="h3">{{ t('sources_title') }}</h1>
   <p class="text-muted">Every record in MeenVazhi links to one of these sources.</p>
-  <div class="table-responsive">
+  <div class="table-responsive iso-card p-2">
     <table class="table table-sm align-middle">
       <thead><tr><th>Source</th><th>Publisher</th><th>Year</th><th>Type</th><th>Licence</th></tr></thead>
       <tbody>
@@ -14,7 +14,7 @@
               {% if s.authors %}<div class="small text-muted">{{ s.authors }}</div>{% endif %}</td>
             <td>{{ s.publisher or '—' }}</td>
             <td>{{ s.pub_year or '—' }}</td>
-            <td><span class="badge text-bg-light">{{ s.source_type }}</span></td>
+            <td><span class="chip">{{ s.source_type }}</span></td>
             <td class="small">{{ s.licence or '—' }}</td>
           </tr>
         {% endfor %}

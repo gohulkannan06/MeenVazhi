@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "_macros.html" import species_card with context %}
+{% from "_macros.html" import species_card, icon with context %}
 {% block title %}{{ t('photoid_title') }}{% endblock %}
 {% block content %}
 <div class="container pt-4" style="max-width: 760px">
@@ -9,12 +9,12 @@
   {% if error %}<div class="alert alert-warning">{{ t(error) }}</div>{% endif %}
 
   {% if available %}
-  <form id="photoid-form" method="post" enctype="multipart/form-data" action="{{ url_for('web.photo_id') }}" class="mb-4">
+  <form id="photoid-form" method="post" enctype="multipart/form-data" action="{{ url_for('web.photo_id') }}" class="iso-card pad mb-4">
     <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
-    <label class="form-label" for="photo">{{ t('photoid_choose') }}</label>
+    <label class="form-label" for="photo">{{ icon('add_a_photo') }} {{ t('photoid_choose') }}</label>
     <input class="form-control mb-3" type="file" id="photo" name="photo" accept="image/*" capture="environment" required>
     <img id="photoid-preview" class="img-fluid rounded mb-3 d-none" alt="" style="max-height: 280px">
-    <div><button class="btn btn-primary btn-lg" type="submit" id="photoid-go">{{ t('photoid_go') }}</button></div>
+    <button class="btn btn-coral btn-lg w-100" type="submit" id="photoid-go">{{ icon('search') }}{{ t('photoid_go') }}</button>
   </form>
   {% elif not error %}
   <div class="alert alert-secondary">{{ t('photoid_unavailable') }}</div>
@@ -27,7 +27,7 @@
       <div class="row row-cols-1 g-3 mb-2">
         <div class="col">{{ species_card(top.card, show_evidence=False) }}</div>
       </div>
-      <p class="fw-semibold">{{ t('photoid_sure', p=(top.probability * 100) | round | int) }}</p>
+      <p><span class="chip solid">{{ icon('check_circle') }}{{ t('photoid_sure', p=(top.probability * 100) | round | int) }}</span></p>
       {% set rest = result.candidates[1:] %}
       {% if rest %}<h3 class="h6 mt-4">{{ t('photoid_others') }}</h3>{% endif %}
     {% else %}
@@ -43,7 +43,7 @@
       {% endfor %}
     </div>
   {% endif %}
-  <p class="disclaimer mt-4">{{ t('photoid_note', n=(result.n_classes if result else 150)) }}</p>
+  <p class="disclaimer iso-card pad mt-4">{{ icon('info') }} {{ t('photoid_note', n=(result.n_classes if result else 150)) }}</p>
 </div>
 {% endblock %}
 {% block scripts %}

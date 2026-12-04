@@ -4,13 +4,13 @@
 <div class="container pt-4" style="max-width: 640px">
   <h1 class="h3">{{ t('sighting_title') }}</h1>
   {% if done %}
-    <div class="alert alert-success">✅ {{ t('sighting_thanks') }}</div>
+    <div class="alert alert-success">{{ t('sighting_thanks') }}</div>
     <a class="btn btn-outline-primary" href="{{ url_for('web.sighting') }}">{{ t('sighting_another') }}</a>
   {% else %}
   <p class="text-muted">{{ t('sighting_intro') }}</p>
   {% if error %}<div class="alert alert-warning">{{ t(error) }}</div>{% endif %}
   <div id="outbox-status" class="alert alert-secondary d-none" role="status"></div>
-  <form id="sighting-form" method="post" enctype="multipart/form-data" action="{{ url_for('web.sighting') }}">
+  <form id="sighting-form" class="iso-card pad" method="post" enctype="multipart/form-data" action="{{ url_for('web.sighting') }}">
     <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
     <div class="d-none" aria-hidden="true"><input name="website" tabindex="-1" autocomplete="off"></div>
     {% if sp %}
@@ -54,7 +54,7 @@
       <input class="form-control" id="observer_name" name="observer_name" maxlength="100" value="{{ form.get('observer_name', '') }}">
       <div class="form-text">{{ t('sighting_name_help') }}</div>
     </div>
-    <button class="btn btn-primary btn-lg" type="submit">{{ t('sighting_submit') }}</button>
+    <button class="btn btn-coral btn-lg w-100" type="submit">{{ t('sighting_submit') }}</button>
   </form>
   {% endif %}
 </div>

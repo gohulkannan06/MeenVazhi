@@ -1,10 +1,11 @@
 from datetime import date
 
 from flask import Blueprint, abort, make_response, redirect, render_template, request, url_for
+from sqlalchemy import func
 
 from ..extensions import db, limiter
 from ..i18n import LANGS
-from ..models import Location, Source, Species
+from ..models import Location, Occurrence, Source, Species
 from ..services import catalogue
 from ..security import csrf_protect
 from ..services.search import search
@@ -20,8 +21,9 @@ def _locations():
 def index():
     locs = _locations()
     counts = {l.slug: catalogue.location_species_count(l) for l in locs}
+    n_species = db.session.query(func.count(func.distinct(Occurrence.species_id))).scalar()
     return render_template("index.html", locations=locs, counts=counts, this_month=date.today().month,
-                           loc_dicts=[l.to_dict() for l in locs])
+                           loc_dicts=[l.to_dict() for l in locs], n_species=n_species)
 
 
 @bp.get("/go")

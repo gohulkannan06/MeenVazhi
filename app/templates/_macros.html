@@ -1,18 +1,28 @@
+{% macro icon(name, cls='') -%}
+<span class="msi {{ cls }}" aria-hidden="true">{{ name }}</span>
+{%- endmacro %}
+
+{% macro evidence_badge(e) -%}
+{%- set ic = {'landing_record': 'anchor', 'literature': 'menu_book', 'occurrence_record': 'database',
+              'checklist': 'checklist', 'field_observation': 'visibility'} -%}
+<span class="ev-badge ev-{{ e }}">{{ icon(ic.get(e, 'info')) }}{{ t('evidence_' ~ e) }}</span>
+{%- endmacro %}
+
 {% macro species_card(s, show_evidence=True) %}
 <a class="species-card" href="{{ url_for('web.species', species_id=s.id) }}">
   <div class="species-thumb">
     {% if s.thumb %}<img src="{{ s.thumb }}" alt="{{ s.en or s.scientific }}" loading="lazy">
-    {% else %}<span>🐟 {{ t('no_photo') }}</span>{% endif %}
+    {% else %}{{ icon('photo_camera') }}<span>{{ t('no_photo') }}</span>{% endif %}
   </div>
   <div class="body">
     {% if s.ta %}<div class="ta" lang="ta">{{ s.ta }}</div>{% endif %}
     {% if s.en %}<div class="{{ 'small' if s.ta else 'fw-semibold' }}">{{ s.en }}</div>{% endif %}
     <div class="sci">{{ s.scientific }}</div>
-    {% if s.protected %}<span class="ev-badge badge-protected">⛔ {{ t('protected_short') }}</span>{% endif %}
-    {% if s.inland %}<span class="ev-badge badge-inland" title="{{ t('inland_note') }}">🏞 {{ t('inland_short') }}</span>{% endif %}
+    {% if s.protected %}<span class="ev-badge badge-protected">{{ icon('gavel') }}{{ t('protected_short') }}</span>{% endif %}
+    {% if s.inland %}<span class="ev-badge badge-inland" title="{{ t('inland_note') }}">{{ icon('water') }}{{ t('inland_short') }}</span>{% endif %}
     {% if show_evidence and s.evidence_types %}
       <div class="mt-1">
-        {% for e in s.evidence_types %}<span class="ev-badge ev-{{ e }}">{{ t('evidence_' ~ e) }}</span>{% endfor %}
+        {% for e in s.evidence_types %}{{ evidence_badge(e) }}{% endfor %}
       </div>
       <div class="small text-muted mt-1">
         {{ s.n_records }} {{ t('records') }}{% if s.latest_year %} · {{ t('latest') }} {{ s.latest_year }}{% endif %}

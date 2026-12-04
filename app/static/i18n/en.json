@@ -189,5 +189,19 @@
   "photoid_bad_photo": "That file is not a photo we can read.",
   "photoid_unavailable": "Photo identification is not switched on in this installation.",
   "photoid_offline": "Photo identification needs an internet connection.",
-  "photoid_note": "It only knows {n} species and can be wrong, especially for fish that are iced, damaged or photographed from an odd angle. A confident answer is still a suggestion. Never use it to decide whether a fish is legal to catch or safe to eat. The photo is not saved."
+  "photoid_note": "It only knows {n} species and can be wrong, especially for fish that are iced, damaged or photographed from an odd angle. A confident answer is still a suggestion. Never use it to decide whether a fish is legal to catch or safe to eat. The photo is not saved.",
+  "nav_more": "Menu",
+  "nav_offline": "Offline",
+  "home_title": "Marine fish of Tamil Nadu & Puducherry",
+  "home_stats": "{l} harbours · {s} species documented",
+  "search_hint": "Tamil, English or scientific name. Small spelling mistakes are fine.",
+  "quick_features": "Identify by features",
+  "quick_features_sub": "Shape, size and water",
+  "quick_photo": "Photo ID",
+  "quick_photo_sub": "Camera or gallery",
+  "harbours": "Harbours",
+  "offline_card_title": "Use it without signal",
+  "offline_card_text": "Save a harbour before you go out.",
+  "open": "Open",
+  "find_by_month": "What has been documented?"
 }
