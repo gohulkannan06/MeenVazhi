@@ -40,6 +40,7 @@ If MySQL isn't set up yet, leave `DATABASE_URL` empty. The app then falls back t
 Useful commands:
 - `python -m pytest`: runs the test suite.
 - `python -m pipeline.qa`: writes the data-quality report to `docs/QA_REPORT.md`.
+- `python -m pipeline.report_data`: writes the figures, tables and reference list for the internship report to `docs/REPORT_DATA.md`. `docs/DEMO_SCRIPT.md` is the demo run sheet.
 - `flask --app wsgi create-admin <name>`: creates an admin account for moderating sightings and importing records at `/admin`.
 
 The deployment guide is [`docs/DEPLOY.md`](docs/DEPLOY.md). The data-entry guide for papers and field visits is [`docs/DATA_ENTRY.md`](docs/DATA_ENTRY.md).
