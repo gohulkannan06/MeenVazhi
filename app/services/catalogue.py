@@ -138,7 +138,7 @@ def species_detail(sp: Species) -> dict:
                   "identifying_features_ta": sp.identifying_features_ta},
         "images": [{"thumb": i.file_thumb, "medium": i.file_medium, "author": i.author,
                     "licence": i.licence, "original_url": i.original_url} for i in sp.images],
-        "conservation": ({"iucn": cons.iucn_category, "wpa_schedule": cons.wpa_schedule,
+        "conservation": ({"iucn": cons.iucn_category, "iucn_year": cons.iucn_year, "wpa_schedule": cons.wpa_schedule,
                           "note_en": cons.note_en, "note_ta": cons.note_ta} if cons else None),
         "resource_group": sp.resource_group.name if sp.resource_group else None,
         "group_landings": landings,

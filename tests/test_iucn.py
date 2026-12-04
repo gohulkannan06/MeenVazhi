@@ -14,3 +14,15 @@ def test_picks_latest_global_assessment():
 def test_ignores_unknown_codes_and_empty():
     assert latest_global({"assessments": []}) is None
     assert latest_global({"assessments": [_a("LR/lc", 1996, True)]}) is None
+
+
+def test_species_page_shows_readable_category(app, client):
+    from app.extensions import db
+    from app.models import Species
+    whale = Species.query.filter_by(scientific_name="Rhincodon typus").one()
+    whale.conservation.iucn_category, whale.conservation.iucn_year = "EN", 2016
+    db.session.commit()
+    en = client.get(f"/species/{whale.id}?lang=en").get_data(as_text=True)
+    assert "Endangered" in en and "assessed 2016" in en and "iucn-EN" in en
+    ta = client.get(f"/species/{whale.id}?lang=ta").get_data(as_text=True)
+    assert "அருகிவரும் இனம்" in ta

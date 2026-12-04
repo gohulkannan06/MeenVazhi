@@ -153,5 +153,15 @@
   "sighting_need_species": "Tell us which fish it was.",
   "photo_invalid": "That file is not a photo we can read.",
   "report_sighting": "Report a sighting",
-  "seen_this": "Seen this fish? Report it"
+  "seen_this": "Seen this fish? Report it",
+  "iucn_label": "IUCN Red List (global)",
+  "iucn_DD": "Data Deficient",
+  "iucn_LC": "Least Concern",
+  "iucn_NT": "Near Threatened",
+  "iucn_VU": "Vulnerable",
+  "iucn_EN": "Endangered",
+  "iucn_CR": "Critically Endangered",
+  "iucn_EW": "Extinct in the Wild",
+  "iucn_EX": "Extinct",
+  "assessed": "assessed"
 }
