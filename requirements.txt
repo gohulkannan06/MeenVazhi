@@ -9,3 +9,5 @@ cryptography>=42          # required by PyMySQL for MySQL 8 caching_sha2 auth
 python-dotenv>=1.0,<2
 rapidfuzz>=3.6,<4
 Pillow>=10.0
+numpy>=1.26           # photo identification (optional: the page reports 'unavailable' without a model)
+onnxruntime>=1.18

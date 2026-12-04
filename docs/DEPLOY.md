@@ -59,6 +59,13 @@ The tables are created from the models (`app/models.py`). `db/schema.sql` is kep
   - in airplane mode, the saved months and species pages still open
 - Run a Lighthouse audit (Chrome DevTools > Lighthouse > Mobile) and keep the report for the internship write-up.
 
+## Photo identification model (optional)
+The model file is about 80 MB and is not in git.
+1. On the laptop that trained it: `python -m ml.publish` creates `models/fishid.onnx` and `models/fishid_labels.json`.
+2. Upload both files to `~/MeenVazhi/models/` on the server (Files tab). Keep each model version's `docs/MODEL_CARD.md` with them.
+3. Reload the web app. The **Photo ID** page now works. Without the files it says the feature is not switched on.
+4. The server runs it on the CPU, so expect a few seconds per photo. Photos are analysed in memory and never saved.
+
 ## Updating
 ```bash
 cd ~/MeenVazhi && git pull

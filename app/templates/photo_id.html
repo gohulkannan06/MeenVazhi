@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+{% from "_macros.html" import species_card with context %}
+{% block title %}{{ t('photoid_title') }}{% endblock %}
+{% block content %}
+<div class="container pt-4" style="max-width: 760px">
+  <h1 class="h3">{{ t('photoid_title') }}</h1>
+  <p class="text-muted">{{ t('photoid_intro') }}</p>
+  <div id="photoid-offline" class="alert alert-warning d-none">{{ t('photoid_offline') }}</div>
+  {% if error %}<div class="alert alert-warning">{{ t(error) }}</div>{% endif %}
+
+  {% if available %}
+  <form id="photoid-form" method="post" enctype="multipart/form-data" action="{{ url_for('web.photo_id') }}" class="mb-4">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <label class="form-label" for="photo">{{ t('photoid_choose') }}</label>
+    <input class="form-control mb-3" type="file" id="photo" name="photo" accept="image/*" capture="environment" required>
+    <img id="photoid-preview" class="img-fluid rounded mb-3 d-none" alt="" style="max-height: 280px">
+    <div><button class="btn btn-primary btn-lg" type="submit" id="photoid-go">{{ t('photoid_go') }}</button></div>
+  </form>
+  {% elif not error %}
+  <div class="alert alert-secondary">{{ t('photoid_unavailable') }}</div>
+  {% endif %}
+
+  {% if result %}
+    {% set top = result.candidates[0] if result.candidates else None %}
+    {% if top and result.confident %}
+      <h2 class="h5">{{ t('photoid_likely') }}</h2>
+      <div class="row row-cols-1 g-3 mb-2">
+        <div class="col">{{ species_card(top.card, show_evidence=False) }}</div>
+      </div>
+      <p class="fw-semibold">{{ t('photoid_sure', p=(top.probability * 100) | round | int) }}</p>
+      {% set rest = result.candidates[1:] %}
+      {% if rest %}<h3 class="h6 mt-4">{{ t('photoid_others') }}</h3>{% endif %}
+    {% else %}
+      <div class="alert alert-info">{{ t('photoid_unsure') }}</div>
+      {% set rest = result.candidates %}
+    {% endif %}
+    <div class="row row-cols-1 row-cols-sm-2 g-3">
+      {% for c in rest %}
+      <div class="col">
+        {{ species_card(c.card, show_evidence=False) }}
+        <div class="small text-muted mt-1">{{ (c.probability * 100) | round | int }}%</div>
+      </div>
+      {% endfor %}
+    </div>
+  {% endif %}
+  <p class="disclaimer mt-4">{{ t('photoid_note', n=(result.n_classes if result else 150)) }}</p>
+</div>
+{% endblock %}
+{% block scripts %}
+<script>
+  (function () {
+    const input = document.getElementById("photo"), img = document.getElementById("photoid-preview");
+    const form = document.getElementById("photoid-form"), btn = document.getElementById("photoid-go");
+    const offline = document.getElementById("photoid-offline");
+    function online() { if (offline) offline.classList.toggle("d-none", navigator.onLine); if (btn) btn.disabled = !navigator.onLine; }
+    window.addEventListener("online", online); window.addEventListener("offline", online); online();
+    if (input) input.addEventListener("change", () => {
+      const f = input.files[0];
+      if (f) { img.src = URL.createObjectURL(f); img.classList.remove("d-none"); }
+    });
+    if (form) form.addEventListener("submit", () => { btn.disabled = true; btn.textContent = {{ t('photoid_working') | tojson }}; });
+  })();
+</script>
+{% endblock %}

@@ -14,6 +14,7 @@ import argparse
 import hashlib
 import json
 import math
+import random
 import time
 from collections import Counter, defaultdict
 from datetime import date
@@ -22,6 +23,7 @@ import torch
 from PIL import Image
 from torch.utils.data import DataLoader, Dataset
 from torchvision import models, transforms as T
+from torchvision.transforms import v2
 
 from pipeline.common import RAW, ROOT, read_csv
 
@@ -94,10 +96,14 @@ def scores(logits, y) -> dict:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--arch", default="efficientnet_v2_s", choices=ARCHS)
-    ap.add_argument("--epochs", type=int, default=40)
+    ap.add_argument("--epochs", type=int, default=15)
     ap.add_argument("--batch", type=int, default=32)
     ap.add_argument("--lr", type=float, default=3e-4)
     ap.add_argument("--workers", type=int, default=6)
+    ap.add_argument("--tag", default="regularised", help="name of this run (folder under runs/)")
+    ap.add_argument("--mix", type=float, default=0.5, help="share of batches that use CutMix/MixUp")
+    ap.add_argument("--dropout", type=float, default=0.3)
+    ap.add_argument("--patience", type=int, default=5, help="stop after this many epochs without a better validation score")
     ap.add_argument("--resume", action="store_true", help="continue an interrupted run from last.pt")
     args = ap.parse_args()
 
@@ -112,6 +118,7 @@ def main() -> None:
     print({k: len(v) for k, v in parts.items()}, "classes", len(classes), "device", device, flush=True)
 
     net, size = build(args.arch, len(classes))
+    net.classifier[0].p = args.dropout
     net.to(device)
     train_tf = T.Compose([T.RandomResizedCrop(size, scale=(0.5, 1.0)), T.RandomHorizontalFlip(),
                           T.RandAugment(2, 9), T.ToTensor(), T.Normalize(MEAN, STD), T.RandomErasing(0.2)])
@@ -135,8 +142,9 @@ def main() -> None:
     sched = torch.optim.lr_scheduler.OneCycleLR(opt, [args.lr / 3, args.lr * 3], epochs=args.epochs,
                                                 steps_per_epoch=len(train_dl), pct_start=0.15)
     scaler = torch.amp.GradScaler(device, enabled=device == "cuda")
+    mixer = v2.RandomChoice([v2.CutMix(num_classes=len(classes)), v2.MixUp(alpha=0.2, num_classes=len(classes))])
 
-    run = DATA / "runs" / args.arch
+    run = DATA / "runs" / args.tag
     run.mkdir(parents=True, exist_ok=True)
     best, history, start = -1.0, [], 1
     if args.resume and (run / "last.pt").exists():
@@ -154,6 +162,8 @@ def main() -> None:
         t0, total = time.time(), 0.0
         for x, y in train_dl:
             x, y = x.to(device, non_blocking=True), y.to(device, non_blocking=True)
+            if random.random() < args.mix:  # blended photos and labels: the model cannot just memorise photos
+                x, y = mixer(x, y)
             opt.zero_grad(set_to_none=True)
             with torch.autocast(device, enabled=device == "cuda"):
                 loss = loss_fn(net(x), y)
@@ -173,18 +183,32 @@ def main() -> None:
                     "scaler": scaler.state_dict(), "best": best, "history": history, "epoch": epoch,
                     "epochs": args.epochs}, run / "last.tmp")
         (run / "last.tmp").replace(run / "last.pt")  # atomic: a power cut cannot leave half a checkpoint
+        best_epoch = max(range(len(history)), key=lambda k: (history[k]["top1"], k))
+        since_best = len(history) - 1 - best_epoch
+        if since_best >= args.patience:
+            print(f"early stop: no better validation score for {args.patience} epochs", flush=True)
+            break
 
     net.load_state_dict(torch.load(run / "best.pt", weights_only=True))
     val_logits, val_y = predict(net, val_dl, device)
     logits, y = predict(net, test_dl, device)
     test = scores(logits, y)
+    # overfit check: the same model on photos it trained on (no augmentation) against photos it has not seen
+    sample = random.Random(0).sample(parts["train"], min(2500, len(parts["train"])))
+    train_dl_eval = DataLoader(Photos(sample, index, eval_tf), batch_size=args.batch, num_workers=args.workers)
+    train_seen = scores(*predict(net, train_dl_eval, device))
 
     # temperature scaling on validation, so the shown percentages mean something
     temps = [0.5 + 0.05 * i for i in range(51)]
     temp = min(temps, key=lambda t: torch.nn.functional.cross_entropy(val_logits / t, val_y).item())
     conf, pred = (logits / temp).softmax(1).max(1)
+    # the confidence needed before the app names one species: lowest value that is 95% right on VALIDATION
+    vconf, vpred = (val_logits / temp).softmax(1).max(1)
+    answer_threshold = next((th / 100 for th in range(30, 100)
+                             if (vconf >= th / 100).any()
+                             and (vpred[vconf >= th / 100] == val_y[vconf >= th / 100]).float().mean() >= 0.95), 0.99)
     thresholds = []
-    for th in (0.3, 0.5, 0.7, 0.9):
+    for th in sorted({0.3, 0.5, 0.7, 0.9, answer_threshold}):
         keep = conf >= th
         thresholds.append({"min_confidence": th, "answered": keep.float().mean().item(),
                            "accuracy": (pred[keep] == y[keep]).float().mean().item() if keep.any() else None})
@@ -205,11 +229,13 @@ def main() -> None:
 
     RESULTS.mkdir(parents=True, exist_ok=True)
     (RESULTS / "labels.json").write_text(json.dumps(
-        {"arch": args.arch, "input_size": size, "mean": MEAN, "std": STD, "temperature": temp,
+        {"arch": args.arch, "tag": args.tag, "input_size": size, "mean": MEAN, "std": STD, "temperature": temp,
+         "answer_threshold": answer_threshold,
          "classes": [{"aphia_id": int(c["aphia_id"]), "scientific_name": c["scientific_name"]} for c in classes]},
         indent=1), encoding="utf-8")
     (RESULTS / "metrics.json").write_text(json.dumps(
-        {"date": date.today().isoformat(), "arch": args.arch, "epochs": args.epochs,
+        {"date": date.today().isoformat(), "arch": args.arch, "epochs_planned": args.epochs, "epochs_run": len(history),
+         "train_seen": train_seen, "answer_threshold": answer_threshold,
          "split": {k: len(v) for k, v in parts.items()}, "test": test, "thresholds": thresholds,
          "per_class": per_class, "history": history, "onnx_mb": onnx_mb}, indent=1), encoding="utf-8")
 
@@ -218,7 +244,7 @@ def main() -> None:
     card = ["# Photo identification model card", "",
             f"Generated {date.today().isoformat()} by `python -m ml.train`.", "",
             "## What it is", "",
-            f"- `{args.arch}` pretrained on ImageNet, fine-tuned for {args.epochs} epochs on {len(classes)} "
+            f"- `{args.arch}` pretrained on ImageNet, fine-tuned for {len(history)} of {args.epochs} planned epochs (best epoch chosen on validation) on {len(classes)} "
             "marine fish species recorded on the Tamil Nadu and Puducherry coast.",
             f"- {len(rows)} research-grade, openly licensed iNaturalist photos, one per observation "
             f"(licences: {', '.join(f'{k} {v}' for k, v in licences.most_common())}).",
@@ -230,7 +256,15 @@ def main() -> None:
             f"| Correct species is the first answer | {test['top1']:.1%} |",
             f"| Correct species is in the first five | {test['top5']:.1%} |",
             f"| First-answer accuracy averaged over species | {test['mean_class_top1']:.1%} |", "",
+            "## Overfitting check", "",
+            f"- Photos it trained on: {train_seen['top1']:.1%} right. Photos from new photographers: "
+            f"{test['top1']:.1%}. Gap: {(train_seen['top1'] - test['top1']) * 100:.1f} points.",
+            "- A small gap means it learned fish, not photos. A large gap means it memorised.",
+            "- Regularisation used: CutMix/MixUp on half the batches, dropout, label smoothing, weight decay, "
+            "early stopping, best epoch picked on validation.", "",
             "## If the app only answers when it is confident", "",
+            f"The app names a single species only when confidence is at least **{answer_threshold:.0%}**, the lowest "
+            "level that was 95% right on validation photos. Below that it shows the top five as candidates.", "",
             "| Minimum confidence | Photos answered | Accuracy on those |", "|---:|---:|---:|"]
     for t in thresholds:
         acc = f"{t['accuracy']:.1%}" if t["accuracy"] is not None else "n/a"

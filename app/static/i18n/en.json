@@ -173,5 +173,21 @@
   "waters_brackish": "brackish water",
   "waters_marine": "the sea",
   "inland_short": "Backwater / fresh water",
-  "inland_note": "Not a sea fish: records near this harbour come from an estuary, lagoon or backwater."
+  "inland_note": "Not a sea fish: records near this harbour come from an estuary, lagoon or backwater.",
+  "nav_photoid": "Photo ID",
+  "photoid_title": "Identify a fish from a photo",
+  "photoid_intro": "Take or choose a clear photo of one fish. The app suggests which species it looks like, using a model trained on photos of the fish recorded along this coast.",
+  "photoid_choose": "Photo of the fish",
+  "photoid_go": "Identify",
+  "photoid_working": "Looking at the photo…",
+  "photoid_likely": "Most likely",
+  "photoid_sure": "{p}% confident",
+  "photoid_unsure": "Not sure. These are the closest candidates; compare them with your fish.",
+  "photoid_others": "Other candidates",
+  "photoid_open": "Open species page",
+  "photoid_need_photo": "Choose a photo first.",
+  "photoid_bad_photo": "That file is not a photo we can read.",
+  "photoid_unavailable": "Photo identification is not switched on in this installation.",
+  "photoid_offline": "Photo identification needs an internet connection.",
+  "photoid_note": "It only knows {n} species and can be wrong, especially for fish that are iced, damaged or photographed from an odd angle. A confident answer is still a suggestion. Never use it to decide whether a fish is legal to catch or safe to eat. The photo is not saved."
 }

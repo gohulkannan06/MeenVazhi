@@ -74,6 +74,27 @@ def identify_page():
                            errors=errors)
 
 
+@bp.route("/photo-id", methods=["GET", "POST"])
+@limiter.limit("30 per hour", methods=["POST"])
+@csrf_protect
+def photo_id():
+    """Name a fish from a photo. The photo is analysed in memory and never stored."""
+    from ..services import photoid
+
+    result, error = None, None
+    if request.method == "POST":
+        upload = request.files.get("photo")
+        try:
+            if not upload or not upload.filename:
+                raise photoid.PhotoIdError("photoid_need_photo")
+            result = photoid.identify(upload.read())
+            result["candidates"] = [c | {"card": catalogue.species_card(db.session.get(Species, c["species_id"]))}
+                                    for c in result["candidates"]]
+        except photoid.PhotoIdError as exc:
+            error = str(exc)
+    return render_template("photo_id.html", result=result, error=error, available=photoid.available())
+
+
 @bp.route("/sighting", methods=["GET", "POST"])
 @limiter.limit("5 per hour", methods=["POST"])
 @csrf_protect

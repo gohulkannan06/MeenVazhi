@@ -23,7 +23,8 @@ class Config:
     SQLALCHEMY_TRACK_MODIFICATIONS = False
     SQLALCHEMY_ENGINE_OPTIONS = {"pool_pre_ping": True}
     JSON_AS_ASCII = False  # keep Tamil text readable in JSON responses
-    MAX_CONTENT_LENGTH = 5 * 1024 * 1024  # 5 MB uploads (sightings photos)
+    MAX_CONTENT_LENGTH = 8 * 1024 * 1024  # 8 MB uploads (sighting photos, photo identification)
+    PHOTOID_MODEL_DIR = str(Path(__file__).resolve().parent.parent / "models")
     UPLOAD_DIR = BASE_DIR / "instance" / "uploads"  # outside /static: photos are shown to admins only
     SESSION_COOKIE_HTTPONLY = True
     SESSION_COOKIE_SAMESITE = "Lax"

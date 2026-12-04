@@ -32,7 +32,7 @@ def main() -> None:
     index = {c["aphia_id"]: i for i, c in enumerate(classes)}
     rows = drop_duplicates(read_csv(DATA / "manifest.csv"))
     net, size = build(labels["arch"], len(classes))
-    net.load_state_dict(torch.load(DATA / "runs" / labels["arch"] / "best.pt", weights_only=True))
+    net.load_state_dict(torch.load(DATA / "runs" / labels.get("tag", labels["arch"]) / "best.pt", weights_only=True))
     net.to(device).eval()
 
     @torch.no_grad()
@@ -66,7 +66,8 @@ def main() -> None:
           f"test chosen top1 {test_best['top1']:.4f}  top5 {test_best['top5']:.4f}")
 
     (RESULTS / "inference.json").write_text(json.dumps(
-        {"variants_on_validation": val, "chosen": winner, "test_single_view": test_plain,
+        {"variants_on_validation": val, "chosen": winner,
+         "chosen_config": {"mults": VARIANTS[winner][0], "mirror": VARIANTS[winner][1]}, "test_single_view": test_plain,
          "test_chosen": test_best}, indent=1), encoding="utf-8")
     card = CARD.read_text(encoding="utf-8").split("\n## Looking at each photo more than once")[0].rstrip()
     card += ("\n\n## Looking at each photo more than once\n\n"

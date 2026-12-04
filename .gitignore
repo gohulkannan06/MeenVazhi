@@ -12,6 +12,9 @@ htmlcov/
 .env
 *.env.local
 
+# Trained model files (about 80 MB; copied to the server by hand, see docs/DEPLOY.md)
+models/
+
 # Local data (large / third-party downloads)
 data/raw/
 data/interim/

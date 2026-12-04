@@ -1,0 +1,619 @@
+{
+ "arch": "efficientnet_v2_s",
+ "tag": "smoke",
+ "input_size": 300,
+ "mean": [
+  0.485,
+  0.456,
+  0.406
+ ],
+ "std": [
+  0.229,
+  0.224,
+  0.225
+ ],
+ "temperature": 0.65,
+ "answer_threshold": 0.8,
+ "classes": [
+  {
+   "aphia_id": 219788,
+   "scientific_name": "Psettodes erumei"
+  },
+  {
+   "aphia_id": 218414,
+   "scientific_name": "Caranx ignobilis"
+  },
+  {
+   "aphia_id": 219883,
+   "scientific_name": "Odonus niger"
+  },
+  {
+   "aphia_id": 218430,
+   "scientific_name": "Megalaspis cordyla"
+  },
+  {
+   "aphia_id": 218431,
+   "scientific_name": "Parastromateus niger"
+  },
+  {
+   "aphia_id": 218404,
+   "scientific_name": "Caranx sexfasciatus"
+  },
+  {
+   "aphia_id": 127006,
+   "scientific_name": "Rachycentron canadum"
+  },
+  {
+   "aphia_id": 105816,
+   "scientific_name": "Sphyrna lewini"
+  },
+  {
+   "aphia_id": 219708,
+   "scientific_name": "Euthynnus affinis"
+  },
+  {
+   "aphia_id": 127024,
+   "scientific_name": "Scomberomorus commerson"
+  },
+  {
+   "aphia_id": 127046,
+   "scientific_name": "Sillago sihama"
+  },
+  {
+   "aphia_id": 218200,
+   "scientific_name": "Epinephelus coioides"
+  },
+  {
+   "aphia_id": 126389,
+   "scientific_name": "Hemiramphus far"
+  },
+  {
+   "aphia_id": 212237,
+   "scientific_name": "Hippocampus kuda"
+  },
+  {
+   "aphia_id": 218498,
+   "scientific_name": "Lutjanus argentimaculatus"
+  },
+  {
+   "aphia_id": 105858,
+   "scientific_name": "Mobula mobular"
+  },
+  {
+   "aphia_id": 127020,
+   "scientific_name": "Rastrelliger kanagurta"
+  },
+  {
+   "aphia_id": 212045,
+   "scientific_name": "Sphyraena jello"
+  },
+  {
+   "aphia_id": 126983,
+   "scientific_name": "Mugil cephalus"
+  },
+  {
+   "aphia_id": 212257,
+   "scientific_name": "Chirocentrus dorab"
+  },
+  {
+   "aphia_id": 1042867,
+   "scientific_name": "Maculabatis gerrardi"
+  },
+  {
+   "aphia_id": 159259,
+   "scientific_name": "Tylosurus crocodilus"
+  },
+  {
+   "aphia_id": 158812,
+   "scientific_name": "Istiophorus platypterus"
+  },
+  {
+   "aphia_id": 212061,
+   "scientific_name": "Lethrinus lentjan"
+  },
+  {
+   "aphia_id": 218496,
+   "scientific_name": "Lutjanus johnii"
+  },
+  {
+   "aphia_id": 218432,
+   "scientific_name": "Scomberoides commersonnianus"
+  },
+  {
+   "aphia_id": 217625,
+   "scientific_name": "Chanos chanos"
+  },
+  {
+   "aphia_id": 280639,
+   "scientific_name": "Eleutheronema tetradactylum"
+  },
+  {
+   "aphia_id": 303762,
+   "scientific_name": "Leiognathus equula"
+  },
+  {
+   "aphia_id": 212056,
+   "scientific_name": "Sphyraena obtusata"
+  },
+  {
+   "aphia_id": 127027,
+   "scientific_name": "Thunnus albacares"
+  },
+  {
+   "aphia_id": 127089,
+   "scientific_name": "Trichiurus lepturus"
+  },
+  {
+   "aphia_id": 218206,
+   "scientific_name": "Epinephelus malabaricus"
+  },
+  {
+   "aphia_id": 278957,
+   "scientific_name": "Lates calcarifer"
+  },
+  {
+   "aphia_id": 218641,
+   "scientific_name": "Otolithes ruber"
+  },
+  {
+   "aphia_id": 217364,
+   "scientific_name": "Scoliodon laticaudus"
+  },
+  {
+   "aphia_id": 159646,
+   "scientific_name": "Selar crumenophthalmus"
+  },
+  {
+   "aphia_id": 217661,
+   "scientific_name": "Harpadon nehereus"
+  },
+  {
+   "aphia_id": 212081,
+   "scientific_name": "Lethrinus nebulosus"
+  },
+  {
+   "aphia_id": 127018,
+   "scientific_name": "Katsuwonus pelamis"
+  },
+  {
+   "aphia_id": 105847,
+   "scientific_name": "Rhincodon typus"
+  },
+  {
+   "aphia_id": 127014,
+   "scientific_name": "Acanthocybium solandri"
+  },
+  {
+   "aphia_id": 105793,
+   "scientific_name": "Carcharhinus limbatus"
+  },
+  {
+   "aphia_id": 218224,
+   "scientific_name": "Epinephelus lanceolatus"
+  },
+  {
+   "aphia_id": 1043418,
+   "scientific_name": "Pateobatis jenkinsii"
+  },
+  {
+   "aphia_id": 218350,
+   "scientific_name": "Terapon jarbua"
+  },
+  {
+   "aphia_id": 127403,
+   "scientific_name": "Diodon hystrix"
+  },
+  {
+   "aphia_id": 127402,
+   "scientific_name": "Diodon holocanthus"
+  },
+  {
+   "aphia_id": 218490,
+   "scientific_name": "Lutjanus fulviflamma"
+  },
+  {
+   "aphia_id": 218494,
+   "scientific_name": "Lutjanus rivulatus"
+  },
+  {
+   "aphia_id": 217659,
+   "scientific_name": "Plotosus lineatus"
+  },
+  {
+   "aphia_id": 218434,
+   "scientific_name": "Scomberoides lysan"
+  },
+  {
+   "aphia_id": 218429,
+   "scientific_name": "Gnathanodon speciosus"
+  },
+  {
+   "aphia_id": 219925,
+   "scientific_name": "Arothron hispidus"
+  },
+  {
+   "aphia_id": 219931,
+   "scientific_name": "Arothron immaculatus"
+  },
+  {
+   "aphia_id": 218524,
+   "scientific_name": "Gerres filamentosus"
+  },
+  {
+   "aphia_id": 217509,
+   "scientific_name": "Gymnothorax favagineus"
+  },
+  {
+   "aphia_id": 276852,
+   "scientific_name": "Sufflamen fraenatum"
+  },
+  {
+   "aphia_id": 273330,
+   "scientific_name": "Chaetodon collare"
+  },
+  {
+   "aphia_id": 219968,
+   "scientific_name": "Cyclichthys orbicularis"
+  },
+  {
+   "aphia_id": 220046,
+   "scientific_name": "Drepane punctata"
+  },
+  {
+   "aphia_id": 219471,
+   "scientific_name": "Glossogobius giuris"
+  },
+  {
+   "aphia_id": 219957,
+   "scientific_name": "Lagocephalus lunaris"
+  },
+  {
+   "aphia_id": 209217,
+   "scientific_name": "Scolopsis vosmeri"
+  },
+  {
+   "aphia_id": 282745,
+   "scientific_name": "Selaroides leptolepis"
+  },
+  {
+   "aphia_id": 219915,
+   "scientific_name": "Tetrosomus gibbosus"
+  },
+  {
+   "aphia_id": 215611,
+   "scientific_name": "Gymnura poecilura"
+  },
+  {
+   "aphia_id": 219904,
+   "scientific_name": "Lactoria cornuta"
+  },
+  {
+   "aphia_id": 218566,
+   "scientific_name": "Pomadasys kaakan"
+  },
+  {
+   "aphia_id": 218082,
+   "scientific_name": "Pterois russelii"
+  },
+  {
+   "aphia_id": 276970,
+   "scientific_name": "Scatophagus argus"
+  },
+  {
+   "aphia_id": 273914,
+   "scientific_name": "Siganus javus"
+  },
+  {
+   "aphia_id": 220019,
+   "scientific_name": "Alopias pelagicus"
+  },
+  {
+   "aphia_id": 219928,
+   "scientific_name": "Arothron stellatus"
+  },
+  {
+   "aphia_id": 217970,
+   "scientific_name": "Centriscus scutatus"
+  },
+  {
+   "aphia_id": 219505,
+   "scientific_name": "Istigobius ornatus"
+  },
+  {
+   "aphia_id": 712656,
+   "scientific_name": "Ostorhinchus fasciatus"
+  },
+  {
+   "aphia_id": 220051,
+   "scientific_name": "Pseudorhombus arsius"
+  },
+  {
+   "aphia_id": 271601,
+   "scientific_name": "Rhinobatos lionotus"
+  },
+  {
+   "aphia_id": 219959,
+   "scientific_name": "Takifugu oblongus"
+  },
+  {
+   "aphia_id": 218689,
+   "scientific_name": "Upeneus tragula"
+  },
+  {
+   "aphia_id": 219651,
+   "scientific_name": "Acanthurus mata"
+  },
+  {
+   "aphia_id": 127407,
+   "scientific_name": "Aluterus monoceros"
+  },
+  {
+   "aphia_id": 218183,
+   "scientific_name": "Cephalopholis sonnerati"
+  },
+  {
+   "aphia_id": 217508,
+   "scientific_name": "Gymnothorax undulatus"
+  },
+  {
+   "aphia_id": 218475,
+   "scientific_name": "Lutjanus fulvus"
+  },
+  {
+   "aphia_id": 218695,
+   "scientific_name": "Monodactylus argenteus"
+  },
+  {
+   "aphia_id": 1524223,
+   "scientific_name": "Neotrygon indica"
+  },
+  {
+   "aphia_id": 218658,
+   "scientific_name": "Parupeneus indicus"
+  },
+  {
+   "aphia_id": 218539,
+   "scientific_name": "Plectorhinchus gibbosus"
+  },
+  {
+   "aphia_id": 212968,
+   "scientific_name": "Pomacentrus tripunctatus"
+  },
+  {
+   "aphia_id": 159629,
+   "scientific_name": "Alectis ciliaris"
+  },
+  {
+   "aphia_id": 218383,
+   "scientific_name": "Alepes vari"
+  },
+  {
+   "aphia_id": 218384,
+   "scientific_name": "Atule mate"
+  },
+  {
+   "aphia_id": 1802006,
+   "scientific_name": "Platycaranx chrysophrys"
+  },
+  {
+   "aphia_id": 219057,
+   "scientific_name": "Stethojulis trilineata"
+  },
+  {
+   "aphia_id": 158884,
+   "scientific_name": "Trachinocephalus myops"
+  },
+  {
+   "aphia_id": 159246,
+   "scientific_name": "Ablennes hians"
+  },
+  {
+   "aphia_id": 212885,
+   "scientific_name": "Abudefduf bengalensis"
+  },
+  {
+   "aphia_id": 219376,
+   "scientific_name": "Amblygobius semicinctus"
+  },
+  {
+   "aphia_id": 277497,
+   "scientific_name": "Asterropteryx semipunctata"
+  },
+  {
+   "aphia_id": 990515,
+   "scientific_name": "Canthigaster petersii"
+  },
+  {
+   "aphia_id": 218746,
+   "scientific_name": "Chaetodon octofasciatus"
+  },
+  {
+   "aphia_id": 126846,
+   "scientific_name": "Coryphaena hippurus"
+  },
+  {
+   "aphia_id": 218536,
+   "scientific_name": "Diagramma pictum"
+  },
+  {
+   "aphia_id": 271878,
+   "scientific_name": "Gymnothorax pseudothyrsoideus"
+  },
+  {
+   "aphia_id": 218995,
+   "scientific_name": "Halichoeres nigrescens"
+  },
+  {
+   "aphia_id": 218485,
+   "scientific_name": "Lutjanus lemniscatus"
+  },
+  {
+   "aphia_id": 220037,
+   "scientific_name": "Muraenesox bagio"
+  },
+  {
+   "aphia_id": 218077,
+   "scientific_name": "Pterois miles"
+  },
+  {
+   "aphia_id": 105802,
+   "scientific_name": "Rhizoprionodon acutus"
+  },
+  {
+   "aphia_id": 126400,
+   "scientific_name": "Sargocentron rubrum"
+  },
+  {
+   "aphia_id": 219127,
+   "scientific_name": "Scarus ghobban"
+  },
+  {
+   "aphia_id": 275986,
+   "scientific_name": "Strongylura strongylura"
+  },
+  {
+   "aphia_id": 283034,
+   "scientific_name": "Triacanthus biaculeatus"
+  },
+  {
+   "aphia_id": 279924,
+   "scientific_name": "Boleophthalmus boddarti"
+  },
+  {
+   "aphia_id": 218190,
+   "scientific_name": "Cephalopholis formosa"
+  },
+  {
+   "aphia_id": 218941,
+   "scientific_name": "Cheilinus chlorourus"
+  },
+  {
+   "aphia_id": 218158,
+   "scientific_name": "Dactyloptena orientalis"
+  },
+  {
+   "aphia_id": 217469,
+   "scientific_name": "Echidna nebulosa"
+  },
+  {
+   "aphia_id": 218228,
+   "scientific_name": "Epinephelus merra"
+  },
+  {
+   "aphia_id": 217499,
+   "scientific_name": "Gymnothorax fimbriatus"
+  },
+  {
+   "aphia_id": 217495,
+   "scientific_name": "Gymnothorax flavimarginatus"
+  },
+  {
+   "aphia_id": 219303,
+   "scientific_name": "Istiblennius dussumieri"
+  },
+  {
+   "aphia_id": 105839,
+   "scientific_name": "Isurus oxyrinchus"
+  },
+  {
+   "aphia_id": 218481,
+   "scientific_name": "Lutjanus malabaricus"
+  },
+  {
+   "aphia_id": 218473,
+   "scientific_name": "Lutjanus russellii"
+  },
+  {
+   "aphia_id": 218499,
+   "scientific_name": "Lutjanus sebae"
+  },
+  {
+   "aphia_id": 219687,
+   "scientific_name": "Siganus canaliculatus"
+  },
+  {
+   "aphia_id": 212047,
+   "scientific_name": "Sphyraena forsteri"
+  },
+  {
+   "aphia_id": 217380,
+   "scientific_name": "Torpedo sinuspersici"
+  },
+  {
+   "aphia_id": 218440,
+   "scientific_name": "Trachinotus baillonii"
+  },
+  {
+   "aphia_id": 712902,
+   "scientific_name": "Zebrasoma velifer"
+  },
+  {
+   "aphia_id": 212879,
+   "scientific_name": "Abudefduf vaigiensis"
+  },
+  {
+   "aphia_id": 217457,
+   "scientific_name": "Anguilla marmorata"
+  },
+  {
+   "aphia_id": 219932,
+   "scientific_name": "Arothron reticularis"
+  },
+  {
+   "aphia_id": 217964,
+   "scientific_name": "Aulostomus chinensis"
+  },
+  {
+   "aphia_id": 209215,
+   "scientific_name": "Bathygobius fuscus"
+  },
+  {
+   "aphia_id": 218419,
+   "scientific_name": "Caranx melampygus"
+  },
+  {
+   "aphia_id": 105788,
+   "scientific_name": "Carcharhinus brevipinna"
+  },
+  {
+   "aphia_id": 105795,
+   "scientific_name": "Carcharhinus melanopterus"
+  },
+  {
+   "aphia_id": 277544,
+   "scientific_name": "Cirrhitichthys aureus"
+  },
+  {
+   "aphia_id": 212843,
+   "scientific_name": "Dascyllus aruanus"
+  },
+  {
+   "aphia_id": 401375,
+   "scientific_name": "Diploprion bifasciatus"
+  },
+  {
+   "aphia_id": 126848,
+   "scientific_name": "Echeneis naucrates"
+  },
+  {
+   "aphia_id": 126809,
+   "scientific_name": "Elagatis bipinnulata"
+  },
+  {
+   "aphia_id": 218247,
+   "scientific_name": "Epinephelus coeruleopunctatus"
+  },
+  {
+   "aphia_id": 218161,
+   "scientific_name": "Eurypegasus draconis"
+  },
+  {
+   "aphia_id": 280777,
+   "scientific_name": "Favonigobius reichei"
+  },
+  {
+   "aphia_id": 1802000,
+   "scientific_name": "Ferdauia ferdau"
+  }
+ ]
+}
