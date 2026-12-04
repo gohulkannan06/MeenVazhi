@@ -54,9 +54,9 @@ FishBase lists these as fresh or brackish water only. Their records come from es
 | Recorded at a location | 541 | of 981 in catalogue |
 | With a Tamil-script name | 182 | 34% |
 | With an English name | 506 | 94% |
-| With a photo | 0 | 0% |
+| With a photo | 388 | 72% |
 
-Photo licences: none.
+Photo licences: CC-BY-NC 321, CC-BY-NC-SA 32, CC-BY-SA 26, CC-BY 25.
 
 ### Tamil names to add first
 
