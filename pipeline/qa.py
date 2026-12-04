@@ -84,6 +84,19 @@ def run() -> tuple[list[str], list[str]]:
     out += ["", f"Locations needing more data (under 6 dated months or under 20 species): "
             f"{', '.join(weak) if weak else 'none'}.", ""]
 
+    # species FishBase marks as not living in the sea: real, but from estuaries / lagoons / backwaters
+    inland = [s for s in Species.query.filter(Species.waters.isnot(None)) if s.is_inland]
+    inland_ids = {s.id: s for s in inland}
+    out += ["## Non-marine species in the records", "",
+            "FishBase lists these as fresh or brackish water only. Their records come from estuaries, lagoons or "
+            "backwaters inside a location's radius. The app shows a 'backwater / fresh water' badge on them.", ""]
+    for loc in Location.query.order_by(Location.latitude.desc()):
+        ids = {s for (s,) in db.session.query(Occurrence.species_id).filter(Occurrence.location_id == loc.id).distinct()}
+        names = sorted(inland_ids[i].scientific_name for i in ids & inland_ids.keys())
+        if names:
+            out.append(f"- {loc.name_en} ({len(names)}): " + ", ".join(f"*{n}*" for n in names))
+    out.append("")
+
     # --- names and photos --------------------------------------------------------------------
     recorded = {s for (s,) in db.session.query(Occurrence.species_id).distinct()}
 

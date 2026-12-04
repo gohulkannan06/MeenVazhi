@@ -9,6 +9,7 @@
     {% if s.en %}<div class="{{ 'small' if s.ta else 'fw-semibold' }}">{{ s.en }}</div>{% endif %}
     <div class="sci">{{ s.scientific }}</div>
     {% if s.protected %}<span class="ev-badge badge-protected">⛔ {{ t('protected_short') }}</span>{% endif %}
+    {% if s.inland %}<span class="ev-badge badge-inland" title="{{ t('inland_note') }}">🏞 {{ t('inland_short') }}</span>{% endif %}
     {% if show_evidence and s.evidence_types %}
       <div class="mt-1">
         {% for e in s.evidence_types %}<span class="ev-badge ev-{{ e }}">{{ t('evidence_' ~ e) }}</span>{% endfor %}

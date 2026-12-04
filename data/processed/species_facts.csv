@@ -1,959 +1,959 @@
-scientific_name,fishbase_spec_code,fb_name,max_length_cm,depth_min_m,depth_max_m,habitat,fishery_importance,body_shape
-Abalistes stellatus,9,Starry triggerfish,60.0,7,350,demersal,commercial,deep
-Abantennarius coccineus,5402,Scarlet frogfish,13.0,10,75,reef-associated,of no interest,deep
-Ablennes hians,972,Flat needlefish,140.0,0,3,reef-associated,minor commercial,elongated
-Abudefduf bengalensis,6517,Bengal sergeant,17.0,1,6,reef-associated,minor commercial,deep
-Abudefduf notatus,5686,Yellowtail sergeant,17.0,1,12,reef-associated,of no interest,deep
-Abudefduf saxatilis,1119,Sergeant-major,22.899999618530273,0,20,reef-associated,minor commercial,deep
-Abudefduf septemfasciatus,5687,Banded sergeant,23.0,0,20,reef-associated,minor commercial,deep
-Abudefduf sexfasciatus,5688,Scissortail sergeant,19.0,1,20,reef-associated,minor commercial,deep
-Abudefduf sordidus,5689,Blackspot sergeant,24.0,0,3,reef-associated,minor commercial,deep
-Abudefduf vaigiensis,6630,Indo-Pacific sergeant,20.0,0,15,reef-associated,subsistence fisheries,deep
-Acanthocepola abbreviata,10354,Bandfish,30.0,10,80,benthopelagic,bycatch,elongated
-Acanthocepola indica,9216,,55.0,50,100,benthopelagic,bycatch,eel
-Acanthocybium solandri,89,Wahoo,250.0,0,20,pelagic-oceanic,commercial,elongated
-Acanthopagrus berda,5526,Goldsilk seabream,90.0,,50,demersal,commercial,deep
-Acanthopagrus latus,6356,Yellowfin seabream,40.0,,,demersal,commercial,deep
-Acanthopagrus pacificus,65896,Pacific seabream,50.0,,,pelagic-neritic,commercial,fusiform
-Acanthoplesiops indicus,8004,Scottie,5.0,1,7,demersal,of no interest,elongated
-Acanthostracion quadricornis,92,Scrawled cowfish,55.0,1,80,reef-associated,minor commercial,deep
-Acanthurus bariene,4307,Blackspot surgeonfish,50.0,6,50,reef-associated,commercial,deep
-Acanthurus blochii,4750,Ringtail surgeonfish,45.0,2,15,reef-associated,commercial,deep
-Acanthurus gahhm,17471,Black surgeonfish,40.0,5,50,reef-associated,commercial,deep
-Acanthurus leucosternon,1257,Powderblue surgeonfish,54.0,0,25,reef-associated,minor commercial,deep
-Acanthurus lineatus,1258,Lined surgeonfish,38.0,0,15,reef-associated,commercial,deep
-Acanthurus mata,1255,Elongate surgeonfish,50.0,5,100,reef-associated,commercial,deep
-Acanthurus nigricauda,4747,Epaulette surgeonfish,45.29999923706055,0,30,reef-associated,commercial,deep
-Acanthurus nigrofuscus,4739,Brown surgeonfish,21.0,0,25,reef-associated,commercial,deep
-Acanthurus pyroferus,4742,Mimic surgeonfish,29.0,0,60,reef-associated,commercial,deep
-Acanthurus tennentii,1259,Doubleband surgeonfish,31.0,1,40,reef-associated,commercial,deep
-Acanthurus triostegus,1260,Convict surgeonfish,27.0,0,90,reef-associated,commercial,deep
-Acanthurus xanthopterus,1261,Yellowfin surgeonfish,70.0,1,100,reef-associated,minor commercial,deep
-Acentrogobius ennorensis,56720,,5.800000190734863,,,demersal,,elongated
-Acentrogobius griseus,25229,Grey goby,8.0,,,demersal,of no interest,elongated
-Acentrogobius janthinopterus,23581,Robust mangrove goby,12.5,,,reef-associated,,elongated
-Acentrogobius viridipunctatus,15776,Spotted green goby,16.5,,,demersal,of no interest,elongated
-Aetomylaeus maculatus,12594,Mottled eagle ray,200.0,1,18,reef-associated,minor commercial,other
-Aetomylaeus nichofii,10120,Banded eagle ray,65.0,1,100,demersal,minor commercial,other
-Acroteriobatus variegatus,57445,Stripenose guitarfish,75.0,10,40,demersal,,elongated
-Aesopia cornuta,7850,Unicorn sole,25.0,8,100,reef-associated,commercial,deep
-Aethaloperca rogaa,6441,Redmouth grouper,60.0,3,60,reef-associated,minor commercial,deep
-Aetobatus flagellum,8973,Longheaded eagle ray,72.0,,,benthopelagic,minor commercial,other
-Aetobatus narinari,1250,Whitespotted eagle ray,230.0,1,80,benthopelagic,minor commercial,other
-Aetobatus ocellatus,12600,Ocellated eagle ray,300.0,1,100,benthopelagic,commercial,other
-Albula argentea,58326,Longjaw bonefish,70.0,0,90,demersal,,fusiform
-Amblygobius semicinctus,25417,Halfbarred goby,11.0,1,20,reef-associated,,fusiform
-Alectis ciliaris,988,African pompano,150.0,60,100,reef-associated,minor commercial,deep
-Alepes djedaba,1889,Shrimp scad,40.0,,,reef-associated,commercial,fusiform
-Alepes kleinii,1903,Razorbelly scad,18.200000762939453,5,100,reef-associated,minor commercial,fusiform
-Alepes melanoptera,1890,Blackfin scad,25.0,,,pelagic-neritic,minor commercial,fusiform
-Alepes vari,1891,Herring scad,61.0,0,10,pelagic-neritic,minor commercial,fusiform
-Allenbatrachus grunniens,6391,Grunting toadfish,30.0,,,demersal,of no interest,elongated
-Alopias pelagicus,5891,Pelagic thresher,428.0,0,300,pelagic-oceanic,commercial,fusiform
-Alopias superciliosus,2534,Bigeye thresher,488.0,0,730,pelagic-oceanic,commercial,fusiform
-Alopias vulpinus,2535,Thresher,573.2999877929688,0,650,pelagic-oceanic,commercial,fusiform
-Aluterus monoceros,4274,Unicorn leatherjacket filefish,76.19999694824219,1,80,reef-associated,commercial,deep
-Aluterus scriptus,4275,Scrawled Filefish,110.0,3,120,reef-associated,commercial,deep
-Ambassis ambassis,61467,Commerson's glassy,15.0,,,demersal,,deep
-Ambassis dussumieri,9899,Malabar glassy perchlet,10.0,,,demersal,of no interest,fusiform
-Ambassis gymnocephalus,4806,Bald glassy,16.0,,,demersal,minor commercial,fusiform
-Ambassis nalua,15133,Scalloped perchlet,12.5,,,demersal,,fusiform
-Ambassis vachellii,15135,Vachelli's glass perchlet,6.5,,,demersal,,fusiform
-Amblychaeturichthys sciistius,15856,,9.199999809265137,0,,demersal,minor commercial,elongated
-Amblycirrhitus pinos,3655,Redspotted hawkfish,9.5,2,46,reef-associated,commercial,fusiform
-Amblyeleotris fontanesii,7230,Giant prawn-goby,25.0,5,30,reef-associated,commercial,elongated
-Amblyeleotris gymnocephala,11614,Masked shrimpgoby,14.0,5,35,reef-associated,of no interest,elongated
-Amblygaster clupeoides,1499,Bleeker smoothbelly sardinella,27.600000381469727,0,50,reef-associated,commercial,fusiform
-Amblygaster sirm,1501,Spotted sardinella,27.0,10,75,reef-associated,commercial,fusiform
-Amblyrhynchote honckenii,8071,Evileye blaasop,30.0,0,400,reef-associated,of no interest,deep
-Amphiprion clarkii,5448,Yellowtail clownfish,15.0,1,70,reef-associated,subsistence fisheries,deep
-Amphiprion sebae,11846,Sebae anemonefish,16.0,2,25,reef-associated,commercial,fusiform
-Anabas testudineus,495,Climbing perch,25.0,0,,demersal,commercial,fusiform
-Anacanthus barbatus,8178,Bearded leatherjacket,35.0,2,20,reef-associated,minor commercial,elongated
-Apogonichthyoides gardineri,58154,,4.400000095367432,,,reef-associated,,fusiform
-Apogonichthyoides nigripinnis,8012,Bullseye,10.0,1,50,reef-associated,,deep
-Apogonichthyoides taeniatus,127,Twobelt cardinal,17.0,5,20,reef-associated,,deep
-Apogonichthyoides uninotatus,59764,Onespot cardinalfish,5.5,0,10,pelagic-neritic,,deep
-Anguilla bengalensis,1272,Indian mottled eel,200.0,,,benthopelagic,commercial,eel
-Anguilla bicolor,1274,Indonesian shortfin eel,123.0,,,demersal,minor commercial,eel
-Anguilla marmorata,1275,Giant mottled eel,70.0,0,3000,demersal,commercial,eel
-Anodontostoma chacunda,1619,Chacunda gizzard shad,22.0,0,50,pelagic-neritic,commercial,fusiform
-Anoxypristis cuspidata,8211,Pointed sawfish,470.0,0,40,benthopelagic,commercial,elongated
-Antennarius hispidus,8074,Shaggy angler,20.0,0,90,reef-associated,,deep
-Antennarius indicus,23738,Indian frogfish,23.0,,,reef-associated,,deep
-Aphareus rutilans,83,Rusty jobfish,110.0,100,330,reef-associated,commercial,fusiform
-Apistus carinatus,6383,Ocellated waspfish,20.0,14,60,demersal,minor commercial,fusiform
-Stegastes lacrymatus,5712,Whitespotted devil,10.0,0,40,reef-associated,of no interest,deep
-Stegastes lividus,58951,Marquesan gregory,11.0,0,5,reef-associated,,deep
-Stegostoma tigrinum,5374,Zebra shark,354.0,0,90,reef-associated,minor commercial,elongated
-Stethojulis interrupta,6633,Cutribbon wrasse,15.600000381469727,,18,reef-associated,of no interest,fusiform
-Stethojulis trilineata,6622,Three-lined rainbowfish,16.5,0,20,reef-associated,subsistence fisheries,fusiform
-Stolephorus commersonnii,566,Commerson's anchovy,11.229999542236328,0,50,pelagic-neritic,commercial,elongated
-Stolephorus indicus,569,Indian anchovy,15.5,20,50,pelagic-neritic,commercial,elongated
-Stolephorus insularis,571,Hardenberg's anchovy,8.0,0,50,pelagic-neritic,commercial,elongated
-Stolephorus tamilensis,70037,Tamil anchovy,5.363999843597412,,,pelagic-neritic,commercial,elongated
-Strongylura incisa,8121,Reef needlefish,100.0,0,3,reef-associated,subsistence fisheries,elongated
-Strongylura leiurus,1315,Banded needlefish,100.0,0,3,reef-associated,commercial,elongated
-Strongylura strongylura,1316,Spottail needlefish,40.0,5,25,pelagic-neritic,commercial,elongated
-Strophidon sathete,8595,Slender giant moray,400.0,0,15,reef-associated,minor commercial,eel
-Synanceia verrucosa,5825,Stonefish,40.0,0,30,reef-associated,minor commercial,fusiform
-Synchiropus lineolatus,58300,Indian ornate dragonet,5.300000190734863,15,27,demersal,,elongated
-Synchiropus orientalis,61609,,,,,demersal,,elongated
-Syngnathoides biaculeatus,5980,Alligator pipefish,29.0,0,10,reef-associated,commercial,eel
-Takifugu oblongus,8301,Lattice blaasop,40.0,,,demersal,of potential interest,deep
-Synodus dermatogenys,12620,Sand lizardfish,24.0,1,91,reef-associated,,elongated
-Synodus indicus,7942,Indian lizardfish,33.0,20,100,reef-associated,commercial,elongated
-Synodus sageneus,10734,Speartoothed grinner,26.0,12,30,demersal,commercial,elongated
-Systomus sarana,13197,Olive barb,42.0,,,benthopelagic,minor commercial,fusiform
-Taeniamia fucata,5776,Orangelined cardinalfish,10.0,2,60,reef-associated,,deep
-Taeniamia macroptera,59188,Dusky-tailed cardinalfish,9.5,2,20,reef-associated,,deep
-Taenioides gracilis,10004,Slender eel goby,30.0,,,demersal,commercial,eel
-Taeniurops meyeni,6482,Round ribbontail ray,330.0,1,500,reef-associated,commercial,other
-Telatrygon zugei,8205,Pale-edged stingray,29.0,,,demersal,minor commercial,other
-Tenualosa ilisha,1596,Hilsa shad,60.0,,200,pelagic-neritic,minor commercial,fusiform
-Tenualosa toli,1600,Toli shad,60.0,10,,pelagic-neritic,highly commercial,fusiform
-Terapon jarbua,4458,Jarbua terapon,36.0,20,350,demersal,minor commercial,fusiform
-Terapon puta,7946,Small-scaled terapon,30.0,0,30,benthopelagic,minor commercial,elongated
-Terapon theraps,4829,Largescaled terapon,30.0,,10,reef-associated,minor commercial,fusiform
-Tetraroge nigra,11765,,13.5,,,demersal,of no interest,fusiform
-Tetrosomus gibbosus,8129,Humpback turretfish,30.0,37,110,reef-associated,minor commercial,deep
-Thalassoma hardwicke,5643,Sixbar wrasse,25.0,0,15,reef-associated,minor commercial,fusiform
-Thalassoma jansenii,5644,Jansen's wrasse,20.0,1,15,reef-associated,commercial,fusiform
-Thalassoma lunare,5645,Moon wrasse,45.0,1,20,reef-associated,minor commercial,fusiform
-Thrissina vitrirostris,602,Orangemouth anchovy,22.0,0,50,pelagic-neritic,minor commercial,elongated
-Thryssa dussumieri,586,Dussumier's thryssa,11.0,0,50,pelagic-neritic,commercial,elongated
-Thryssa hamiltonii,589,Hamilton's thryssa,27.0,10,13,pelagic-neritic,commercial,fusiform
-Thryssa malabarica,592,Malabar thryssa,17.5,0,50,pelagic-neritic,commercial,elongated
-Thryssa mystax,594,Moustached thryssa,19.0,0,50,pelagic-oceanic,commercial,fusiform
-Thryssa polybranchialis,595,Humphead thryssa,19.100000381469727,,,pelagic-neritic,subsistence fisheries,elongated
-Thryssa purava,596,Oblique-jaw thryssa,15.5,0,50,pelagic-neritic,minor commercial,elongated
-Thryssa setirostris,599,Longjaw thryssa,18.0,1,20,pelagic-neritic,minor commercial,fusiform
-Thunnus albacares,143,Yellowfin tuna,239.0,1,1602,pelagic-oceanic,highly commercial,fusiform
-Thunnus obesus,146,Bigeye tuna,250.0,0,1500,pelagic-oceanic,highly commercial,fusiform
-Thunnus tonggol,148,Longtail tuna,145.0,10,,pelagic-neritic,highly commercial,fusiform
-Thysanophrys celebica,15242,Celebes flathead,20.0,10,45,demersal,of no interest,elongated
-Thysanophrys chiltonae,12902,Longsnout flathead,25.0,0,100,reef-associated,subsistence fisheries,fusiform
-Torpedo panthera,27060,Panther electric ray,100.0,1,350,demersal,bycatch,other
-Torpedo sinuspersici,7970,Variable torpedo ray,130.0,1,200,reef-associated,bycatch,other
-Torquigener brevipinnis,10569,,13.5,20,100,demersal,of no interest,fusiform
-Torquigener hypselogeneion,8307,Orange-spotted toadfish,13.0,18,22,demersal,of no interest,fusiform
-Trachicephalus uranoscopus,59086,Stargazing stonefish,10.0,2,25,demersal,minor commercial,deep
-Trachinocephalus myops,2724,Snakefish,32.599998474121094,0,400,reef-associated,minor commercial,elongated
-Trachinocephalus trachinus,69559,,22.799999237060547,3,388,reef-associated,,elongated
-Trachinotus baillonii,1978,Small spotted dart,60.0,0,3,reef-associated,minor commercial,fusiform
-Trachinotus blochii,1963,Snubnose pompano,110.0,1,7,reef-associated,minor commercial,deep
-Trachinotus botla,1965,Largespotted dart,75.0,,,reef-associated,minor commercial,fusiform
-Trachinotus mookalee,1964,Indian pompano,90.0,,,demersal,minor commercial,deep
-Trachyrhamphus bicoarctatus,5981,Double-ended pipefish,40.0,1,42,reef-associated,,eel
-Trachyrhamphus longirostris,23124,Straightstick pipefish,40.0,16,91,demersal,bycatch,eel
-Trachyrhamphus serratus,23123,,30.0,,,reef-associated,,eel
-Triacanthus biaculeatus,4562,Short-nosed tripodfish,30.0,0,60,demersal,minor commercial,deep
-Triacanthus nieuhofii,10570,Silver tripodfish,28.0,,,demersal,minor commercial,deep
-Trichiurus lepturus,1288,Largehead hairtail,234.0,0,589,benthopelagic,highly commercial,eel
-Trichogaster fasciata,4770,Banded gourami,12.5,,,benthopelagic,minor commercial,deep
-Aplocheilus parvus,11287,Dwarf panchax,6.25,,,benthopelagic,of no interest,elongated
-Apogon coccineus,5752,Ruby cardinalfish,6.0,8,35,reef-associated,commercial,fusiform
-Apogonichthyoides atripes,60369,Bulls-eye cardinalfish,9.0,6,30,demersal,,deep
-Apolemichthys xanthotis,10940,Yellow-ear angelfish,20.0,10,35,reef-associated,commercial,deep
-Apolemichthys xanthurus,10943,Yellowtail angelfish,15.0,5,25,reef-associated,commercial,deep
-Aprion virescens,84,Green jobfish,112.0,0,180,reef-associated,highly commercial,fusiform
-Archamia bleekeri,60358,Gon's cardinalfish,12.600000381469727,10,30,reef-associated,,deep
-Argyrops bleekeri,8103,Taiwan tai,50.0,50,200,demersal,commercial,deep
-Argyrops spinifer,442,King soldierbream,80.0,1,450,demersal,commercial,deep
-Ariomma indica,1300,Indian driftfish,25.0,20,300,benthopelagic,commercial,deep
-Ariosoma anago,8234,Silvery conger,60.0,2,30,demersal,of no interest,eel
-Ariosoma balearicum,1744,Bandtooth conger,35.0,1,732,reef-associated,minor commercial,eel
-Arius arius,1285,Threadfin sea catfish,40.0,,,demersal,commercial,elongated
-Arius jella,1289,Blackfin sea catfish,30.0,5,50,demersal,commercial,fusiform
-Arius maculatus,1280,Spotted catfish,80.0,50,100,demersal,commercial,fusiform
-Arius subrostratus,1295,Shovelnose sea catfish,39.5,0,20,demersal,commercial,fusiform
-Arothron caeruleopunctatus,13051,Blue-spotted puffer,80.0,2,50,reef-associated,commercial,deep
-Arothron hispidus,5425,White-spotted puffer,50.0,1,50,reef-associated,minor commercial,deep
-Arothron immaculatus,7188,Immaculate puffer,37.5,3,30,reef-associated,minor commercial,deep
-Arothron manilensis,7187,Narrowlined puffer,31.0,2,20,reef-associated,of potential interest,deep
-Arothron nigropunctatus,6400,Blackspotted puffer,33.0,0,60,reef-associated,commercial,deep
-Arothron reticularis,6594,Reticulated pufferfish,45.0,1,25,reef-associated,of potential interest,deep
-Arothron stellatus,6526,Stellate puffer,120.0,3,58,reef-associated,of potential interest,deep
-Asterorhombus cocosensis,15565,Cocos Island flounder,11.970000267028809,1,30,demersal,,deep
-Asterropteryx semipunctata,7200,Starry goby,6.5,1,20,reef-associated,commercial,elongated
-Atherinomorus lacunosus,1303,Hardyhead silverside,25.0,1,39,reef-associated,commercial,elongated
-Auxis rochei,93,Bullet tuna,50.0,10,,pelagic-neritic,highly commercial,fusiform
-Auxis thazard,94,Frigate tuna,65.0,50,,pelagic-neritic,highly commercial,fusiform
-Atropus armatus,1916,Longfin trevally,58.0,1,59,reef-associated,commercial,fusiform
-Atropus atropos,1929,Cleftbelly trevally,31.600000381469727,5,100,pelagic-neritic,minor commercial,deep
-Atropus hedlandensis,1907,Bumpnose trevally,32.0,,40,reef-associated,commercial,deep
-Atropus mentalis,1930,Longrakered trevally,100.0,,,reef-associated,commercial,deep
-Atule mate,1893,Yellowtail scad,30.0,1,80,reef-associated,minor commercial,fusiform
-Aulopareia ocellata,61308,,9.800000190734863,,,demersal,,elongated
-Aulopareia unicolor,25064,,10.739999771118164,,,demersal,,elongated
-Aulostomus chinensis,1309,Chinese trumpetfish,80.0,0,122,reef-associated,minor commercial,elongated
-Aurigequula fasciata,4452,Striped ponyfish,21.0,20,50,demersal,minor commercial,deep
-Balistapus undulatus,6025,Orange-lined triggerfish,30.0,0,60,reef-associated,commercial,deep
-Balistes ellioti,60555,,,,,demersal,,deep
-Balistoides viridescens,6026,Titan triggerfish,75.0,0,60,reef-associated,commercial,deep
-Bembrops caudimacula,23546,,24.100000381469727,186,500,bathydemersal,,elongated
-Bathycongrus nasicus,58536,,,230,1040,bathydemersal,,eel
-Bathygobius fuscus,7201,Dusky frillgoby,12.0,0,6,reef-associated,minor commercial,fusiform
-Bathygobius meggitti,46431,Meggitt's goby,6.0,,,demersal,,fusiform
-Bathygobius ostreicola,25234,,5.0,,,demersal,of no interest,fusiform
-Bathymyrus echinorhynchus,63164,,27.0,,300,bathypelagic,,eel
-Batrachomoeus trispinosus,10747,Three-spined frogfish,31.0,0,36,reef-associated,commercial,elongated
-Bleekeria murtii,69503,Murty's sandlance,16.0,20,50,benthopelagic,,elongated
-Bodianus neilli,25412,Bay of Bengal hogfish,20.0,5,30,reef-associated,commercial,fusiform
-Boleophthalmus boddarti,4901,Boddart's goggle-eyed goby,22.0,,,demersal,of no interest,elongated
-Bothus myriaster,1322,Indo-Pacific oval flounder,27.0,10,155,demersal,commercial,deep
-Bothus pantherinus,1321,Leopard flounder,39.0,3,150,reef-associated,commercial,deep
-Bregmaceros lanceolatus,13130,,11.5,,,pelagic-neritic,,elongated
-Bregmaceros mcclellandi,8421,Unicorn cod,9.600000381469727,0,2000,pelagic-oceanic,commercial,elongated
-Brachirus orientalis,8312,Oriental sole,38.0,15,20,demersal,commercial,deep
-Brachypterois serrulata,9203,Sawcheek scorpionfish,15.0,,,demersal,bycatch,fusiform
-Brama orcini,3556,Bigtooth pomfret,42.0,1,1229,benthopelagic,minor commercial,deep
-Brevitrygon imbricata,13150,Coromandel whipray,25.5,1,45,demersal,minor commercial,other
-Brotula multibarbata,7297,Goatsbeard brotula,100.0,1,650,reef-associated,minor commercial,elongated
-Butis koilomatodon,8036,Mud sleeper,10.699999809265137,,,demersal,bycatch,elongated
-Caesio caerulaurea,918,Blue and gold fusilier,45.400001525878906,1,60,reef-associated,commercial,fusiform
-Caesio cuning,919,Redbelly yellowtail fusilier,60.0,1,60,reef-associated,commercial,fusiform
-Caesio teres,923,Yellow and blueback fusilier,40.0,5,60,reef-associated,minor commercial,fusiform
-Caesio varilineata,924,Variable-lined fusilier,40.0,2,25,reef-associated,minor commercial,fusiform
-Caesio xanthonota,927,Yellowback fusilier,40.0,0,50,reef-associated,minor commercial,fusiform
-Callionymus erythraeus,46382,Smallhead dragonet,10.0,1,10,demersal,,elongated
-Callionymus filamentosus,225,Blotchfin dragonet,20.0,2,350,demersal,of no interest,elongated
-Callionymus hindsii,46386,Hinds' dragonet,9.0,,40,demersal,,elongated
-Callionymus margaretae,46464,Margaret's dragonet,16.0,22,107,demersal,,elongated
-Callionymus sagitta,26827,Arrow dragonet,11.0,,,demersal,of no interest,elongated
-Callogobius maculipinnis,7206,Ostrich goby,6.800000190734863,3,37,reef-associated,of no interest,elongated
-Callogobius seshaiyai,25236,,3.5,,,demersal,of no interest,elongated
-Canthidermis maculata,4278,Rough triggerfish,50.0,1,110,reef-associated,commercial,deep
-Canthigaster petersii,67511,Peter's toby,9.0,1,25,reef-associated,,deep
-Canthigaster solandri,6578,Spotted sharpnose,12.100000381469727,10,36,reef-associated,commercial,deep
-Carangichthys oblongus,1908,Coachwhip trevally,46.0,,,reef-associated,commercial,fusiform
-Carangoides praeustus,1911,Brownback trevally,29.0,,,demersal,commercial,fusiform
-Caranx heberi,1898,Blacktip trevally,88.0,,,reef-associated,minor commercial,fusiform
-Caranx hippos,71,Crevalle jack,124.0,1,350,pelagic-neritic,commercial,fusiform
-Caranx ignobilis,1895,Giant trevally,170.0,10,188,reef-associated,commercial,fusiform
-Caranx melampygus,1906,Bluefin trevally,117.0,0,190,reef-associated,commercial,fusiform
-Caranx papuensis,6360,Brassy trevally,88.0,1,50,reef-associated,minor commercial,fusiform
-Caranx sexfasciatus,1917,Bigeye trevally,120.0,0,146,reef-associated,commercial,fusiform
-Caranx tille,1928,Tille trevally,80.0,30,120,reef-associated,minor commercial,fusiform
-Carcharhinus brevipinna,865,Spinner shark,309.0,0,100,reef-associated,commercial,fusiform
-Carcharhinus dussumieri,867,Whitecheek shark,121.0,0,100,reef-associated,commercial,fusiform
-Carcharhinus hemiodon,871,Pondicherry shark,200.0,10,150,demersal,subsistence fisheries,fusiform
-Carcharhinus limbatus,874,Blacktip shark,286.0,0,140,reef-associated,commercial,fusiform
-Carcharhinus melanopterus,877,Blacktip reef shark,200.0,0,75,reef-associated,commercial,fusiform
-Carcharhinus sorrah,884,Spot-tail shark,160.0,0,140,reef-associated,minor commercial,fusiform
-Centriscus scutatus,6510,Grooved razor-fish,17.0,2,100,reef-associated,commercial,elongated
-Centropyge multispinis,6549,Dusky angelfish,14.0,1,30,reef-associated,commercial,deep
-Cephalopholis argus,6396,Peacock hind,60.0,0,40,reef-associated,commercial,fusiform
-Cephalopholis boenak,6444,Chocolate hind,30.0,1,64,reef-associated,subsistence fisheries,fusiform
-Cephalopholis formosa,6446,Bluelined hind,34.0,1,30,reef-associated,subsistence fisheries,fusiform
-Cephalopholis leopardus,6448,Leopard hind,24.0,0,40,reef-associated,minor commercial,fusiform
-Cephalopholis miniata,6450,Coral hind,50.0,2,150,reef-associated,commercial,fusiform
-Cephalopholis sonnerati,6454,Tomato hind,57.0,10,150,reef-associated,commercial,fusiform
-Cephalopholis urodeta,6456,Darkfin hind,28.0,0,60,reef-associated,subsistence fisheries,fusiform
-Chaetodon auriga,5557,Threadfin butterflyfish,25.0,0,60,reef-associated,minor commercial,deep
-Chaetodon collare,7803,Redtail butterflyfish,18.0,1,20,reef-associated,commercial,deep
-Chaetodon decussatus,10352,Indian vagabond butterflyfish,20.0,1,30,reef-associated,commercial,deep
-Chaetodon falcula,8014,Blackwedged butterflyfish,20.0,1,15,reef-associated,commercial,deep
-Chaetodon gardineri,12534,Gardner's butterflyfish,17.0,2,91,reef-associated,commercial,deep
-Chaetodon lineolatus,5564,Lined butterflyfish,30.0,2,171,reef-associated,minor commercial,deep
-Chaetodon melannotus,5566,Blackback butterflyfish,25.0,2,20,reef-associated,commercial,deep
-Chaetodon octofasciatus,5570,Eightband butterflyfish,12.0,3,20,reef-associated,commercial,deep
-Chaetodon plebeius,6613,Blueblotch butterflyfish,15.0,,10,reef-associated,minor commercial,deep
-Chaetodon selene,6634,Yellow-dotted butterflyfish,16.0,8,50,reef-associated,minor commercial,deep
-Chaetodon trifascialis,5578,Chevron butterflyfish,18.0,0,30,reef-associated,commercial,deep
-Chaetodon vagabundus,5582,Vagabond butterflyfish,23.0,0,30,reef-associated,minor commercial,deep
-Chaetodon xanthocephalus,7794,Yellowhead butterflyfish,20.0,1,30,reef-associated,commercial,deep
-Channa punctata,5147,Spotted snakehead,31.0,,,benthopelagic,commercial,elongated
-Channa striata,343,Striped snakehead,100.0,1,10,benthopelagic,highly commercial,elongated
-Chanos chanos,80,Milkfish,180.0,1,30,benthopelagic,highly commercial,elongated
-Chaunax penicillatus,9870,Pencil coffinfish,28.0,343,658,bathydemersal,of no interest,deep
-Cheilinus chlorourus,5598,Floral wrasse,45.0,1,30,reef-associated,minor commercial,fusiform
-Cheilinus trilobatus,5603,Tripletail wrasse,45.0,1,30,reef-associated,minor commercial,deep
-Cheilinus undulatus,5604,Humphead wrasse,229.0,0,100,reef-associated,minor commercial,fusiform
-Cheilio inermis,5623,Cigar wrasse,50.0,1,30,reef-associated,minor commercial,elongated
-Cheilodipterus macrodon,5781,Large toothed cardinalfish,25.0,0,100,reef-associated,,deep
-Cheilodipterus quinquelineatus,5482,Fiveline cardinalfish,13.0,0,40,reef-associated,minor commercial,fusiform
-Cheilopogon atrisignis,7509,Glider flyingfish,33.0,0,10,pelagic-oceanic,minor commercial,elongated
-Cheilopogon cyanopterus,7695,Margined flyingfish,40.0,0,20,pelagic-oceanic,minor commercial,elongated
-Cheilopogon spilopterus,15358,Manyspotted flyingfish,25.0,0,20,pelagic-neritic,minor commercial,elongated
-Chelidoperca pleurospilus,23418,Arafura perchlet,13.0,,,demersal,,elongated
-Chelmon rostratus,5483,Copperband butterflyfish,20.0,1,25,reef-associated,minor commercial,fusiform
-Chiloscyllium griseum,4304,Grey bambooshark,77.0,5,100,reef-associated,commercial,elongated
-Chiloscyllium indicum,5900,Slender bambooshark,65.0,0,90,demersal,commercial,elongated
-Chirocentrus dorab,6358,Dorab wolf-herring,100.0,0,120,reef-associated,commercial,elongated
-Chirocentrus nudus,1452,Whitefin wolf-herring,100.0,0,150,pelagic-neritic,highly commercial,elongated
-Chloroscombrus chrysurus,385,Atlantic bumper,65.0,0,110,pelagic-neritic,commercial,fusiform
-Chlorurus gibbus,4979,Heavybeak parrotfish,70.0,,,reef-associated,commercial,fusiform
-Chlorurus oedema,8394,Knothead parrotfish,42.0,1,50,reef-associated,subsistence fisheries,deep
-Choerodon robustus,6926,Robust tuskfish,35.0,40,80,reef-associated,commercial,deep
-Choridactylus multibarbus,6387,Orangebanded stingfish,14.0,40,,demersal,minor commercial,deep
-Chromis viridis,5679,Blue green damselfish,10.0,1,20,reef-associated,commercial,deep
-Chromogobius quadrivittatus,16272,Chestnut goby,6.550000190734863,,,demersal,,elongated
-Chrysiptera biocellata,5693,Twinspot damselfish,12.5,0,5,reef-associated,minor commercial,deep
-Cirrhitichthys aprinus,6604,Spotted hawkfish,12.5,5,40,reef-associated,subsistence fisheries,deep
-Cirrhitichthys aureus,10473,Yellow hawkfish,14.0,5,20,reef-associated,,deep
-Cirrhitichthys bleekeri,58167,,8.199999809265137,,,reef-associated,,deep
-Clarias batrachus,3054,Philippine catfish,47.0,1,,demersal,commercial,elongated
-Cociella crocodilus,7895,Crocodile flathead,50.0,0,300,reef-associated,,elongated
-Cocotropus microps,63513,Patchwork velvetfish,3.9000000953674316,0,14,benthopelagic,,fusiform
-Cocotropus roseus,25702,,6.260000228881836,,,demersal,,elongated
-Coilia dussumieri,625,Goldspotted grenadier anchovy,20.0,0,50,pelagic-neritic,commercial,elongated
-Colletteichthys flavipinnis,66619,Yellowfin toadfish,13.220000267028809,2,3,demersal,,elongated
-Congresox talabonoides,11713,Indian pike conger,250.0,800,875,bathydemersal,commercial,eel
-Coris dorsomacula,6657,Pale-barred coris,38.0,2,40,reef-associated,commercial,fusiform
-Coryphaena hippurus,6,Common dolphinfish,210.0,0,85,pelagic-neritic,highly commercial,elongated
-Corythoichthys haematopterus,5960,Messmate pipefish,19.799999237060547,0,21,reef-associated,of no interest,eel
-Cottapistus cottoides,10528,Marbled stingfish,9.199999809265137,,24,demersal,of no interest,fusiform
-Cynoglossus arel,7523,Largescale tonguesole,40.0,9,125,demersal,commercial,elongated
-Crossorhombus valderostratus,7642,Broadbrow flounder,14.0,35,146,demersal,minor commercial,deep
-Cryptocentrus leonis,59825,,,,,demersal,,elongated
-Cubiceps whiteleggii,8028,Shadow driftfish,21.0,180,550,benthopelagic,of potential interest,fusiform
-Cyclichthys orbicularis,5196,Birdbeak burrfish,30.0,9,170,reef-associated,subsistence fisheries,deep
-Cymolutes lecluse,6081,Sharp-headed wrasse,17.799999237060547,1,119,reef-associated,commercial,fusiform
-Cymolutes praetextatus,5607,Knife razorfish,20.0,2,10,reef-associated,,elongated
-Cynoglossus bilineatus,5455,Fourlined tonguesole,44.0,10,400,demersal,commercial,elongated
-Cynoglossus dispar,9244,Roundhead toungesole,38.900001525878906,,,demersal,commercial,deep
-Cynoglossus kopsii,7647,Shortheaded tonguesole,60.0,24,204,demersal,of no interest,deep
-Cynoglossus lida,5489,Roughscale tonguesole,21.299999237060547,3,30,demersal,minor commercial,elongated
-Cynoglossus lingua,8238,Long tongue sole,45.0,10,961,demersal,commercial,deep
-Cynoglossus macrolepidotus,59539,,39.099998474121094,,,demersal,,elongated
-Cynoglossus macrostomus,6083,Malabar tonguesole,30.0,,,benthopelagic,commercial,elongated
-Cynoglossus monopus,7652,,18.799999237060547,13,18,demersal,,deep
-Cynoglossus puncticeps,4807,Speckled tonguesole,35.0,1,140,demersal,commercial,elongated
-Cynoglossus semifasciatus,17161,Bengal tonguesole,15.0,12,18,demersal,,deep
-Cyprinus carpio,1450,Common carp,120.0,0,29,benthopelagic,highly commercial,fusiform
-Cypselurus oligolepis,15365,Largescale flyingfish,27.700000762939453,0,20,pelagic-neritic,minor commercial,elongated
-Cypselurus poecilopterus,5122,Yellow-wing flyingfish,27.0,0,20,pelagic-neritic,minor commercial,elongated
-Dactyloptena orientalis,4485,Oriental flying gurnard,40.0,1,100,reef-associated,minor commercial,elongated
-Dascyllus aruanus,5110,Whitetail dascyllus,10.0,0,20,reef-associated,of no interest,deep
-Dascyllus reticulatus,5113,Reticulate dascyllus,9.0,1,50,reef-associated,minor commercial,deep
-Dascyllus trimaculatus,5112,Threespot dascyllus,14.0,0,55,reef-associated,minor commercial,deep
-Daysciaena albida,12049,Bengal corvina,90.0,,,benthopelagic,commercial,fusiform
-Decapterus macarellus,993,Mackerel scad,46.0,0,400,pelagic-oceanic,commercial,fusiform
-Decapterus macrosoma,1938,Shortfin scad,35.0,20,214,reef-associated,commercial,fusiform
-Decapterus russelli,374,Indian scad,45.0,40,275,benthopelagic,highly commercial,fusiform
-Dendrophysa russelii,4560,Goatee croaker,38.29999923706055,,,demersal,minor commercial,fusiform
-Deveximentum insidiator,4455,Pugnose ponyfish,11.300000190734863,10,150,demersal,commercial,fusiform
-Deveximentum ruconius,4811,Deep pugnose ponyfish,8.0,3,60,demersal,minor commercial,deep
-Diagramma pictum,4465,Painted sweetlips,100.0,1,170,reef-associated,commercial,fusiform
-Echeneis naucrates,2467,Live sharksucker,110.0,1,85,reef-associated,minor commercial,elongated
-Echidna delicatula,23273,Mottled moray,65.0,0,30,reef-associated,,eel
-Elagatis bipinnulata,412,Rainbow runner,180.0,0,150,reef-associated,highly commercial,fusiform
-Diaphus watasei,10268,Watases lanternfish,17.0,100,2005,benthopelagic,,elongated
-Dichotomyctere fluviatilis,11270,Green pufferfish,17.0,,,demersal,of no interest,fusiform
-Diodon holocanthus,4659,Longspined porcupinefish,50.0,2,200,reef-associated,minor commercial,deep
-Diodon hystrix,1022,Spot-fin porcupinefish,91.0,2,50,reef-associated,minor commercial,deep
-Dipterygonotus balteatus,928,Mottled fusilier,14.0,37,91,reef-associated,minor commercial,fusiform
-Drepane longimana,7692,Concertina fish,50.0,26,85,reef-associated,minor commercial,deep
-Drepane punctata,454,Spotted sicklefish,50.0,10,49,reef-associated,commercial,deep
-Drombus globiceps,25070,Kranji drombus,4.300000190734863,,,demersal,of no interest,elongated
-Dussumieria acuta,1453,Rainbow sardine,20.0,10,20,pelagic-neritic,highly commercial,fusiform
-Dussumieria elopsoides,1454,Slender rainbow sardine,20.0,0,50,pelagic-neritic,minor commercial,fusiform
-Echidna nebulosa,5388,Starry moray,100.0,0,48,reef-associated,minor commercial,eel
-Echinorhinus brucus,641,Bramble shark,310.0,10,900,bathydemersal,minor commercial,elongated
-Eleotris fusca,8034,Dusky sleeper,26.0,0,5,demersal,minor commercial,elongated
-Eleutherochir opercularis,25050,Flap-gilled dragonet,11.0,,,demersal,of no interest,elongated
-Eleutheronema tetradactylum,340,Fourfinger threadfin,200.0,0,23,pelagic-neritic,highly commercial,elongated
-Ellochelon vaigiensis,5656,Squaretail mullet,63.0,0,5,reef-associated,commercial,fusiform
-Elops machnata,5512,Tenpounder,118.0,,,pelagic-neritic,commercial,elongated
-Encheliophis homei,4832,Silver pearlfish,19.0,0,30,reef-associated,of no interest,eel
-Encrasicholina devisi,555,Devis' anchovy,9.699999809265137,,,reef-associated,minor commercial,elongated
-Encrasicholina heteroloba,556,Shorthead anchovy,12.0,20,50,reef-associated,minor commercial,elongated
-Encrasicholina punctifer,558,Buccaneer anchovy,13.0,5,35,reef-associated,minor commercial,fusiform
-Enneapterygius fasciatus,27542,Banded triplefin,3.0,1,25,reef-associated,of no interest,elongated
-Epinephelus malabaricus,6439,Malabar grouper,234.0,0,150,reef-associated,highly commercial,fusiform
-Epinephelus merra,4923,Honeycomb grouper,36.5,0,50,reef-associated,commercial,fusiform
-Entomacrodus epalzeocheilos,22835,Fringelip rockskipper,11.0,0,3,demersal,,elongated
-Entomacrodus striatus,6043,Reef margin blenny,11.0,0,3,reef-associated,commercial,elongated
-Ephippus orbis,8243,Orbfish,25.0,10,30,reef-associated,commercial,deep
-Epinephelus areolatus,5367,Areolate grouper,53.0,6,200,reef-associated,commercial,deep
-Epinephelus bleekeri,7333,Duskytail grouper,76.0,30,105,demersal,minor commercial,fusiform
-Epinephelus chlorostigma,5524,Brownspotted grouper,80.0,4,300,reef-associated,commercial,fusiform
-Epinephelus coeruleopunctatus,6440,Whitespotted grouper,76.0,2,65,reef-associated,minor commercial,fusiform
-Epinephelus coioides,6465,Orange-spotted grouper,120.0,1,100,reef-associated,commercial,fusiform
-Epinephelus diacanthus,7340,Spinycheek grouper,55.0,2,300,demersal,commercial,fusiform
-Epinephelus erythrurus,7343,Cloudy grouper,45.0,1,20,reef-associated,minor commercial,fusiform
-Epinephelus faveatus,7344,Barred-chest grouper,36.5,1,125,reef-associated,commercial,fusiform
-Epinephelus flavocaeruleus,7345,Blue-and-yellow grouper,90.0,10,150,reef-associated,commercial,fusiform
-Epinephelus fuscoguttatus,4460,Brown-marbled grouper,120.0,1,60,reef-associated,minor commercial,fusiform
-Epinephelus lanceolatus,6468,Giant grouper,270.0,1,200,reef-associated,subsistence fisheries,fusiform
-Epinephelus latifasciatus,7350,Striped grouper,137.0,20,240,demersal,commercial,fusiform
-Epinephelus longispinis,7352,Longspine grouper,55.0,1,70,reef-associated,commercial,fusiform
-Epinephelus maculatus,5350,Highfin grouper,60.5,2,100,reef-associated,minor commercial,fusiform
-Epinephelus poecilonotus,7357,Dot-dash grouper,65.0,45,375,reef-associated,subsistence fisheries,fusiform
-Epinephelus polyphekadion,6473,Camouflage grouper,90.0,0,50,reef-associated,commercial,fusiform
-Epinephelus radiatus,7360,Oblique-banded grouper,70.0,18,383,demersal,minor commercial,fusiform
-Epinephelus sexfasciatus,4825,Sixbar grouper,40.0,10,80,reef-associated,commercial,fusiform
-Epinephelus spilotoceps,5837,Foursaddle grouper,47.5,0,30,reef-associated,commercial,fusiform
-Epinephelus tauvina,4461,Greasy grouper,100.0,1,300,reef-associated,minor commercial,fusiform
-Epinephelus undulosus,6476,Wavy-lined grouper,120.0,24,90,reef-associated,minor commercial,fusiform
-Equulites berbis,7748,Berber ponyfish,11.0,3,40,demersal,minor commercial,fusiform
-Equulites elongatus,69025,Slender ponyfish,8.100000381469727,,,demersal,commercial,fusiform
-Equulites leuciscus,4453,Whipfin ponyfish,25.0,5,70,demersal,commercial,fusiform
-Equulites lineolatus,4563,Ornate ponyfish,15.0,20,50,demersal,commercial,elongated
-Eridacnis radcliffei,5919,Pygmy ribbontail catshark,23.0,71,766,bathydemersal,,elongated
-Escualosa thoracata,1522,White sardine,10.0,0,50,pelagic-neritic,commercial,fusiform
-Esomus danrica,5150,Flying barb,13.0,,,benthopelagic,minor commercial,fusiform
-Etelis radiosus,1392,Pale snapper,80.0,90,360,demersal,minor commercial,fusiform
-Etroplus suratensis,4681,Pearlspot,40.0,10,,benthopelagic,commercial,deep
-Eubleekeria jonesi,63865,Jones' pony fish,13.899999618530273,,,demersal,,deep
-Eubleekeria splendens,4454,Splendid ponyfish,23.0,10,100,demersal,commercial,deep
-Euleptorhamphus viridis,3156,Ribbon halfbeak,53.0,0,1,pelagic-oceanic,minor commercial,eel
-Eupleurogrammus muticus,8244,Smallhead hairtail,87.0,0,80,benthopelagic,commercial,eel
-Eurypegasus draconis,4606,Short dragonfish,10.0,3,91,demersal,,other
-Eusphyra blochii,908,Winghead shark,186.0,,,benthopelagic,commercial,elongated
-Euthynnus affinis,96,Kawakawa,100.0,0,200,pelagic-neritic,highly commercial,fusiform
-Favonigobius gymnauchen,48981,Sharp-nosed sand goby,13.399999618530273,,,reef-associated,,elongated
-Favonigobius reichei,9945,Indo-Pacific tropical sand goby,8.300000190734863,0,5,demersal,of no interest,elongated
-Ferdauia ferdau,1921,Blue trevally,70.0,0,60,reef-associated,commercial,fusiform
-Filimanus similis,58276,Indian sevenfinger threadfin,13.0,,,demersal,minor commercial,fusiform
-Fistularia petimba,3276,Red cornetfish,200.0,10,200,reef-associated,subsistence fisheries,elongated
-Flavocaranx bajad,1923,Orangespotted trevally,55.0,2,70,reef-associated,commercial,fusiform
-Fowleria aurita,8010,Crosseyed cardinalfish,9.0,1,37,reef-associated,,deep
-Fowleria variegata,5745,Variegated cardinalfish,8.0,0,27,reef-associated,,deep
-Fusigobius neophytus,7215,Common fusegoby,7.5,0,25,reef-associated,commercial,fusiform
-Galeocerdo cuvier,886,Tiger shark,750.0,0,800,benthopelagic,commercial,fusiform
-Gerres erythrourus,5800,Deepbody mojarra,30.0,1,40,reef-associated,minor commercial,deep
-Gerres filamentosus,4463,Whipfin silverbiddy,39.0,1,50,demersal,minor commercial,fusiform
-Gerres infasciatus,50593,Nonbanded whipfin mojarra,15.300000190734863,,,pelagic-neritic,,deep
-Gerres limbatus,14295,Saddleback silver-biddy,15.0,,,demersal,commercial,deep
-Gerres longirostris,7699,Strongspine silver-biddy,44.5,0,50,reef-associated,commercial,fusiform
-Gerres macracanthus,24817,Longspine silverbiddy,30.0,1,22,demersal,,fusiform
-Gerres oblongus,5801,Slender silverbiddy,30.0,0,50,reef-associated,commercial,fusiform
-Gerres oyena,5996,Common silverbiddy,30.0,0,20,reef-associated,commercial,fusiform
-Gerres subfasciatus,55842,Common silver belly,20.0,3,40,demersal,,fusiform
-Gazza achlamys,5797,Smalltoothed ponyfish,17.0,,20,reef-associated,minor commercial,deep
-Gazza minuta,4462,Toothpony,21.0,10,110,demersal,commercial,fusiform
-Glaucostegus granulatus,8731,Granulated guitarfish,280.0,0,119,demersal,commercial,other
-Glaucostegus obtusus,12576,Widenose guitarfish,93.0,,60,demersal,,elongated
-Glaucostegus typus,12577,Giant shovelnose ray,270.0,0,100,demersal,minor commercial,other
-Glossogobius giuris,4833,Tank goby,50.0,0,5,benthopelagic,minor commercial,elongated
-Glossogobius kokius,9948,,10.5,,,benthopelagic,,elongated
-Gnathanodon speciosus,4464,Golden trevally,120.0,0,80,reef-associated,minor commercial,fusiform
-Gobiopsis macrostoma,25241,Longjaw goby,10.0,0,4,demersal,of no interest,elongated
-Gobiopsis quinquecincta,23663,Fiveband barbelgoby,2.4000000953674316,0,10,demersal,,elongated
-Gobiopsis woodsi,59261,Woods' barbelgoby,4.230000019073486,0,5,reef-associated,,elongated
-Gomphosus caeruleus,7744,Green birdmouth wrasse,32.0,1,35,reef-associated,minor commercial,fusiform
-Grammatobothus polyophthalmus,6638,Threespot flounder,21.0,0,90,demersal,commercial,deep
-Grammistes sexlineatus,4925,Goldenstriped soapfish,30.0,1,130,reef-associated,minor commercial,fusiform
-Grammoplites scaber,10309,Rough flathead,30.0,45,90,demersal,minor commercial,fusiform
-Gymnocranius grandoculis,1834,Blue-lined large-eye bream,80.0,20,170,reef-associated,minor commercial,fusiform
-Gymnocranius griseus,1833,Grey large-eye bream,35.0,15,80,reef-associated,commercial,fusiform
-Gymnosarda unicolor,106,Dogtooth tuna,248.0,0,250,reef-associated,minor commercial,fusiform
-Gymnothorax buroensis,6493,Latticetail moray,38.70000076293945,0,25,reef-associated,minor commercial,eel
-Gymnothorax favagineus,5391,Laced moray,300.0,1,50,reef-associated,minor commercial,eel
-Gymnothorax fimbriatus,6495,Fimbriate moray,93.4000015258789,0,50,reef-associated,minor commercial,eel
-Gymnothorax flavimarginatus,5392,Yellow-edged moray,240.0,0,150,reef-associated,commercial,eel
-Gymnothorax johnsoni,7882,Whitespotted moray,130.0,20,400,demersal,minor commercial,eel
-Gymnothorax meleagris,5394,Turkey moray,120.0,0,51,reef-associated,minor commercial,eel
-Gymnothorax monostigma,14688,One-spot moray,65.0,,,reef-associated,minor commercial,eel
-Gymnothorax pictus,6395,Paintspotted moray,140.0,0,100,reef-associated,minor commercial,eel
-Gymnothorax pseudothyrsoideus,5395,Highfin moray,80.0,0,20,reef-associated,of potential interest,eel
-Gymnothorax punctatus,27325,Red Sea whitespotted moray,90.0,,,reef-associated,minor commercial,eel
-Gymnothorax randalli,50676,Randall's moray,,,22,demersal,minor commercial,eel
-Gymnothorax reticularis,10160,,60.0,,56,demersal,of potential interest,eel
-Gymnothorax sagmacephalus,58620,,53.400001525878906,,,demersal,minor commercial,eel
-Gymnothorax thyrsoideus,8252,Greyface moray,73.19999694824219,0,30,reef-associated,minor commercial,eel
-Gymnothorax undulatus,4905,Undulated moray,150.0,0,110,reef-associated,minor commercial,eel
-Gymnura micrura,2579,Smooth butterfly ray,137.0,,55,demersal,minor commercial,other
-Gymnura poecilura,8260,Long-tailed butterfly ray,250.0,,80,demersal,commercial,other
-Halicampus grayi,7727,Gray's pipefish,20.0,,100,reef-associated,,eel
-Halichoeres binotopsis,12789,Saowisata wrasse,8.899999618530273,2,8,reef-associated,commercial,fusiform
-Halichoeres hortulanus,12663,Checkerboard wrasse,27.0,0,40,reef-associated,minor commercial,fusiform
-Halichoeres kneri,68982,Kner's wrasse,10.0,2,12,reef-associated,,fusiform
-Halichoeres marginatus,5631,Dusky wrasse,18.0,0,30,reef-associated,minor commercial,fusiform
-Halichoeres melanurus,4858,Tailspot wrasse,14.0,1,15,reef-associated,commercial,fusiform
-Halichoeres nigrescens,58179,Bubblefin wrasse,14.600000381469727,3,10,reef-associated,,fusiform
-Halichoeres scapularis,5633,Zigzag wrasse,20.0,1,20,reef-associated,minor commercial,fusiform
-Halichoeres zeylonicus,13050,Goldstripe wrasse,20.0,10,40,reef-associated,commercial,fusiform
-Halieutaea indica,10332,Indian handfish,15.0,,100,demersal,,deep
-Harpadon nehereus,260,Bombay-duck,60.970001220703125,50,,benthopelagic,highly commercial,elongated
-Hologymnosus doliatus,5638,Pastel ringwrasse,50.0,1,35,reef-associated,minor commercial,elongated
-Hemigymnus melapterus,5636,Blackeye thicklip,39.599998474121094,0,30,reef-associated,minor commercial,fusiform
-Hemiramphus archipelagicus,14303,Jumping halfbeak,34.0,0,,reef-associated,commercial,elongated
-Hemiramphus far,5404,Black-barred halfbeak,45.0,0,6,reef-associated,commercial,elongated
-Hemiramphus lutkei,7709,Lutke's halfbeak,40.0,0,,reef-associated,minor commercial,elongated
-Heniochus acuminatus,5588,Pennant coralfish,25.0,2,178,reef-associated,minor commercial,deep
-Heniochus diphreutes,7769,False moorish idol,21.0,5,210,reef-associated,of no interest,deep
-Heniochus monoceros,5590,Masked bannerfish,24.0,2,30,reef-associated,commercial,deep
-Heniochus pleurotaenia,12528,Phantom bannerfish,17.0,1,25,reef-associated,commercial,deep
-Heniochus singularius,5591,Singular bannerfish,30.0,2,250,reef-associated,minor commercial,deep
-Heteromycteris oculus,24416,Eyed sole,15.0,,,demersal,minor commercial,deep
-Heteropneustes fossilis,4885,Stinging catfish,41.20000076293945,,1,demersal,highly commercial,elongated
-Hexanematichthys sagor,1281,Sagor catfish,45.0,,,demersal,commercial,elongated
-Hilsa kelee,1595,Kelee shad,35.0,10,,pelagic-neritic,highly commercial,fusiform
-Himantura marginata,13151,Blackedge whipray,179.0,,,demersal,minor commercial,other
-Himantura uarnak,5507,Honeycomb stingray,200.0,20,50,demersal,minor commercial,other
-Hippichthys cyanospilos,7728,Blue-spotted pipefish,16.0,,,demersal,of no interest,eel
-Hippichthys spicifer,7495,Bellybarred pipefish,18.0,0,3,demersal,of no interest,eel
-Hippocampus kelloggi,53815,Great seahorse,28.0,1,150,bathydemersal,,other
-Hippocampus kuda,5955,Spotted seahorse,30.0,0,68,reef-associated,highly commercial,other
-Hippocampus mohnikei,53911,Japanese seahorse,8.0,0,20,demersal,,other
-Hippocampus spinosissimus,25974,Hedgehog seahorse,18.0,10,80,reef-associated,commercial,other
-Hippocampus trimaculatus,22816,Longnose seahorse,22.0,0,100,reef-associated,commercial,other
-Hirundichthys coromandelensis,14292,Coromandel flyingfish,19.0,0,,pelagic-oceanic,commercial,elongated
-Histrio histrio,3089,Sargassumfish,20.0,0,50,reef-associated,subsistence fisheries,deep
-Hyporhamphus limbatus,8313,Congaturi halfbeak,35.0,0,,pelagic-neritic,minor commercial,elongated
-Johnius dussumieri,6530,Sin croaker,40.0,5,50,demersal,minor commercial,fusiform
-Johnius elongatus,16428,Spindle croaker,30.0,,30,demersal,commercial,fusiform
-Hypophthalmichthys molitrix,274,Silver carp,120.0,0,20,benthopelagic,commercial,fusiform
-Hyporhamphus quoyi,8262,Quoy's garfish,31.200000762939453,0,,pelagic-neritic,minor commercial,elongated
-Iago omanensis,5929,Bigeye houndshark,37.0,110,2195,bathydemersal,subsistence fisheries,elongated
-Ichthyscopus lebeck,58184,Longnosed stargazer,60.0,,,demersal,,elongated
-Ilisha elongata,1627,Elongate ilisha,60.0,5,,pelagic-neritic,highly commercial,fusiform
-Ilisha kampeni,1630,Kampen's ilisha,15.0,0,50,pelagic-neritic,minor commercial,fusiform
-Ilisha megaloptera,1632,Bigeye ilisha,36.5,0,50,pelagic-neritic,commercial,fusiform
-Ilisha melastoma,1633,Indian ilisha,22.0,0,50,pelagic-neritic,minor commercial,fusiform
-Ilisha obfuscata,1635,Hidden ilisha,7.400000095367432,0,50,pelagic-neritic,,fusiform
-Inegocia japonica,10335,Japanese flathead,35.0,7,85,demersal,minor commercial,elongated
-Iniistius bimaculatus,14342,Two-spot razorfish,28.5,0,21,demersal,minor commercial,fusiform
-Iniistius cyanifrons,57871,,14.899999618530273,,,pelagic-neritic,commercial,elongated
-Iniistius pavo,5613,Peacock wrasse,42.0,1,100,reef-associated,commercial,fusiform
-Inimicus filamentosus,6403,Two-stick stingfish,25.0,,55,reef-associated,minor commercial,fusiform
-Inimicus sinensis,10537,Spotted ghoul,26.0,5,90,reef-associated,bycatch,deep
-Istiblennius dussumieri,7562,Streaky rockskipper,12.0,0,3,reef-associated,of no interest,elongated
-Istigobius ornatus,4322,Ornate goby,11.0,0,5,reef-associated,commercial,fusiform
-Istiompax indica,217,Black marlin,465.0,0,915,pelagic-oceanic,commercial,elongated
-Istiophorus platypterus,77,Indo-Pacific sailfish,348.0,0,200,pelagic-oceanic,commercial,elongated
-Isurus oxyrinchus,752,Shortfin mako,445.0,0,888,pelagic-oceanic,minor commercial,fusiform
-Jaydia ellioti,5751,Flag-in cardinal-fish,16.0,18,106,reef-associated,,fusiform
-Jaydia lineata,8231,Indian perch,14.800000190734863,46,100,demersal,,fusiform
-Jaydia poeciloptera,6600,Pearly-finned cardinalfish,14.0,19,146,demersal,,fusiform
-Jaydia truncata,58304,Flagfin cardinalfish,15.0,0,132,reef-associated,,fusiform
-Johnius amblycephalus,7785,Bearded croaker,25.0,1,40,demersal,minor commercial,fusiform
-Johnius borneensis,15263,Sharpnose hammer croaker,34.79999923706055,0,132,benthopelagic,minor commercial,fusiform
-Johnius carouna,15236,Caroun croaker,25.0,,,benthopelagic,minor commercial,fusiform
-Johnius carutta,4647,Karut croaker,30.0,,40,demersal,minor commercial,fusiform
-Johnius macropterus,10348,Largefin croaker,25.0,1,30,demersal,commercial,fusiform
-Johnius mannarensis,15929,Mannar croaker,16.0,,,demersal,,fusiform
-Kaiwarinus equula,1920,Whitefin trevally,50.0,60,226,reef-associated,commercial,fusiform
-Kajikia audax,223,Striped marlin,420.0,0,200,pelagic-oceanic,commercial,elongated
-Karalla daura,4574,Goldstripe ponyfish,14.0,1,40,demersal,commercial,deep
-Karalla dussumieri,6372,Dussumier's ponyfish,14.0,10,40,demersal,commercial,deep
-Kathala axillaris,13671,Kathala croaker,27.0,,,benthopelagic,commercial,fusiform
-Katsuwonus pelamis,107,Skipjack tuna,110.0,0,260,pelagic-oceanic,highly commercial,fusiform
-Kumococius rodericensis,8469,Spiny flathead,25.0,6,75,demersal,minor commercial,elongated
-Kurtus indicus,4437,Indian hump head,12.600000381469727,,,benthopelagic,minor commercial,deep
-Kyataphisa caelata,1277,Engraved catfish,59.0,,,demersal,commercial,elongated
-Kyphosus vaigiensis,5806,Brassy chub,70.0,0,40,reef-associated,commercial,deep
-Labeo catla,4439,Catla,182.0,5,,benthopelagic,highly commercial,fusiform
-Labeo rohita,82,Roho labeo,200.0,5,,benthopelagic,highly commercial,fusiform
-Labroides dimidiatus,5459,Bluestreak cleaner wrasse,14.0,0,100,reef-associated,of no interest,elongated
-Lactarius lactarius,363,False trevally,40.0,15,100,pelagic-neritic,commercial,fusiform
-Lactoria cornuta,6399,Longhorn cowfish,46.0,1,100,reef-associated,of no interest,deep
-Laeops guentheri,10587,Günther's flounder,14.0,15,329,demersal,of no interest,deep
-Lagocephalus guentheri,28209,Diamondback puffer,37.400001525878906,,,demersal,,deep
-Lagocephalus inermis,8068,Smooth blaasop,90.0,10,200,demersal,,deep
-Lagocephalus lunaris,8263,Lunartail puffer,45.0,,,demersal,of no interest,deep
-Lagocephalus sceleratus,4761,Silver-cheeked toadfish,110.0,18,100,reef-associated,of no interest,fusiform
-Lagocephalus spadiceus,8180,Half-smooth golden pufferfish,37.400001525878906,,,demersal,of no interest,deep
-Lalmohania velutina,54376,,7.199999809265137,0,5,demersal,,deep
-Lamiopsis temminckii,892,Broadfin shark,160.0,,50,demersal,commercial,fusiform
-Lamnostoma orientale,11728,Oriental worm-eel,36.0,0,10,reef-associated,minor commercial,eel
-Lates calcarifer,346,Barramundi,200.0,10,40,demersal,highly commercial,fusiform
-Leiognathus brevirostris,4810,Shortnose ponyfish,18.200000762939453,1,40,demersal,commercial,fusiform
-Leiognathus equula,4451,Common ponyfish,28.0,10,110,demersal,minor commercial,deep
-Lepidamia multitaeniata,8009,Smallscale cardinal,18.0,0,2,reef-associated,,deep
-Lepidocybium flavobrunneum,1042,Escolar,200.0,200,1100,benthopelagic,minor commercial,fusiform
-Leptomelanosoma indicum,4469,Indian threadfin,142.0,55,100,demersal,commercial,elongated
-Leptoscarus vaigiensis,4360,Marbled parrotfish,35.20000076293945,1,15,reef-associated,commercial,fusiform
-Lepturacanthus savala,8314,Savalai hairtail,100.0,0,100,benthopelagic,commercial,elongated
-Mastacembelus armatus,10140,Zig-zag eel,90.0,,,demersal,commercial,elongated
-Lethrinus crocineus,1841,Yellowtail emperor,60.0,5,150,reef-associated,commercial,fusiform
-Lethrinus harak,1851,Thumbprint emperor,54.900001525878906,0,20,reef-associated,commercial,fusiform
-Lethrinus lentjan,1863,Pink ear emperor,52.0,10,90,reef-associated,highly commercial,fusiform
-Lethrinus mahsena,1843,Sky emperor,65.0,2,100,reef-associated,highly commercial,fusiform
-Lethrinus microdon,1845,Smalltooth emperor,80.0,10,200,reef-associated,commercial,fusiform
-Lethrinus nebulosus,1846,Spangled emperor,87.0,10,75,reef-associated,highly commercial,fusiform
-Lethrinus olivaceus,1864,Longface emperor,100.0,1,185,reef-associated,commercial,fusiform
-Lethrinus ornatus,1866,Ornate emperor,45.0,5,30,reef-associated,minor commercial,fusiform
-Lethrinus variegatus,1850,Slender emperor,20.0,1,150,reef-associated,minor commercial,fusiform
-Lobotes surinamensis,1077,Tripletail,110.0,0,70,benthopelagic,commercial,deep
-Lophiomus setigerus,7517,Blackmouth angler,28.43000030517578,30,800,demersal,commercial,deep
-Lutjanus argentimaculatus,1407,Mangrove red snapper,150.0,1,120,reef-associated,commercial,fusiform
-Lutjanus bengalensis,1409,Bengal snapper,30.0,10,30,reef-associated,commercial,fusiform
-Lutjanus bohar,1417,Two-spot red snapper,90.0,0,180,reef-associated,commercial,fusiform
-Lutjanus decussatus,1428,Checkered snapper,35.0,0,50,reef-associated,commercial,fusiform
-Lutjanus ehrenbergii,793,Blackspot snapper,35.0,5,20,reef-associated,minor commercial,fusiform
-Lutjanus erythropterus,1406,Crimson snapper,81.5999984741211,5,100,reef-associated,commercial,fusiform
-Lutjanus fulviflamma,261,Dory snapper,50.0,3,35,reef-associated,commercial,fusiform
-Lutjanus fulvus,262,Blacktail snapper,40.0,1,80,reef-associated,commercial,fusiform
-Lutjanus gibbus,265,Humpback red snapper,56.79999923706055,1,150,reef-associated,commercial,fusiform
-Lutjanus indicus,66803,,92.0,5,50,reef-associated,bycatch,fusiform
-Lutjanus johnii,264,John's snapper,106.0,0,80,reef-associated,commercial,fusiform
-Lutjanus kasmira,156,Common bluestripe snapper,40.0,3,265,reef-associated,commercial,fusiform
-Lutjanus lemniscatus,157,Yellowstreaked snapper,92.0,2,80,reef-associated,commercial,fusiform
-Lutjanus lunulatus,158,Lunartail snapper,40.0,10,30,reef-associated,minor commercial,fusiform
-Lutjanus lutjanus,159,Bigeye snapper,35.0,0,96,reef-associated,highly commercial,fusiform
-Lutjanus malabaricus,162,Malabar blood snapper,100.0,12,100,reef-associated,highly commercial,fusiform
-Lutjanus monostigma,166,One-spot snapper,60.0,1,60,reef-associated,commercial,fusiform
-Lutjanus ophuysenii,13063,Spotstripe snapper,15.449999809265137,,,demersal,,fusiform
-Lutjanus quinquelineatus,172,Five-lined snapper,38.0,2,40,reef-associated,commercial,fusiform
-Lutjanus rivulatus,173,Blubberlip snapper,85.5,3,150,reef-associated,commercial,fusiform
-Lutjanus russellii,176,Russell's snapper,50.0,3,80,reef-associated,commercial,fusiform
-Lutjanus sanguineus,177,Humphead snapper,100.0,9,150,reef-associated,highly commercial,fusiform
-Lutjanus sebae,178,Emperor red snapper,116.0,5,180,reef-associated,commercial,deep
-Lutjanus stellatus,180,Star snapper,55.0,,,reef-associated,commercial,fusiform
-Lutjanus vitta,184,Brownstripe red snapper,40.0,10,72,reef-associated,commercial,fusiform
-Macrognathus aculeatus,5152,Lesser spiny eel,38.0,,,benthopelagic,minor commercial,eel
-Macrognathus aral,10545,One-stripe spinyeel,63.5,,,benthopelagic,commercial,eel
-Macrorhamphosodes platycheilus,10572,Trumpetsnout spikefish,13.0,,,demersal,,deep
-Maculabatis gerrardi,15483,Sharpnose stingray,200.0,,50,demersal,commercial,other
-Makaira nigricans,216,Blue marlin,500.0,0,1000,pelagic-oceanic,commercial,elongated
-Megalaspis cordyla,384,Torpedo scad,80.0,20,100,reef-associated,highly commercial,fusiform
-Megalops cyprinoides,227,Indo-Pacific tarpon,150.0,1,50,benthopelagic,minor commercial,elongated
-Mene maculata,390,Moonfish,30.0,50,200,reef-associated,commercial,deep
-Minous monodactylus,6388,Grey stingfish,15.0,10,55,demersal,minor commercial,deep
-Mobula kuhlii,27177,Shortfin pygmy devil ray,119.0,0,50,pelagic-oceanic,minor commercial,other
-Mobula mobular,7618,Spinetail devil ray,520.0,0,700,pelagic-neritic,commercial,other
-Mobula tarapacana,13194,Sicklefin devil ray,328.0,0,1896,reef-associated,subsistence fisheries,other
-Mola mola,1732,Ocean sunfish,333.0,30,1515,pelagic-oceanic,minor commercial,deep
-Monocentris japonica,8183,Pineconefish,17.0,1,300,reef-associated,of no interest,deep
-Monodactylus argenteus,5807,Silver moony,27.0,0,12,pelagic-neritic,minor commercial,deep
-Monodactylus kottelati,59430,,7.800000190734863,,,pelagic-neritic,,deep
-Monopterus albus,4663,Asian swamp eel,100.0,3,,demersal,commercial,eel
-Moolgarda seheli,5659,Bluespot mullet,60.0,0,3,reef-associated,commercial,fusiform
-Moolgarda tade,69357,,,,,demersal,,fusiform
-Mugil cephalus,785,Flathead grey mullet,100.0,0,120,benthopelagic,highly commercial,fusiform
-Mugil curema,1086,White mullet,91.0,0,300,reef-associated,commercial,fusiform
-Mulloidichthys vanicolensis,5984,Yellowfin goatfish,39.79999923706055,1,113,reef-associated,commercial,fusiform
-Muraenesox bagio,5514,Common pike conger,200.0,1,100,demersal,commercial,eel
-Muraenesox cinereus,298,Daggertooth pike conger,220.0,,800,demersal,highly commercial,fusiform
-Muraenichthys schultzei,7290,Maimed snake eel,24.0,0,19,reef-associated,minor commercial,eel
-Myripristis botche,26201,Blacktip soldierfish,30.0,25,71,reef-associated,minor commercial,fusiform
-Myripristis formosa,26210,,15.5,15,30,demersal,,fusiform
-Myripristis kuntee,7306,Shoulderbar soldierfish,26.0,0,100,reef-associated,minor commercial,fusiform
-Myripristis murdjan,5408,Pinecone soldierfish,60.0,1,50,reef-associated,minor commercial,fusiform
-Mystus cavasius,5140,Gangetic mystus,40.0,,,demersal,commercial,elongated
-Mystus gulio,5139,Long whiskers catfish,46.0,,,demersal,commercial,fusiform
-Mystus keletius,13298,,18.0,,,demersal,minor commercial,elongated
-Mystus vittatus,5137,Striped dwarf catfish,21.0,,,demersal,minor commercial,elongated
-Nandus nandus,10260,Gangetic leaffish,20.0,,,benthopelagic,commercial,fusiform
-Nannocampus pictus,22822,Reef pipefish,10.0,,9,reef-associated,,eel
-Narcine brunnea,15444,Brown numbfish,22.0,,,demersal,,other
-Narcine lingula,15445,Chinese numbfish,35.0,,,demersal,,other
-Narcine maculata,53950,Darkfinned numbfish,40.0,30,80,demersal,,other
-Narcine prodorsalis,15446,Tonkin numbfish,40.0,,50,demersal,,other
-Narcine timlei,8206,Spotted numbfish,38.0,,,demersal,commercial,other
-Narke dipterygia,13689,Numbray,18.0,100,,demersal,minor commercial,other
-Naso annulatus,6019,Whitemargin unicornfish,100.0,1,60,reef-associated,commercial,fusiform
-Naso brachycentron,6020,Humpback unicornfish,90.0,8,30,reef-associated,commercial,fusiform
-Naso brevirostris,6021,Spotted unicornfish,60.0,0,122,reef-associated,commercial,fusiform
-Naso thynnoides,6932,Oneknife unicornfish,40.0,2,40,reef-associated,commercial,fusiform
-Naso tuberosus,6023,Humpnose unicornfish,60.0,,,reef-associated,,fusiform
-Nectamia fusca,59777,Ghost cardinalfish,11.199999809265137,1,20,reef-associated,,deep
-Nectamia savayensis,5764,Samoan cardinalfish,10.0,3,25,reef-associated,,deep
-Nematalosa nasus,1616,Bloch's gizzard shad,27.200000762939453,0,30,pelagic-neritic,minor commercial,fusiform
-Nemipterus bipunctatus,5851,Delagoa threadfin bream,30.0,18,100,demersal,minor commercial,fusiform
-Nemipterus furcosus,5843,Forktail threadfin bream,24.0,8,110,reef-associated,commercial,fusiform
-Nemipterus japonicus,4559,Japanese threadfin bream,34.0,5,80,demersal,commercial,fusiform
-Nemipterus peronii,4554,Notchedfin threadfin bream,29.0,17,100,demersal,commercial,fusiform
-Nemipterus randalli,5852,Randall's threadfin bream,27.0,20,450,demersal,minor commercial,fusiform
-Nemipterus zysron,5855,Slender threadfin bream,34.0,10,125,demersal,minor commercial,fusiform
-Neomerinthe erostris,67257,Round scorpionfish,11.600000381469727,52,505,benthopelagic,,fusiform
-Neopomacentrus nemurus,12462,Coral demoiselle,8.0,1,10,reef-associated,commercial,deep
-Neotrygon indica,69054,,31.399999618530273,,,reef-associated,,other
-Neotrygon kuhlii,4508,Blue-spotted stingray,70.0,0,170,reef-associated,commercial,other
-Netuma bilineata,11740,Bronze catfish,90.0,,,demersal,minor commercial,fusiform
-Netuma thalassina,10220,Giant catfish,185.0,10,195,demersal,commercial,fusiform
-Nibea maculata,11003,Blotched croaker,30.0,,,demersal,commercial,fusiform
-Nibea soldado,8309,Soldier croaker,60.0,1,40,demersal,commercial,fusiform
-Nuchequula blochii,4808,Twoblotch ponyfish,10.75,1,40,demersal,commercial,fusiform
-Nuchequula gerreoides,4809,Decorated ponyfish,12.5,10,30,demersal,,deep
-Obliquogobius cometes,61316,,,,187,demersal,of no interest,elongated
-Odonus niger,1311,Red-toothed triggerfish,50.0,5,110,reef-associated,minor commercial,deep
-Oligolepis acutipennis,5125,Sharptail goby,15.0,,,demersal,of no interest,fusiform
-Oligolepis formosanus,25243,,5.0,,,demersal,of no interest,elongated
-Omobranchus punctatus,7566,Muzzled blenny,9.5,,,benthopelagic,of no interest,elongated
-Omobranchus zebra,25046,,6.0,,,demersal,of no interest,elongated
-Ophichthus altipennis,53849,Highfin snake eel,120.0,2,20,demersal,of no interest,eel
-Ophichthus apicalis,8056,Bluntnose snake-eel,100.0,0,22,demersal,of no interest,eel
-Ophichthus macrochir,59840,Bigfin snake eel,92.0,0,25,demersal,of no interest,eel
-Opisthopterus tardoore,1652,Tardoore,23.0,,,pelagic-neritic,minor commercial,fusiform
-Opistognathus nigromarginatus,16913,Birdled jawfish,18.600000381469727,2,17,demersal,,elongated
-Opistognathus rosenbergii,59028,Rosenberg's jawfish,14.0,1,20,reef-associated,,elongated
-Oreochromis mossambicus,3,Mozambique tilapia,39.0,1,12,benthopelagic,highly commercial,fusiform
-Oreochromis niloticus,2,Nile tilapia,60.0,0,20,benthopelagic,highly commercial,fusiform
-Oryzias melastigma,64642,,4.0,,,benthopelagic,of no interest,elongated
-Osteogeneiosus militaris,1299,Soldier catfish,43.0,,,demersal,commercial,elongated
-Osteomugil cunnesius,4700,Longarm mullet,41.0,0,3,demersal,commercial,fusiform
-Osteomugil perusii,53923,Longfinned mullet,25.0,,,reef-associated,,fusiform
-Ostorhinchus angustatus,5766,Broadstriped cardinalfish,11.0,6,65,reef-associated,commercial,deep
-Ostorhinchus aureus,4837,Ring-tailed cardinalfish,14.5,1,40,reef-associated,minor commercial,deep
-Ostorhinchus cookii,9240,Cook's cardinalfish,10.0,1,10,reef-associated,of no interest,deep
-Ostorhinchus endekataenia,6524,Candystripe cardinalfish,14.0,25,30,reef-associated,,elongated
-Ostorhinchus fasciatus,6605,Broadbanded cardinalfish,12.600000381469727,2,128,reef-associated,of no interest,deep
-Ostorhinchus flavus,46518,Brassy cardinalfish,9.59000015258789,10,25,reef-associated,,fusiform
-Ostorhinchus moluccensis,8589,Moluccan cardinalfish,9.0,3,30,reef-associated,,deep
-Ostorhinchus norfolcensis,12659,Norfolk cardinalfish,15.0,,10,reef-associated,,deep
-Ostorhinchus pleuron,63447,Rib-bar cardinalfish,10.399999618530273,3,91,reef-associated,,deep
-Ostracion cubicum,6555,Yellow boxfish,45.0,1,280,reef-associated,minor commercial,deep
-Ostracion meleagris,6556,Spotted boxfish,25.0,0,30,reef-associated,subsistence fisheries,deep
-Ostracion rhinorhynchos,8288,Horn-nosed boxfish,35.0,35,50,reef-associated,of no interest,deep
-Otolithes ruber,4824,Tigertooth croaker,90.0,10,50,benthopelagic,commercial,fusiform
-Oxuderces dentatus,15823,,10.0,,,demersal,of no interest,elongated
-Oxyurichthys auchenolepis,59250,Scaly-nape tentacle goby,13.0,,,demersal,,elongated
-Oxyurichthys microlepis,9978,Maned goby,15.199999809265137,,75,demersal,minor commercial,fusiform
-Oxyurichthys paulae,51698,Jester goby,6.840000152587891,,,demersal,,elongated
-Oxyurichthys tentacularis,9979,,17.0,,,demersal,of no interest,elongated
-Pampus argenteus,491,Silver pomfret,60.0,5,110,benthopelagic,highly commercial,deep
-Pampus chinensis,8187,Chinese silver pomfret,40.0,10,,benthopelagic,minor commercial,deep
-Pampus cinereus,69458,Grey pomfret,15.850000381469727,,,benthopelagic,,deep
-Panna microdon,8310,Panna croaker,30.0,,,demersal,minor commercial,elongated
-Parablennius cyclops,56471,,,,,demersal,,elongated
-Parabothus polylepis,24400,Manyscaled flounder,15.0,59,64,demersal,,deep
-Paracentropogon longispinis,12043,Wispy waspfish,13.0,,70,demersal,of no interest,deep
-Parachaeturichthys polynema,23674,Taileyed goby,15.0,,,demersal,of no interest,fusiform
-Parapercis xanthozona,12668,Yellowbar sandperch,23.0,10,28,reef-associated,commercial,elongated
-Paramonacanthus choirocephalus,26659,Pig faced leather jacket,11.0,3,25,demersal,,deep
-Paramonacanthus nipponensis,7978,Japanese leatherjacket,15.0,1,30,reef-associated,,deep
-Paranibea semiluctuosa,8311,Half-mourning croaker,40.0,,,demersal,minor commercial,elongated
-Parapercis alboguttata,8188,Whitespot sandsmelt,27.0,50,120,demersal,,elongated
-Parapercis maculata,46429,Harlequin sandperch,20.0,5,100,reef-associated,,elongated
-Paraplagusia bilineata,522,Doublelined tonguesole,31.600000381469727,1,25,demersal,minor commercial,deep
-Parapocryptes rictuosus,25250,,15.0,,,demersal,of no interest,elongated
-Parascolopsis eriomma,5858,Swallowtail dwarf monocle bream,35.0,25,264,demersal,subsistence fisheries,fusiform
-Parastromateus niger,1947,Black pomfret,75.0,15,105,reef-associated,highly commercial,deep
-Paratrypauchen microcephalus,8214,Comb goby,18.0,0,10,demersal,minor commercial,elongated
-Pardachirus pavoninus,8271,Peacock sole,25.0,2,40,reef-associated,commercial,deep
-Parexocoetus brachypterus,1037,Sailfin flyingfish,20.0,0,20,pelagic-neritic,minor commercial,elongated
-Parexocoetus mento,4904,African sailfin flyingfish,11.0,0,20,pelagic-neritic,minor commercial,elongated
-Pelates quadrilineatus,7945,Fourlined terapon,30.0,0,20,reef-associated,minor commercial,fusiform
-Parupeneus cyclostomus,5990,Goldsaddle goatfish,50.0,0,125,reef-associated,commercial,fusiform
-Parupeneus heptacantha,5991,Cinnabar goatfish,36.0,12,350,reef-associated,commercial,fusiform
-Parupeneus indicus,5992,Indian goatfish,45.0,10,30,reef-associated,commercial,fusiform
-Parupeneus macronemus,7878,Longbarbel goatfish,40.0,3,40,reef-associated,commercial,fusiform
-Parupeneus margaritatus,46374,Pearly goatfish,23.0,1,55,reef-associated,bycatch,fusiform
-Parupeneus trifasciatus,5988,Doublebar goatfish,35.0,0,80,reef-associated,commercial,fusiform
-Pastinachus sephen,8203,Cowtail stingray,183.0,0,60,reef-associated,minor commercial,other
-Pateobatis jenkinsii,12589,Jenkins whipray,130.0,33,50,demersal,commercial,other
-Pegasus volitans,4609,Longtail seamouth,20.0,1,73,demersal,commercial,other
-Pellona dayi,1640,Day's pellona,13.5,0,50,pelagic-neritic,minor commercial,fusiform
-Pellona ditchela,1641,Indian pellona,16.0,6,55,pelagic-neritic,commercial,fusiform
-Pempheris mangula,25449,Indian sweeper,16.0,,20,demersal,,deep
-Pempheris molucca,8189,,15.0,,,reef-associated,,deep
-Pempheris nesogallica,67343,,13.859999656677246,,,pelagic-neritic,,deep
-Pennahia aneus,13664,Donkey croaker,30.0,,60,demersal,commercial,fusiform
-Pennahia ovata,16027,,18.0,23,62,benthopelagic,,fusiform
-Pentaprion longimanus,4448,Longfin mojarra,15.0,15,220,demersal,minor commercial,fusiform
-Periophthalmus barbarus,12803,Atlantic mudskipper,14.699999809265137,,,reef-associated,subsistence fisheries,fusiform
-Periophthalmus novemradiatus,7486,Pearse's mudskipper,10.0,,,demersal,of no interest,fusiform
-Perulibatrachus aquilonarius,64506,,23.649999618530273,10,30,benthopelagic,,elongated
-Petroscirtes breviceps,6073,Striped poison-fang blenny mimic,11.0,1,15,reef-associated,commercial,elongated
-Petroscirtes mitratus,6074,Floral blenny,8.5,0,8,reef-associated,commercial,elongated
-Petroscirtes variabilis,6076,Variable sabretooth blenny,15.0,1,10,reef-associated,,elongated
-Plicofollis argyropleuron,11739,Longsnouted catfish,50.0,,,demersal,,elongated
-Photopectoralis bindus,4449,Orangefin ponyfish,14.0,2,160,demersal,minor commercial,deep
-Phoxocampus belcheri,7742,Rock pipefish,7.199999809265137,0,25,reef-associated,,eel
-Physiculus argyropastus,60878,,16.0,,234,benthopelagic,,elongated
-Pinjalo lewisi,8430,Red pinjalo,50.0,20,150,reef-associated,minor commercial,fusiform
-Pinjalo pinjalo,196,Pinjalo,80.0,15,100,reef-associated,minor commercial,fusiform
-Pisodonophis boro,8055,Rice-paddy eel,100.0,0,10,demersal,minor commercial,eel
-Pisodonophis cancrivorus,8054,Longfin snake-eel,108.0,1,20,reef-associated,minor commercial,eel
-Planiliza carinata,13673,Keeled mullet,24.399999618530273,,,pelagic-neritic,commercial,fusiform
-Planiliza macrolepis,4816,Largescale mullet,60.0,10,,demersal,commercial,fusiform
-Planiliza parsia,4668,Goldspot mullet,23.5,10,,demersal,commercial,fusiform
-Planiliza subviridis,4819,Greenback mullet,40.0,0,5,demersal,commercial,fusiform
-Platax orbicularis,5737,Orbicular batfish,60.0,0,30,reef-associated,minor commercial,deep
-Platax pinnatus,5738,Dusky batfish,45.0,15,30,reef-associated,minor commercial,deep
-Platax teira,5739,Longfin batfish,70.0,3,25,reef-associated,minor commercial,deep
-Platycaranx chrysophrys,4441,Longnose trevally,72.0,10,90,reef-associated,commercial,deep
-Platycaranx malabaricus,4443,Malabar trevally,60.0,20,140,reef-associated,commercial,deep
-Platycephalus indicus,950,Bartail flathead,100.0,20,200,reef-associated,commercial,elongated
-Plectorhinchus albovittatus,6362,Two-striped sweetlips,100.0,2,50,reef-associated,commercial,fusiform
-Plectorhinchus ceylonensis,14299,Sri Lanka sweetlips,44.0,5,20,benthopelagic,commercial,fusiform
-Plectorhinchus diagrammus,6628,Striped sweetlips,40.0,,,reef-associated,commercial,deep
-Plectorhinchus gibbosus,6366,Harry hotlips,75.0,8,25,reef-associated,commercial,deep
-Plectorhinchus lineatus,6940,Yellowbanded sweetlips,72.0,1,50,reef-associated,minor commercial,fusiform
-Plectorhinchus pictus,8315,Trout sweetlips,83.0,20,200,reef-associated,commercial,deep
-Plectorhinchus schotaf,7706,Minstrel sweetlips,80.0,0,80,reef-associated,commercial,fusiform
-Plectorhinchus vittatus,25706,Oriental sweetlips,72.0,2,25,reef-associated,commercial,fusiform
-Plicofollis dussumieri,1287,Blacktip sea catfish,85.0,20,50,demersal,bycatch,fusiform
-Plicofollis layardi,1297,Thinspine sea catfish,49.20000076293945,20,50,demersal,minor commercial,fusiform
-Plotosus canius,8167,Gray eel-catfish,111.0999984741211,,,demersal,commercial,elongated
-Plotosus limbatus,5516,Darkfin eel catfish,50.0,,,demersal,minor commercial,fusiform
-Plotosus lineatus,4706,Striped eel catfish,35.20000076293945,1,60,reef-associated,commercial,fusiform
-Pogonoperca ocellata,53220,Indian soapfish,30.0,0,100,reef-associated,,fusiform
-Polydactylus microstoma,10355,Smallmouth threadfin,25.0,2,55,demersal,of no interest,deep
-Polydactylus sextarius,4470,Blackspot threadfin,30.0,16,73,demersal,commercial,deep
-Polynemus paradiseus,8318,Paradise threadfin,30.0,,25,demersal,commercial,fusiform
-Pomacanthus annularis,7902,Bluering angelfish,45.0,1,60,reef-associated,of no interest,deep
-Pomacanthus imperator,6504,Emperor angelfish,40.0,1,100,reef-associated,minor commercial,deep
-Pomacanthus semicirculatus,5663,Semicircle angelfish,40.0,1,40,reef-associated,minor commercial,deep
-Pomacentrus caeruleus,12486,Caerulean damsel,10.0,1,20,reef-associated,of no interest,fusiform
-Pomacentrus tripunctatus,8277,Threespot damsel,7.5,0,3,reef-associated,minor commercial,deep
-Pomadasys argenteus,399,Silver grunt,70.0,15,115,demersal,commercial,fusiform
-Pomadasys argyreus,4823,Bluecheek silver grunt,40.0,,,demersal,commercial,fusiform
-Pomadasys furcatus,7707,Banded grunter,50.0,10,20,reef-associated,commercial,fusiform
-Pomadasys guoraca,9909,,46.0,,,benthopelagic,,deep
-Pomadasys kaakan,6006,Javelin grunter,80.0,,75,reef-associated,commercial,fusiform
-Pomadasys maculatus,4447,Saddle grunt,59.29999923706055,20,110,reef-associated,commercial,fusiform
-Pomadasys stridens,7708,Striped piggy,20.0,,68,reef-associated,commercial,fusiform
-Priacanthus tayenus,4651,Purple-spotted bigeye,35.0,20,200,reef-associated,minor commercial,fusiform
-Pristiapogon fraenatus,5757,Bridled cardinalfish,11.0,3,50,reef-associated,of no interest,deep
-Pristipomoides filamentosus,201,Crimson jobfish,100.0,40,400,benthopelagic,highly commercial,elongated
-Pristipomoides typus,210,Sharptooth jobfish,70.0,40,120,demersal,minor commercial,fusiform
-Pristis zijsron,7956,Longcomb sawfish,730.0,5,70,demersal,commercial,elongated
-Pristotis obtusirostris,8127,Gulf damselfish,14.0,2,80,reef-associated,subsistence fisheries,fusiform
-Protonibea diacanthus,4571,Blackspotted croaker,,5,100,demersal,minor commercial,fusiform
-Psammogobius biocellatus,9946,Sleepy goby,19.799999237060547,0,3,benthopelagic,of no interest,fusiform
-Psammoperca waigiensis,8212,Waigieu seaperch,47.0,3,12,reef-associated,commercial,fusiform
-Psenes cyanophrys,3925,Freckled driftfish,23.0,20,550,bathypelagic,,deep
-Psettodes erumei,513,Indian halibut,64.0,1,100,demersal,commercial,fusiform
-Pseudalutarius nasicornis,7979,Rhinoceros leatherjacket,19.0,1,55,reef-associated,,fusiform
-Pseudamia amblyuroptera,4361,White-jawed cardinalfish,8.5,0,30,reef-associated,,elongated
-Pseudanthias marcia,27001,Marcia's anthias,16.0,14,30,reef-associated,,fusiform
-Pseudapocryptes elongatus,8409,,20.0,,,demersal,minor commercial,elongated
-Pseudetroplus maculatus,8703,Orange chromide,9.5,,,benthopelagic,commercial,deep
-Pseudobalistes flavimarginatus,6027,Yellowmargin triggerfish,60.0,2,80,reef-associated,commercial,deep
-Pseudogobius melanosticta,59873,Black-spotted snubnose goby,4.0,,,demersal,,elongated
-Pseudorhombus arsius,1325,Largetooth flounder,45.0,0,200,demersal,commercial,deep
-Pseudorhombus elevatus,1333,Deep flounder,37.5,7,200,demersal,commercial,deep
-Pseudorhombus javanicus,1335,Javan flounder,35.0,22,38,demersal,commercial,deep
-Pseudorhombus malayanus,1368,Malayan flounder,35.0,20,27,demersal,commercial,deep
-Pseudorhombus triocellatus,1377,Three spotted flounders,15.0,,17,demersal,commercial,deep
-Pseudosphromenus cupanus,11228,Spiketail paradisefish,7.5,,,benthopelagic,of no interest,fusiform
-Pseudotriacanthus strigilifer,8191,Long-spined tripodfish,25.0,2,110,demersal,minor commercial,deep
-Pteragogus flagellifer,8022,Cocktail wrasse,20.0,2,78,reef-associated,commercial,fusiform
-Ptereleotris cyanops,70056,,8.739999771118164,,,reef-associated,,elongated
-Pterocaesio chrysozona,932,Goldband fusilier,21.0,2,25,reef-associated,commercial,fusiform
-Pterocaesio pisang,936,Banana fusilier,21.0,1,100,reef-associated,commercial,fusiform
-Pterocaesio tile,939,Dark-banded fusilier,30.0,0,60,reef-associated,commercial,fusiform
-Pteroidichthys amboinensis,23889,Ambon scorpionfish,12.0,3,43,demersal,,fusiform
-Pterois miles,7797,Devil firefish,43.0,0,85,reef-associated,commercial,fusiform
-Pterois russelii,6404,Plaintail turkeyfish,30.0,15,60,reef-associated,minor commercial,fusiform
-Pterois volitans,5195,Red lionfish,45.70000076293945,2,55,reef-associated,commercial,fusiform
-Pterotolithus maculatus,8393,Blotched tiger-toothed croaker,45.0,10,100,benthopelagic,minor commercial,elongated
-Puntius amphibius,24092,Scarlet-banded barb,20.0,,,benthopelagic,subsistence fisheries,fusiform
-Puntius sophore,10137,Pool barb,20.0,,,benthopelagic,commercial,fusiform
-Rachycentron canadum,3542,Cobia,200.0,0,1200,reef-associated,minor commercial,elongated
-Ranzania laevis,1750,Slender sunfish,100.0,1,140,pelagic-oceanic,bycatch,deep
-Rastrelliger brachysoma,109,Short mackerel,34.5,15,200,pelagic-neritic,highly commercial,fusiform
-Rastrelliger faughni,110,Island mackerel,24.0,2,150,pelagic-neritic,commercial,fusiform
-Rastrelliger kanagurta,111,Indian mackerel,36.0,20,90,pelagic-neritic,highly commercial,fusiform
-Rhabdosargus sarba,5368,Goldlined seabream,80.0,0,60,reef-associated,commercial,deep
-Rhina ancylostomus,8729,Bowmouth guitarfish,300.0,3,90,reef-associated,commercial,elongated
-Rhincodon typus,2081,Whale shark,1700.0,0,1928,pelagic-oceanic,commercial,elongated
-Rhinecanthus rectangulus,5840,Wedgetail triggerfish,30.0,0,20,reef-associated,minor commercial,deep
-Rhinobatos annandalei,23163,Annandale's guitarfish,89.0,40,90,demersal,,elongated
-Rhinobatos lionotus,13147,Smoothback guitarfish,75.0,70,76,demersal,minor commercial,elongated
-Rhinobatos schlegelii,7969,Brown guitarfish,100.0,,200,demersal,commercial,elongated
-Rhinoptera javanica,7971,Flapnose ray,165.0,,,reef-associated,commercial,other
-Rhizoprionodon acutus,899,Milk shark,175.0,1,200,benthopelagic,commercial,fusiform
-Rhizoprionodon oligolinx,902,Grey sharpnose shark,84.5,0,36,reef-associated,commercial,fusiform
-Rhynchobatus djiddensis,5503,Giant guitarfish,310.0,1,75,reef-associated,commercial,elongated
-Rhynchorhamphus georgii,4666,Long billed half beak,31.0,0,,pelagic-neritic,minor commercial,elongated
-Rhynchorhamphus malabaricus,25000,Malabar halfbeak,35.0,0,,pelagic-neritic,commercial,elongated
-Richardsonichthys leucogaster,12897,Whiteface waspfish,10.0,8,90,reef-associated,,deep
-Samaris cristatus,8290,Cockatoo righteye flounder,22.299999237060547,20,114,demersal,commercial,deep
-Sarda orientalis,114,Striped bonito,102.0,1,167,pelagic-neritic,minor commercial,fusiform
-Sardinella albella,1502,White sardinella,15.0,0,50,pelagic-neritic,commercial,fusiform
-Sardinella fimbriata,1507,Fringescale sardinella,19.0,0,50,pelagic-neritic,commercial,fusiform
-Sardinella gibbosa,1508,Goldstripe sardinella,29.600000381469727,10,70,pelagic-neritic,highly commercial,fusiform
-Sardinella longiceps,1511,Indian oil sardine,23.0,20,200,pelagic-neritic,highly commercial,fusiform
-Sargocentron praslin,7714,Dark-striped squirrelfish,32.0,1,20,reef-associated,minor commercial,fusiform
-Sargocentron rubrum,6625,Redcoat,32.0,1,84,reef-associated,minor commercial,fusiform
-Saurida gracilis,4534,Gracile lizardfish,32.0,0,135,reef-associated,commercial,elongated
-Saurida lessepsianus,67904,,28.219999313354492,20,200,benthopelagic,bycatch,elongated
-Scolecenchelys macroptera,7289,Narrow worm eel,27.5,0,33,reef-associated,,eel
-Saurida nebulosa,8119,Clouded lizardfish,16.5,0,100,reef-associated,commercial,elongated
-Saurida tumbil,6479,Greater lizardfish,60.0,,700,reef-associated,commercial,elongated
-Saurida undosquamis,1055,Brushtooth lizardfish,50.0,1,350,reef-associated,minor commercial,elongated
-Sauromuraenesox vorax,67024,,41.5,,,benthopelagic,,eel
-Scartelaos histophorus,7487,Walking goby,14.0,,,demersal,minor commercial,elongated
-Scartella emarginata,16966,Maned blenny,10.0,,,demersal,commercial,fusiform
-Scarus dubius,4967,Regal parrot,35.599998474121094,1,20,reef-associated,of no interest,fusiform
-Scarus ferrugineus,14380,Rusty parrotfish,41.0,1,60,reef-associated,commercial,fusiform
-Scarus ghobban,5548,Blue-barred parrotfish,75.0,1,90,reef-associated,commercial,fusiform
-Scarus quoyi,5554,Quoy's parrotfish,40.0,2,18,reef-associated,commercial,elongated
-Scatophagus argus,4698,Spotted scat,45.0,0,5,demersal,minor commercial,deep
-Scoliodon laticaudus,906,Spadenose shark,100.0,10,13,demersal,commercial,fusiform
-Scolopsis aurata,5884,Yellowstripe monocle bream,26.0,1,30,reef-associated,subsistence fisheries,fusiform
-Scolopsis bimaculata,5886,Thumbprint monocle bream,31.0,,60,reef-associated,minor commercial,fusiform
-Scolopsis curite,70504,,,,,reef-associated,,fusiform
-Scolopsis taeniata,5889,Black-streaked monocle bream,36.0,20,50,reef-associated,subsistence fisheries,fusiform
-Scolopsis vosmeri,5883,Whitecheek monocle bream,17.309999465942383,2,25,reef-associated,commercial,fusiform
-Scolopsis xenochrous,5882,Oblique-barred monocle bream,22.0,5,50,reef-associated,subsistence fisheries,fusiform
-Scomberoides commersonnianus,1950,Talang queenfish,120.0,,50,reef-associated,minor commercial,fusiform
-Scomberoides lysan,1951,Doublespotted queenfish,110.0,0,100,reef-associated,minor commercial,fusiform
-Scomberoides tala,1952,Barred queenfish,70.0,10,13,reef-associated,minor commercial,fusiform
-Scomberoides tol,1953,Needlescaled queenfish,60.0,20,50,reef-associated,minor commercial,fusiform
-Scomberomorus commerson,121,Narrow-barred Spanish mackerel,240.0,10,70,pelagic-neritic,highly commercial,fusiform
-Scomberomorus guttatus,123,Indo-Pacific king mackerel,81.5,15,200,pelagic-neritic,highly commercial,fusiform
-Scomberomorus lineolatus,125,Streaked seerfish,94.0,,,pelagic-neritic,commercial,fusiform
-Scorpaena cardinalis,46983,Eastern red scorpionfish,40.5,0,154,reef-associated,,deep
-Scorpaenopsis neglecta,12555,Yellowfin scorpionfish,19.0,0,40,demersal,of no interest,fusiform
-Scorpaenopsis ramaraoi,59506,Rama Rao's scorpionfish,20.799999237060547,1,60,demersal,,fusiform
-Scorpaenopsis venosa,7919,Raggy scorpionfish,25.0,2,95,reef-associated,,fusiform
-Scyris indica,10,Indian threadfish,165.0,20,100,reef-associated,commercial,deep
-Selar crumenophthalmus,387,Bigeye scad,70.0,0,170,reef-associated,highly commercial,fusiform
-Selaroides leptolepis,388,Yellowstripe scad,22.0,1,50,reef-associated,commercial,fusiform
-Seriolina nigrofasciata,1962,Blackbanded trevally,77.5,20,150,reef-associated,minor commercial,deep
-Sorsogona melanoptera,46369,Obscure flathead,14.5,15,117,demersal,,elongated
-Setipinna taty,611,Scaly hairfin anchovy,15.300000190734863,0,50,pelagic-neritic,minor commercial,fusiform
-Siganus canaliculatus,4456,White-spotted spinefoot,40.0,1,50,reef-associated,commercial,fusiform
-Siganus javus,4618,Streaked spinefoot,53.0,0,20,reef-associated,commercial,deep
-Siganus lineatus,4625,Golden-lined spinefoot,43.0,0,25,reef-associated,commercial,fusiform
-Sillaginopodys chondropus,8006,Clubfoot sillago,35.0,0,5,demersal,commercial,elongated
-Sillaginopsis panijus,402,Flathead sillago,44.0,,,demersal,commercial,elongated
-Sillago sihama,4544,Silver sillago,31.0,0,60,reef-associated,commercial,elongated
-Sillago soringa,8537,Soringa sillago,15.0,5,30,demersal,of no interest,elongated
-Sillago vincenti,8319,Vincent's sillago,30.0,0,10,demersal,minor commercial,elongated
-Sirembo imberbis,8193,Golden cusk,20.0,100,200,demersal,minor commercial,elongated
-Sirembo jerdoni,10527,Brown-banded cusk-eel,12.5,,,demersal,minor commercial,eel
-Solea elongata,14394,Elongate sole,30.0,8,28,demersal,commercial,deep
-Solea ovata,14391,Ovate sole,10.0,,,demersal,commercial,deep
-Sufflamen chrysopterum,5842,Halfmoon triggerfish,30.0,0,80,reef-associated,minor commercial,deep
-Sufflamen fraenatum,1312,Masked triggerfish,38.0,8,186,reef-associated,minor commercial,deep
-Sunagocia carbunculus,15241,Papillose flathead,40.0,,,demersal,of no interest,elongated
-Synaptura albomaculata,25291,Kaup's sole,30.0,,,demersal,of no interest,deep
-Synaptura commersonnii,14395,Commerson's sole,36.0,,,demersal,commercial,deep
-Sphyraena barracuda,1235,Great barracuda,200.0,0,100,reef-associated,minor commercial,elongated
-Sphyraena forsteri,5734,Bigeye barracuda,92.30000305175781,6,300,reef-associated,commercial,elongated
-Sphyraena jello,4827,Pickhandle barracuda,150.0,20,200,reef-associated,commercial,elongated
-Sphyraena obtusata,4493,Obtuse barracuda,55.0,5,200,reef-associated,commercial,elongated
-Sphyraena pinguis,13001,Red barracuda,50.0,3,6,pelagic-neritic,highly commercial,elongated
-Sphyraena putnamae,7938,Sawtooth barracuda,90.0,3,20,reef-associated,commercial,elongated
-Sphyrna lewini,912,Scalloped hammerhead,430.0,0,1043,pelagic-oceanic,commercial,elongated
-Sphyrna zygaena,917,Smooth hammerhead,500.0,0,200,pelagic-oceanic,commercial,elongated
-Trichopodus trichopterus,4675,Three spot gourami,15.0,,,benthopelagic,minor commercial,deep
-Tripodichthys angustifrons,15228,Black-flag tripodfish,20.0,,15,demersal,subsistence fisheries,deep
-Trypauchen vagina,4897,,22.0,,,demersal,minor commercial,elongated
-Turrum coeruleopinnatum,1924,Coastal trevally,41.0,1,60,reef-associated,minor commercial,deep
-Turrum fulvoguttatum,1926,Yellowspotted trevally,120.0,,100,reef-associated,commercial,fusiform
-Tylosurus crocodilus,977,Hound needlefish,150.0,0,13,reef-associated,commercial,elongated
-Tylosurus melanotus,1317,Keeljaw needlefish,100.0,0,1,reef-associated,commercial,elongated
-Upeneus guttatus,62425,Twotone goatfish,16.0,8,165,demersal,,fusiform
-Upeneus japonicus,7879,Japanese goatfish,28.0,4,200,reef-associated,minor commercial,fusiform
-Valenciennea wardii,12615,Ward's sleeper,15.0,5,88,reef-associated,commercial,elongated
-Upeneus luzonius,10546,Dark-barred goatfish,20.0,,,demersal,,fusiform
-Upeneus moluccensis,4444,Goldband goatfish,22.5,10,120,reef-associated,commercial,fusiform
-Upeneus oligospilus,65413,Shortfin goatfish,17.0,0,13,reef-associated,,fusiform
-Upeneus sulphureus,4445,Sulphur goatfish,23.0,10,90,demersal,minor commercial,fusiform
-Upeneus supravittatus,65411,Longfin goatfish,14.0,,40,reef-associated,,fusiform
-Upeneus taeniopterus,5995,Bandtail goatfish,33.0,1,50,reef-associated,commercial,fusiform
-Upeneus tragula,5443,Freckled goatfish,30.0,0,42,reef-associated,commercial,fusiform
-Upeneus vittatus,4821,Striped goatfish,28.0,5,100,reef-associated,commercial,fusiform
-Uranoscopus affinis,56512,,8.069999694824219,240,250,benthopelagic,,elongated
-Uranoscopus archionema,7951,,33.0,60,300,benthopelagic,commercial,elongated
-Uranoscopus cognatus,10549,Two-spined yellow-tail stargazer,16.5,,,demersal,bycatch,elongated
-Uranoscopus guttatus,56494,Dollfus' stargrazer,29.799999237060547,50,55,demersal,,elongated
-Uranoscopus marmoratus,56529,,28.200000762939453,,,demersal,,elongated
-Uraspis helvola,1983,Whitetongue jack,58.0,50,300,reef-associated,minor commercial,fusiform
-Uraspis uraspis,1984,Whitemouth jack,28.0,20,140,reef-associated,minor commercial,fusiform
-Uroconger lepturus,7590,Slender conger,52.0,18,760,demersal,commercial,eel
-Variola albimarginata,6478,White-edged lyretail,65.0,4,200,reef-associated,subsistence fisheries,fusiform
-Variola louti,5354,Yellow-edged lyretail,83.0,3,300,reef-associated,commercial,fusiform
-Velifer hypselopterus,10283,Sailfin velifer,40.0,,110,demersal,minor commercial,deep
-Wallago attu,10243,Wallago,240.0,,,demersal,commercial,elongated
-Xanthichthys ringens,4285,Sargassum triggerfish,25.0,25,80,reef-associated,minor commercial,deep
-Xenentodon cancila,10124,Freshwater garfish,40.0,0,2,pelagic-neritic,minor commercial,elongated
-Xiphasia setifer,7563,Hairtail blenny,53.0,2,1190,benthopelagic,commercial,eel
-Xiphias gladius,226,Swordfish,455.0,0,2878,pelagic-oceanic,commercial,elongated
-Xyrichtys novacula,4581,Pearly razorfish,38.0,1,90,reef-associated,minor commercial,elongated
-Xyrichtys rajagopalani,59653,,,,,demersal,,elongated
-Yongeichthys criniger,49161,,15.0,,,demersal,,fusiform
-Zanclus cornutus,5950,Moorish idol,23.0,0,182,reef-associated,subsistence fisheries,deep
-Zebrasoma velifer,1266,Sailfin tang,40.0,0,45,reef-associated,minor commercial,deep
-Zebrias quagga,8194,Fringefin zebra sole,15.0,,,demersal,commercial,deep
-Zebrias synapturoides,14397,Indian zebra sole,15.0,43,125,demersal,commercial,deep
+scientific_name,fishbase_spec_code,fb_name,max_length_cm,depth_min_m,depth_max_m,habitat,fishery_importance,body_shape,waters
+Abalistes stellatus,9,Starry triggerfish,60.0,7,350,demersal,commercial,deep,marine
+Abantennarius coccineus,5402,Scarlet frogfish,13.0,10,75,reef-associated,of no interest,deep,marine
+Ablennes hians,972,Flat needlefish,140.0,0,3,reef-associated,minor commercial,elongated,"brackish,marine"
+Abudefduf bengalensis,6517,Bengal sergeant,17.0,1,6,reef-associated,minor commercial,deep,marine
+Abudefduf notatus,5686,Yellowtail sergeant,17.0,1,12,reef-associated,of no interest,deep,marine
+Abudefduf saxatilis,1119,Sergeant-major,22.899999618530273,0,20,reef-associated,minor commercial,deep,marine
+Abudefduf septemfasciatus,5687,Banded sergeant,23.0,0,20,reef-associated,minor commercial,deep,marine
+Abudefduf sexfasciatus,5688,Scissortail sergeant,19.0,1,20,reef-associated,minor commercial,deep,marine
+Abudefduf sordidus,5689,Blackspot sergeant,24.0,0,3,reef-associated,minor commercial,deep,"brackish,marine"
+Abudefduf vaigiensis,6630,Indo-Pacific sergeant,20.0,0,15,reef-associated,subsistence fisheries,deep,marine
+Acanthocepola abbreviata,10354,Bandfish,30.0,10,80,benthopelagic,bycatch,elongated,marine
+Acanthocepola indica,9216,,55.0,50,100,benthopelagic,bycatch,eel,marine
+Acanthocybium solandri,89,Wahoo,250.0,0,20,pelagic-oceanic,commercial,elongated,marine
+Acanthopagrus berda,5526,Goldsilk seabream,90.0,,50,demersal,commercial,deep,"fresh,brackish,marine"
+Acanthopagrus latus,6356,Yellowfin seabream,40.0,,,demersal,commercial,deep,"fresh,brackish,marine"
+Acanthopagrus pacificus,65896,Pacific seabream,50.0,,,pelagic-neritic,commercial,fusiform,"brackish,marine"
+Acanthoplesiops indicus,8004,Scottie,5.0,1,7,demersal,of no interest,elongated,marine
+Acanthostracion quadricornis,92,Scrawled cowfish,55.0,1,80,reef-associated,minor commercial,deep,marine
+Acanthurus bariene,4307,Blackspot surgeonfish,50.0,6,50,reef-associated,commercial,deep,marine
+Acanthurus blochii,4750,Ringtail surgeonfish,45.0,2,15,reef-associated,commercial,deep,marine
+Acanthurus gahhm,17471,Black surgeonfish,40.0,5,50,reef-associated,commercial,deep,marine
+Acanthurus leucosternon,1257,Powderblue surgeonfish,54.0,0,25,reef-associated,minor commercial,deep,marine
+Acanthurus lineatus,1258,Lined surgeonfish,38.0,0,15,reef-associated,commercial,deep,marine
+Acanthurus mata,1255,Elongate surgeonfish,50.0,5,100,reef-associated,commercial,deep,marine
+Acanthurus nigricauda,4747,Epaulette surgeonfish,45.29999923706055,0,30,reef-associated,commercial,deep,"brackish,marine"
+Acanthurus nigrofuscus,4739,Brown surgeonfish,21.0,0,25,reef-associated,commercial,deep,marine
+Acanthurus pyroferus,4742,Mimic surgeonfish,29.0,0,60,reef-associated,commercial,deep,marine
+Acanthurus tennentii,1259,Doubleband surgeonfish,31.0,1,40,reef-associated,commercial,deep,marine
+Acanthurus triostegus,1260,Convict surgeonfish,27.0,0,90,reef-associated,commercial,deep,marine
+Acanthurus xanthopterus,1261,Yellowfin surgeonfish,70.0,1,100,reef-associated,minor commercial,deep,marine
+Acentrogobius ennorensis,56720,,5.800000190734863,,,demersal,,elongated,"brackish,marine"
+Acentrogobius griseus,25229,Grey goby,8.0,,,demersal,of no interest,elongated,"fresh,brackish,marine"
+Acentrogobius janthinopterus,23581,Robust mangrove goby,12.5,,,reef-associated,,elongated,"fresh,brackish,marine"
+Acentrogobius viridipunctatus,15776,Spotted green goby,16.5,,,demersal,of no interest,elongated,"fresh,brackish,marine"
+Aetomylaeus maculatus,12594,Mottled eagle ray,200.0,1,18,reef-associated,minor commercial,other,"brackish,marine"
+Aetomylaeus nichofii,10120,Banded eagle ray,65.0,1,100,demersal,minor commercial,other,"brackish,marine"
+Acroteriobatus variegatus,57445,Stripenose guitarfish,75.0,10,40,demersal,,elongated,marine
+Aesopia cornuta,7850,Unicorn sole,25.0,8,100,reef-associated,commercial,deep,marine
+Aethaloperca rogaa,6441,Redmouth grouper,60.0,3,60,reef-associated,minor commercial,deep,marine
+Aetobatus flagellum,8973,Longheaded eagle ray,72.0,,,benthopelagic,minor commercial,other,"brackish,marine"
+Aetobatus narinari,1250,Whitespotted eagle ray,230.0,1,80,benthopelagic,minor commercial,other,"brackish,marine"
+Aetobatus ocellatus,12600,Ocellated eagle ray,300.0,1,100,benthopelagic,commercial,other,"brackish,marine"
+Albula argentea,58326,Longjaw bonefish,70.0,0,90,demersal,,fusiform,marine
+Amblygobius semicinctus,25417,Halfbarred goby,11.0,1,20,reef-associated,,fusiform,"brackish,marine"
+Alectis ciliaris,988,African pompano,150.0,60,100,reef-associated,minor commercial,deep,marine
+Alepes djedaba,1889,Shrimp scad,40.0,,,reef-associated,commercial,fusiform,marine
+Alepes kleinii,1903,Razorbelly scad,18.200000762939453,5,100,reef-associated,minor commercial,fusiform,marine
+Alepes melanoptera,1890,Blackfin scad,25.0,,,pelagic-neritic,minor commercial,fusiform,"brackish,marine"
+Alepes vari,1891,Herring scad,61.0,0,10,pelagic-neritic,minor commercial,fusiform,"brackish,marine"
+Allenbatrachus grunniens,6391,Grunting toadfish,30.0,,,demersal,of no interest,elongated,"brackish,marine"
+Alopias pelagicus,5891,Pelagic thresher,428.0,0,300,pelagic-oceanic,commercial,fusiform,marine
+Alopias superciliosus,2534,Bigeye thresher,488.0,0,730,pelagic-oceanic,commercial,fusiform,marine
+Alopias vulpinus,2535,Thresher,573.2999877929688,0,650,pelagic-oceanic,commercial,fusiform,marine
+Aluterus monoceros,4274,Unicorn leatherjacket filefish,76.19999694824219,1,80,reef-associated,commercial,deep,marine
+Aluterus scriptus,4275,Scrawled Filefish,110.0,3,120,reef-associated,commercial,deep,marine
+Ambassis ambassis,61467,Commerson's glassy,15.0,,,demersal,,deep,"fresh,brackish,marine"
+Ambassis dussumieri,9899,Malabar glassy perchlet,10.0,,,demersal,of no interest,fusiform,"fresh,brackish,marine"
+Ambassis gymnocephalus,4806,Bald glassy,16.0,,,demersal,minor commercial,fusiform,"fresh,brackish,marine"
+Ambassis nalua,15133,Scalloped perchlet,12.5,,,demersal,,fusiform,"fresh,brackish,marine"
+Ambassis vachellii,15135,Vachelli's glass perchlet,6.5,,,demersal,,fusiform,"fresh,brackish,marine"
+Amblychaeturichthys sciistius,15856,,9.199999809265137,0,,demersal,minor commercial,elongated,marine
+Amblycirrhitus pinos,3655,Redspotted hawkfish,9.5,2,46,reef-associated,commercial,fusiform,marine
+Amblyeleotris fontanesii,7230,Giant prawn-goby,25.0,5,30,reef-associated,commercial,elongated,"brackish,marine"
+Amblyeleotris gymnocephala,11614,Masked shrimpgoby,14.0,5,35,reef-associated,of no interest,elongated,"brackish,marine"
+Amblygaster clupeoides,1499,Bleeker smoothbelly sardinella,27.600000381469727,0,50,reef-associated,commercial,fusiform,marine
+Amblygaster sirm,1501,Spotted sardinella,27.0,10,75,reef-associated,commercial,fusiform,"brackish,marine"
+Amblyrhynchote honckenii,8071,Evileye blaasop,30.0,0,400,reef-associated,of no interest,deep,"brackish,marine"
+Amphiprion clarkii,5448,Yellowtail clownfish,15.0,1,70,reef-associated,subsistence fisheries,deep,marine
+Amphiprion sebae,11846,Sebae anemonefish,16.0,2,25,reef-associated,commercial,fusiform,marine
+Anabas testudineus,495,Climbing perch,25.0,0,,demersal,commercial,fusiform,"fresh,brackish"
+Anacanthus barbatus,8178,Bearded leatherjacket,35.0,2,20,reef-associated,minor commercial,elongated,"brackish,marine"
+Apogonichthyoides gardineri,58154,,4.400000095367432,,,reef-associated,,fusiform,marine
+Apogonichthyoides nigripinnis,8012,Bullseye,10.0,1,50,reef-associated,,deep,marine
+Apogonichthyoides taeniatus,127,Twobelt cardinal,17.0,5,20,reef-associated,,deep,marine
+Apogonichthyoides uninotatus,59764,Onespot cardinalfish,5.5,0,10,pelagic-neritic,,deep,marine
+Anguilla bengalensis,1272,Indian mottled eel,200.0,,,benthopelagic,commercial,eel,"fresh,brackish,marine"
+Anguilla bicolor,1274,Indonesian shortfin eel,123.0,,,demersal,minor commercial,eel,"fresh,brackish,marine"
+Anguilla marmorata,1275,Giant mottled eel,70.0,0,3000,demersal,commercial,eel,"fresh,brackish,marine"
+Anodontostoma chacunda,1619,Chacunda gizzard shad,22.0,0,50,pelagic-neritic,commercial,fusiform,"fresh,brackish,marine"
+Anoxypristis cuspidata,8211,Pointed sawfish,470.0,0,40,benthopelagic,commercial,elongated,"fresh,brackish,marine"
+Antennarius hispidus,8074,Shaggy angler,20.0,0,90,reef-associated,,deep,marine
+Antennarius indicus,23738,Indian frogfish,23.0,,,reef-associated,,deep,marine
+Aphareus rutilans,83,Rusty jobfish,110.0,100,330,reef-associated,commercial,fusiform,marine
+Apistus carinatus,6383,Ocellated waspfish,20.0,14,60,demersal,minor commercial,fusiform,marine
+Stegastes lacrymatus,5712,Whitespotted devil,10.0,0,40,reef-associated,of no interest,deep,marine
+Stegastes lividus,58951,Marquesan gregory,11.0,0,5,reef-associated,,deep,marine
+Stegostoma tigrinum,5374,Zebra shark,354.0,0,90,reef-associated,minor commercial,elongated,"brackish,marine"
+Stethojulis interrupta,6633,Cutribbon wrasse,15.600000381469727,,18,reef-associated,of no interest,fusiform,marine
+Stethojulis trilineata,6622,Three-lined rainbowfish,16.5,0,20,reef-associated,subsistence fisheries,fusiform,marine
+Stolephorus commersonnii,566,Commerson's anchovy,11.229999542236328,0,50,pelagic-neritic,commercial,elongated,"brackish,marine"
+Stolephorus indicus,569,Indian anchovy,15.5,20,50,pelagic-neritic,commercial,elongated,"brackish,marine"
+Stolephorus insularis,571,Hardenberg's anchovy,8.0,0,50,pelagic-neritic,commercial,elongated,"brackish,marine"
+Stolephorus tamilensis,70037,Tamil anchovy,5.363999843597412,,,pelagic-neritic,commercial,elongated,marine
+Strongylura incisa,8121,Reef needlefish,100.0,0,3,reef-associated,subsistence fisheries,elongated,marine
+Strongylura leiurus,1315,Banded needlefish,100.0,0,3,reef-associated,commercial,elongated,"brackish,marine"
+Strongylura strongylura,1316,Spottail needlefish,40.0,5,25,pelagic-neritic,commercial,elongated,"brackish,marine"
+Strophidon sathete,8595,Slender giant moray,400.0,0,15,reef-associated,minor commercial,eel,"fresh,brackish,marine"
+Synanceia verrucosa,5825,Stonefish,40.0,0,30,reef-associated,minor commercial,fusiform,marine
+Synchiropus lineolatus,58300,Indian ornate dragonet,5.300000190734863,15,27,demersal,,elongated,marine
+Synchiropus orientalis,61609,,,,,demersal,,elongated,marine
+Syngnathoides biaculeatus,5980,Alligator pipefish,29.0,0,10,reef-associated,commercial,eel,marine
+Takifugu oblongus,8301,Lattice blaasop,40.0,,,demersal,of potential interest,deep,"brackish,marine"
+Synodus dermatogenys,12620,Sand lizardfish,24.0,1,91,reef-associated,,elongated,marine
+Synodus indicus,7942,Indian lizardfish,33.0,20,100,reef-associated,commercial,elongated,marine
+Synodus sageneus,10734,Speartoothed grinner,26.0,12,30,demersal,commercial,elongated,marine
+Systomus sarana,13197,Olive barb,42.0,,,benthopelagic,minor commercial,fusiform,"fresh,brackish"
+Taeniamia fucata,5776,Orangelined cardinalfish,10.0,2,60,reef-associated,,deep,marine
+Taeniamia macroptera,59188,Dusky-tailed cardinalfish,9.5,2,20,reef-associated,,deep,marine
+Taenioides gracilis,10004,Slender eel goby,30.0,,,demersal,commercial,eel,"fresh,brackish"
+Taeniurops meyeni,6482,Round ribbontail ray,330.0,1,500,reef-associated,commercial,other,marine
+Telatrygon zugei,8205,Pale-edged stingray,29.0,,,demersal,minor commercial,other,"brackish,marine"
+Tenualosa ilisha,1596,Hilsa shad,60.0,,200,pelagic-neritic,minor commercial,fusiform,"fresh,brackish,marine"
+Tenualosa toli,1600,Toli shad,60.0,10,,pelagic-neritic,highly commercial,fusiform,"fresh,brackish,marine"
+Terapon jarbua,4458,Jarbua terapon,36.0,20,350,demersal,minor commercial,fusiform,"fresh,brackish,marine"
+Terapon puta,7946,Small-scaled terapon,30.0,0,30,benthopelagic,minor commercial,elongated,"fresh,brackish,marine"
+Terapon theraps,4829,Largescaled terapon,30.0,,10,reef-associated,minor commercial,fusiform,"fresh,brackish,marine"
+Tetraroge nigra,11765,,13.5,,,demersal,of no interest,fusiform,"fresh,brackish,marine"
+Tetrosomus gibbosus,8129,Humpback turretfish,30.0,37,110,reef-associated,minor commercial,deep,marine
+Thalassoma hardwicke,5643,Sixbar wrasse,25.0,0,15,reef-associated,minor commercial,fusiform,marine
+Thalassoma jansenii,5644,Jansen's wrasse,20.0,1,15,reef-associated,commercial,fusiform,marine
+Thalassoma lunare,5645,Moon wrasse,45.0,1,20,reef-associated,minor commercial,fusiform,marine
+Thrissina vitrirostris,602,Orangemouth anchovy,22.0,0,50,pelagic-neritic,minor commercial,elongated,"brackish,marine"
+Thryssa dussumieri,586,Dussumier's thryssa,11.0,0,50,pelagic-neritic,commercial,elongated,"brackish,marine"
+Thryssa hamiltonii,589,Hamilton's thryssa,27.0,10,13,pelagic-neritic,commercial,fusiform,"fresh,brackish,marine"
+Thryssa malabarica,592,Malabar thryssa,17.5,0,50,pelagic-neritic,commercial,elongated,"brackish,marine"
+Thryssa mystax,594,Moustached thryssa,19.0,0,50,pelagic-oceanic,commercial,fusiform,"brackish,marine"
+Thryssa polybranchialis,595,Humphead thryssa,19.100000381469727,,,pelagic-neritic,subsistence fisheries,elongated,marine
+Thryssa purava,596,Oblique-jaw thryssa,15.5,0,50,pelagic-neritic,minor commercial,elongated,"brackish,marine"
+Thryssa setirostris,599,Longjaw thryssa,18.0,1,20,pelagic-neritic,minor commercial,fusiform,"brackish,marine"
+Thunnus albacares,143,Yellowfin tuna,239.0,1,1602,pelagic-oceanic,highly commercial,fusiform,"brackish,marine"
+Thunnus obesus,146,Bigeye tuna,250.0,0,1500,pelagic-oceanic,highly commercial,fusiform,marine
+Thunnus tonggol,148,Longtail tuna,145.0,10,,pelagic-neritic,highly commercial,fusiform,marine
+Thysanophrys celebica,15242,Celebes flathead,20.0,10,45,demersal,of no interest,elongated,marine
+Thysanophrys chiltonae,12902,Longsnout flathead,25.0,0,100,reef-associated,subsistence fisheries,fusiform,marine
+Torpedo panthera,27060,Panther electric ray,100.0,1,350,demersal,bycatch,other,marine
+Torpedo sinuspersici,7970,Variable torpedo ray,130.0,1,200,reef-associated,bycatch,other,"brackish,marine"
+Torquigener brevipinnis,10569,,13.5,20,100,demersal,of no interest,fusiform,marine
+Torquigener hypselogeneion,8307,Orange-spotted toadfish,13.0,18,22,demersal,of no interest,fusiform,"brackish,marine"
+Trachicephalus uranoscopus,59086,Stargazing stonefish,10.0,2,25,demersal,minor commercial,deep,"brackish,marine"
+Trachinocephalus myops,2724,Snakefish,32.599998474121094,0,400,reef-associated,minor commercial,elongated,marine
+Trachinocephalus trachinus,69559,,22.799999237060547,3,388,reef-associated,,elongated,"brackish,marine"
+Trachinotus baillonii,1978,Small spotted dart,60.0,0,3,reef-associated,minor commercial,fusiform,"brackish,marine"
+Trachinotus blochii,1963,Snubnose pompano,110.0,1,7,reef-associated,minor commercial,deep,"brackish,marine"
+Trachinotus botla,1965,Largespotted dart,75.0,,,reef-associated,minor commercial,fusiform,"brackish,marine"
+Trachinotus mookalee,1964,Indian pompano,90.0,,,demersal,minor commercial,deep,marine
+Trachyrhamphus bicoarctatus,5981,Double-ended pipefish,40.0,1,42,reef-associated,,eel,marine
+Trachyrhamphus longirostris,23124,Straightstick pipefish,40.0,16,91,demersal,bycatch,eel,marine
+Trachyrhamphus serratus,23123,,30.0,,,reef-associated,,eel,marine
+Triacanthus biaculeatus,4562,Short-nosed tripodfish,30.0,0,60,demersal,minor commercial,deep,"brackish,marine"
+Triacanthus nieuhofii,10570,Silver tripodfish,28.0,,,demersal,minor commercial,deep,marine
+Trichiurus lepturus,1288,Largehead hairtail,234.0,0,589,benthopelagic,highly commercial,eel,"brackish,marine"
+Trichogaster fasciata,4770,Banded gourami,12.5,,,benthopelagic,minor commercial,deep,fresh
+Aplocheilus parvus,11287,Dwarf panchax,6.25,,,benthopelagic,of no interest,elongated,"fresh,brackish"
+Apogon coccineus,5752,Ruby cardinalfish,6.0,8,35,reef-associated,commercial,fusiform,marine
+Apogonichthyoides atripes,60369,Bulls-eye cardinalfish,9.0,6,30,demersal,,deep,marine
+Apolemichthys xanthotis,10940,Yellow-ear angelfish,20.0,10,35,reef-associated,commercial,deep,marine
+Apolemichthys xanthurus,10943,Yellowtail angelfish,15.0,5,25,reef-associated,commercial,deep,marine
+Aprion virescens,84,Green jobfish,112.0,0,180,reef-associated,highly commercial,fusiform,marine
+Archamia bleekeri,60358,Gon's cardinalfish,12.600000381469727,10,30,reef-associated,,deep,marine
+Argyrops bleekeri,8103,Taiwan tai,50.0,50,200,demersal,commercial,deep,"brackish,marine"
+Argyrops spinifer,442,King soldierbream,80.0,1,450,demersal,commercial,deep,marine
+Ariomma indica,1300,Indian driftfish,25.0,20,300,benthopelagic,commercial,deep,marine
+Ariosoma anago,8234,Silvery conger,60.0,2,30,demersal,of no interest,eel,marine
+Ariosoma balearicum,1744,Bandtooth conger,35.0,1,732,reef-associated,minor commercial,eel,marine
+Arius arius,1285,Threadfin sea catfish,40.0,,,demersal,commercial,elongated,"brackish,marine"
+Arius jella,1289,Blackfin sea catfish,30.0,5,50,demersal,commercial,fusiform,"brackish,marine"
+Arius maculatus,1280,Spotted catfish,80.0,50,100,demersal,commercial,fusiform,"fresh,brackish,marine"
+Arius subrostratus,1295,Shovelnose sea catfish,39.5,0,20,demersal,commercial,fusiform,"brackish,marine"
+Arothron caeruleopunctatus,13051,Blue-spotted puffer,80.0,2,50,reef-associated,commercial,deep,marine
+Arothron hispidus,5425,White-spotted puffer,50.0,1,50,reef-associated,minor commercial,deep,"brackish,marine"
+Arothron immaculatus,7188,Immaculate puffer,37.5,3,30,reef-associated,minor commercial,deep,"brackish,marine"
+Arothron manilensis,7187,Narrowlined puffer,31.0,2,20,reef-associated,of potential interest,deep,"brackish,marine"
+Arothron nigropunctatus,6400,Blackspotted puffer,33.0,0,60,reef-associated,commercial,deep,marine
+Arothron reticularis,6594,Reticulated pufferfish,45.0,1,25,reef-associated,of potential interest,deep,"brackish,marine"
+Arothron stellatus,6526,Stellate puffer,120.0,3,58,reef-associated,of potential interest,deep,"brackish,marine"
+Asterorhombus cocosensis,15565,Cocos Island flounder,11.970000267028809,1,30,demersal,,deep,marine
+Asterropteryx semipunctata,7200,Starry goby,6.5,1,20,reef-associated,commercial,elongated,marine
+Atherinomorus lacunosus,1303,Hardyhead silverside,25.0,1,39,reef-associated,commercial,elongated,"fresh,brackish,marine"
+Auxis rochei,93,Bullet tuna,50.0,10,,pelagic-neritic,highly commercial,fusiform,"brackish,marine"
+Auxis thazard,94,Frigate tuna,65.0,50,,pelagic-neritic,highly commercial,fusiform,marine
+Atropus armatus,1916,Longfin trevally,58.0,1,59,reef-associated,commercial,fusiform,"brackish,marine"
+Atropus atropos,1929,Cleftbelly trevally,31.600000381469727,5,100,pelagic-neritic,minor commercial,deep,marine
+Atropus hedlandensis,1907,Bumpnose trevally,32.0,,40,reef-associated,commercial,deep,marine
+Atropus mentalis,1930,Longrakered trevally,100.0,,,reef-associated,commercial,deep,marine
+Atule mate,1893,Yellowtail scad,30.0,1,80,reef-associated,minor commercial,fusiform,"brackish,marine"
+Aulopareia ocellata,61308,,9.800000190734863,,,demersal,,elongated,marine
+Aulopareia unicolor,25064,,10.739999771118164,,,demersal,,elongated,"fresh,brackish"
+Aulostomus chinensis,1309,Chinese trumpetfish,80.0,0,122,reef-associated,minor commercial,elongated,marine
+Aurigequula fasciata,4452,Striped ponyfish,21.0,20,50,demersal,minor commercial,deep,"brackish,marine"
+Balistapus undulatus,6025,Orange-lined triggerfish,30.0,0,60,reef-associated,commercial,deep,marine
+Balistes ellioti,60555,,,,,demersal,,deep,marine
+Balistoides viridescens,6026,Titan triggerfish,75.0,0,60,reef-associated,commercial,deep,marine
+Bembrops caudimacula,23546,,24.100000381469727,186,500,bathydemersal,,elongated,marine
+Bathycongrus nasicus,58536,,,230,1040,bathydemersal,,eel,marine
+Bathygobius fuscus,7201,Dusky frillgoby,12.0,0,6,reef-associated,minor commercial,fusiform,"fresh,brackish,marine"
+Bathygobius meggitti,46431,Meggitt's goby,6.0,,,demersal,,fusiform,"brackish,marine"
+Bathygobius ostreicola,25234,,5.0,,,demersal,of no interest,fusiform,"fresh,brackish,marine"
+Bathymyrus echinorhynchus,63164,,27.0,,300,bathypelagic,,eel,marine
+Batrachomoeus trispinosus,10747,Three-spined frogfish,31.0,0,36,reef-associated,commercial,elongated,"brackish,marine"
+Bleekeria murtii,69503,Murty's sandlance,16.0,20,50,benthopelagic,,elongated,marine
+Bodianus neilli,25412,Bay of Bengal hogfish,20.0,5,30,reef-associated,commercial,fusiform,marine
+Boleophthalmus boddarti,4901,Boddart's goggle-eyed goby,22.0,,,demersal,of no interest,elongated,"fresh,brackish,marine"
+Bothus myriaster,1322,Indo-Pacific oval flounder,27.0,10,155,demersal,commercial,deep,marine
+Bothus pantherinus,1321,Leopard flounder,39.0,3,150,reef-associated,commercial,deep,marine
+Bregmaceros lanceolatus,13130,,11.5,,,pelagic-neritic,,elongated,"brackish,marine"
+Bregmaceros mcclellandi,8421,Unicorn cod,9.600000381469727,0,2000,pelagic-oceanic,commercial,elongated,"brackish,marine"
+Brachirus orientalis,8312,Oriental sole,38.0,15,20,demersal,commercial,deep,"fresh,brackish,marine"
+Brachypterois serrulata,9203,Sawcheek scorpionfish,15.0,,,demersal,bycatch,fusiform,marine
+Brama orcini,3556,Bigtooth pomfret,42.0,1,1229,benthopelagic,minor commercial,deep,marine
+Brevitrygon imbricata,13150,Coromandel whipray,25.5,1,45,demersal,minor commercial,other,"fresh,brackish,marine"
+Brotula multibarbata,7297,Goatsbeard brotula,100.0,1,650,reef-associated,minor commercial,elongated,marine
+Butis koilomatodon,8036,Mud sleeper,10.699999809265137,,,demersal,bycatch,elongated,"fresh,brackish,marine"
+Caesio caerulaurea,918,Blue and gold fusilier,45.400001525878906,1,60,reef-associated,commercial,fusiform,marine
+Caesio cuning,919,Redbelly yellowtail fusilier,60.0,1,60,reef-associated,commercial,fusiform,marine
+Caesio teres,923,Yellow and blueback fusilier,40.0,5,60,reef-associated,minor commercial,fusiform,marine
+Caesio varilineata,924,Variable-lined fusilier,40.0,2,25,reef-associated,minor commercial,fusiform,marine
+Caesio xanthonota,927,Yellowback fusilier,40.0,0,50,reef-associated,minor commercial,fusiform,marine
+Callionymus erythraeus,46382,Smallhead dragonet,10.0,1,10,demersal,,elongated,marine
+Callionymus filamentosus,225,Blotchfin dragonet,20.0,2,350,demersal,of no interest,elongated,marine
+Callionymus hindsii,46386,Hinds' dragonet,9.0,,40,demersal,,elongated,marine
+Callionymus margaretae,46464,Margaret's dragonet,16.0,22,107,demersal,,elongated,marine
+Callionymus sagitta,26827,Arrow dragonet,11.0,,,demersal,of no interest,elongated,"brackish,marine"
+Callogobius maculipinnis,7206,Ostrich goby,6.800000190734863,3,37,reef-associated,of no interest,elongated,marine
+Callogobius seshaiyai,25236,,3.5,,,demersal,of no interest,elongated,brackish
+Canthidermis maculata,4278,Rough triggerfish,50.0,1,110,reef-associated,commercial,deep,marine
+Canthigaster petersii,67511,Peter's toby,9.0,1,25,reef-associated,,deep,marine
+Canthigaster solandri,6578,Spotted sharpnose,12.100000381469727,10,36,reef-associated,commercial,deep,marine
+Carangichthys oblongus,1908,Coachwhip trevally,46.0,,,reef-associated,commercial,fusiform,marine
+Carangoides praeustus,1911,Brownback trevally,29.0,,,demersal,commercial,fusiform,marine
+Caranx heberi,1898,Blacktip trevally,88.0,,,reef-associated,minor commercial,fusiform,"brackish,marine"
+Caranx hippos,71,Crevalle jack,124.0,1,350,pelagic-neritic,commercial,fusiform,"brackish,marine"
+Caranx ignobilis,1895,Giant trevally,170.0,10,188,reef-associated,commercial,fusiform,"brackish,marine"
+Caranx melampygus,1906,Bluefin trevally,117.0,0,190,reef-associated,commercial,fusiform,"brackish,marine"
+Caranx papuensis,6360,Brassy trevally,88.0,1,50,reef-associated,minor commercial,fusiform,"brackish,marine"
+Caranx sexfasciatus,1917,Bigeye trevally,120.0,0,146,reef-associated,commercial,fusiform,"fresh,brackish,marine"
+Caranx tille,1928,Tille trevally,80.0,30,120,reef-associated,minor commercial,fusiform,marine
+Carcharhinus brevipinna,865,Spinner shark,309.0,0,100,reef-associated,commercial,fusiform,marine
+Carcharhinus dussumieri,867,Whitecheek shark,121.0,0,100,reef-associated,commercial,fusiform,marine
+Carcharhinus hemiodon,871,Pondicherry shark,200.0,10,150,demersal,subsistence fisheries,fusiform,"brackish,marine"
+Carcharhinus limbatus,874,Blacktip shark,286.0,0,140,reef-associated,commercial,fusiform,"brackish,marine"
+Carcharhinus melanopterus,877,Blacktip reef shark,200.0,0,75,reef-associated,commercial,fusiform,"brackish,marine"
+Carcharhinus sorrah,884,Spot-tail shark,160.0,0,140,reef-associated,minor commercial,fusiform,"brackish,marine"
+Centriscus scutatus,6510,Grooved razor-fish,17.0,2,100,reef-associated,commercial,elongated,"brackish,marine"
+Centropyge multispinis,6549,Dusky angelfish,14.0,1,30,reef-associated,commercial,deep,marine
+Cephalopholis argus,6396,Peacock hind,60.0,0,40,reef-associated,commercial,fusiform,marine
+Cephalopholis boenak,6444,Chocolate hind,30.0,1,64,reef-associated,subsistence fisheries,fusiform,marine
+Cephalopholis formosa,6446,Bluelined hind,34.0,1,30,reef-associated,subsistence fisheries,fusiform,marine
+Cephalopholis leopardus,6448,Leopard hind,24.0,0,40,reef-associated,minor commercial,fusiform,marine
+Cephalopholis miniata,6450,Coral hind,50.0,2,150,reef-associated,commercial,fusiform,marine
+Cephalopholis sonnerati,6454,Tomato hind,57.0,10,150,reef-associated,commercial,fusiform,marine
+Cephalopholis urodeta,6456,Darkfin hind,28.0,0,60,reef-associated,subsistence fisheries,fusiform,marine
+Chaetodon auriga,5557,Threadfin butterflyfish,25.0,0,60,reef-associated,minor commercial,deep,marine
+Chaetodon collare,7803,Redtail butterflyfish,18.0,1,20,reef-associated,commercial,deep,marine
+Chaetodon decussatus,10352,Indian vagabond butterflyfish,20.0,1,30,reef-associated,commercial,deep,marine
+Chaetodon falcula,8014,Blackwedged butterflyfish,20.0,1,15,reef-associated,commercial,deep,marine
+Chaetodon gardineri,12534,Gardner's butterflyfish,17.0,2,91,reef-associated,commercial,deep,marine
+Chaetodon lineolatus,5564,Lined butterflyfish,30.0,2,171,reef-associated,minor commercial,deep,marine
+Chaetodon melannotus,5566,Blackback butterflyfish,25.0,2,20,reef-associated,commercial,deep,marine
+Chaetodon octofasciatus,5570,Eightband butterflyfish,12.0,3,20,reef-associated,commercial,deep,marine
+Chaetodon plebeius,6613,Blueblotch butterflyfish,15.0,,10,reef-associated,minor commercial,deep,marine
+Chaetodon selene,6634,Yellow-dotted butterflyfish,16.0,8,50,reef-associated,minor commercial,deep,marine
+Chaetodon trifascialis,5578,Chevron butterflyfish,18.0,0,30,reef-associated,commercial,deep,marine
+Chaetodon vagabundus,5582,Vagabond butterflyfish,23.0,0,30,reef-associated,minor commercial,deep,marine
+Chaetodon xanthocephalus,7794,Yellowhead butterflyfish,20.0,1,30,reef-associated,commercial,deep,marine
+Channa punctata,5147,Spotted snakehead,31.0,,,benthopelagic,commercial,elongated,"fresh,brackish"
+Channa striata,343,Striped snakehead,100.0,1,10,benthopelagic,highly commercial,elongated,"fresh,brackish"
+Chanos chanos,80,Milkfish,180.0,1,30,benthopelagic,highly commercial,elongated,"fresh,brackish,marine"
+Chaunax penicillatus,9870,Pencil coffinfish,28.0,343,658,bathydemersal,of no interest,deep,marine
+Cheilinus chlorourus,5598,Floral wrasse,45.0,1,30,reef-associated,minor commercial,fusiform,marine
+Cheilinus trilobatus,5603,Tripletail wrasse,45.0,1,30,reef-associated,minor commercial,deep,"brackish,marine"
+Cheilinus undulatus,5604,Humphead wrasse,229.0,0,100,reef-associated,minor commercial,fusiform,marine
+Cheilio inermis,5623,Cigar wrasse,50.0,1,30,reef-associated,minor commercial,elongated,marine
+Cheilodipterus macrodon,5781,Large toothed cardinalfish,25.0,0,100,reef-associated,,deep,marine
+Cheilodipterus quinquelineatus,5482,Fiveline cardinalfish,13.0,0,40,reef-associated,minor commercial,fusiform,marine
+Cheilopogon atrisignis,7509,Glider flyingfish,33.0,0,10,pelagic-oceanic,minor commercial,elongated,marine
+Cheilopogon cyanopterus,7695,Margined flyingfish,40.0,0,20,pelagic-oceanic,minor commercial,elongated,marine
+Cheilopogon spilopterus,15358,Manyspotted flyingfish,25.0,0,20,pelagic-neritic,minor commercial,elongated,marine
+Chelidoperca pleurospilus,23418,Arafura perchlet,13.0,,,demersal,,elongated,marine
+Chelmon rostratus,5483,Copperband butterflyfish,20.0,1,25,reef-associated,minor commercial,fusiform,"brackish,marine"
+Chiloscyllium griseum,4304,Grey bambooshark,77.0,5,100,reef-associated,commercial,elongated,"brackish,marine"
+Chiloscyllium indicum,5900,Slender bambooshark,65.0,0,90,demersal,commercial,elongated,"fresh,brackish,marine"
+Chirocentrus dorab,6358,Dorab wolf-herring,100.0,0,120,reef-associated,commercial,elongated,"brackish,marine"
+Chirocentrus nudus,1452,Whitefin wolf-herring,100.0,0,150,pelagic-neritic,highly commercial,elongated,marine
+Chloroscombrus chrysurus,385,Atlantic bumper,65.0,0,110,pelagic-neritic,commercial,fusiform,"brackish,marine"
+Chlorurus gibbus,4979,Heavybeak parrotfish,70.0,,,reef-associated,commercial,fusiform,marine
+Chlorurus oedema,8394,Knothead parrotfish,42.0,1,50,reef-associated,subsistence fisheries,deep,"brackish,marine"
+Choerodon robustus,6926,Robust tuskfish,35.0,40,80,reef-associated,commercial,deep,marine
+Choridactylus multibarbus,6387,Orangebanded stingfish,14.0,40,,demersal,minor commercial,deep,marine
+Chromis viridis,5679,Blue green damselfish,10.0,1,20,reef-associated,commercial,deep,marine
+Chromogobius quadrivittatus,16272,Chestnut goby,6.550000190734863,,,demersal,,elongated,marine
+Chrysiptera biocellata,5693,Twinspot damselfish,12.5,0,5,reef-associated,minor commercial,deep,marine
+Cirrhitichthys aprinus,6604,Spotted hawkfish,12.5,5,40,reef-associated,subsistence fisheries,deep,"brackish,marine"
+Cirrhitichthys aureus,10473,Yellow hawkfish,14.0,5,20,reef-associated,,deep,marine
+Cirrhitichthys bleekeri,58167,,8.199999809265137,,,reef-associated,,deep,marine
+Clarias batrachus,3054,Philippine catfish,47.0,1,,demersal,commercial,elongated,"fresh,brackish"
+Cociella crocodilus,7895,Crocodile flathead,50.0,0,300,reef-associated,,elongated,"brackish,marine"
+Cocotropus microps,63513,Patchwork velvetfish,3.9000000953674316,0,14,benthopelagic,,fusiform,marine
+Cocotropus roseus,25702,,6.260000228881836,,,demersal,,elongated,marine
+Coilia dussumieri,625,Goldspotted grenadier anchovy,20.0,0,50,pelagic-neritic,commercial,elongated,"fresh,brackish,marine"
+Colletteichthys flavipinnis,66619,Yellowfin toadfish,13.220000267028809,2,3,demersal,,elongated,marine
+Congresox talabonoides,11713,Indian pike conger,250.0,800,875,bathydemersal,commercial,eel,"brackish,marine"
+Coris dorsomacula,6657,Pale-barred coris,38.0,2,40,reef-associated,commercial,fusiform,marine
+Coryphaena hippurus,6,Common dolphinfish,210.0,0,85,pelagic-neritic,highly commercial,elongated,"brackish,marine"
+Corythoichthys haematopterus,5960,Messmate pipefish,19.799999237060547,0,21,reef-associated,of no interest,eel,marine
+Cottapistus cottoides,10528,Marbled stingfish,9.199999809265137,,24,demersal,of no interest,fusiform,marine
+Cynoglossus arel,7523,Largescale tonguesole,40.0,9,125,demersal,commercial,elongated,"brackish,marine"
+Crossorhombus valderostratus,7642,Broadbrow flounder,14.0,35,146,demersal,minor commercial,deep,marine
+Cryptocentrus leonis,59825,,,,,demersal,,elongated,"brackish,marine"
+Cubiceps whiteleggii,8028,Shadow driftfish,21.0,180,550,benthopelagic,of potential interest,fusiform,marine
+Cyclichthys orbicularis,5196,Birdbeak burrfish,30.0,9,170,reef-associated,subsistence fisheries,deep,marine
+Cymolutes lecluse,6081,Sharp-headed wrasse,17.799999237060547,1,119,reef-associated,commercial,fusiform,marine
+Cymolutes praetextatus,5607,Knife razorfish,20.0,2,10,reef-associated,,elongated,marine
+Cynoglossus bilineatus,5455,Fourlined tonguesole,44.0,10,400,demersal,commercial,elongated,"brackish,marine"
+Cynoglossus dispar,9244,Roundhead toungesole,38.900001525878906,,,demersal,commercial,deep,marine
+Cynoglossus kopsii,7647,Shortheaded tonguesole,60.0,24,204,demersal,of no interest,deep,marine
+Cynoglossus lida,5489,Roughscale tonguesole,21.299999237060547,3,30,demersal,minor commercial,elongated,marine
+Cynoglossus lingua,8238,Long tongue sole,45.0,10,961,demersal,commercial,deep,"fresh,brackish,marine"
+Cynoglossus macrolepidotus,59539,,39.099998474121094,,,demersal,,elongated,marine
+Cynoglossus macrostomus,6083,Malabar tonguesole,30.0,,,benthopelagic,commercial,elongated,"brackish,marine"
+Cynoglossus monopus,7652,,18.799999237060547,13,18,demersal,,deep,marine
+Cynoglossus puncticeps,4807,Speckled tonguesole,35.0,1,140,demersal,commercial,elongated,"fresh,brackish,marine"
+Cynoglossus semifasciatus,17161,Bengal tonguesole,15.0,12,18,demersal,,deep,marine
+Cyprinus carpio,1450,Common carp,120.0,0,29,benthopelagic,highly commercial,fusiform,"fresh,brackish"
+Cypselurus oligolepis,15365,Largescale flyingfish,27.700000762939453,0,20,pelagic-neritic,minor commercial,elongated,marine
+Cypselurus poecilopterus,5122,Yellow-wing flyingfish,27.0,0,20,pelagic-neritic,minor commercial,elongated,marine
+Dactyloptena orientalis,4485,Oriental flying gurnard,40.0,1,100,reef-associated,minor commercial,elongated,marine
+Dascyllus aruanus,5110,Whitetail dascyllus,10.0,0,20,reef-associated,of no interest,deep,marine
+Dascyllus reticulatus,5113,Reticulate dascyllus,9.0,1,50,reef-associated,minor commercial,deep,marine
+Dascyllus trimaculatus,5112,Threespot dascyllus,14.0,0,55,reef-associated,minor commercial,deep,marine
+Daysciaena albida,12049,Bengal corvina,90.0,,,benthopelagic,commercial,fusiform,"brackish,marine"
+Decapterus macarellus,993,Mackerel scad,46.0,0,400,pelagic-oceanic,commercial,fusiform,marine
+Decapterus macrosoma,1938,Shortfin scad,35.0,20,214,reef-associated,commercial,fusiform,marine
+Decapterus russelli,374,Indian scad,45.0,40,275,benthopelagic,highly commercial,fusiform,marine
+Dendrophysa russelii,4560,Goatee croaker,38.29999923706055,,,demersal,minor commercial,fusiform,"fresh,brackish,marine"
+Deveximentum insidiator,4455,Pugnose ponyfish,11.300000190734863,10,150,demersal,commercial,fusiform,"brackish,marine"
+Deveximentum ruconius,4811,Deep pugnose ponyfish,8.0,3,60,demersal,minor commercial,deep,"fresh,brackish,marine"
+Diagramma pictum,4465,Painted sweetlips,100.0,1,170,reef-associated,commercial,fusiform,marine
+Echeneis naucrates,2467,Live sharksucker,110.0,1,85,reef-associated,minor commercial,elongated,"brackish,marine"
+Echidna delicatula,23273,Mottled moray,65.0,0,30,reef-associated,,eel,marine
+Elagatis bipinnulata,412,Rainbow runner,180.0,0,150,reef-associated,highly commercial,fusiform,marine
+Diaphus watasei,10268,Watases lanternfish,17.0,100,2005,benthopelagic,,elongated,marine
+Dichotomyctere fluviatilis,11270,Green pufferfish,17.0,,,demersal,of no interest,fusiform,"fresh,brackish"
+Diodon holocanthus,4659,Longspined porcupinefish,50.0,2,200,reef-associated,minor commercial,deep,marine
+Diodon hystrix,1022,Spot-fin porcupinefish,91.0,2,50,reef-associated,minor commercial,deep,marine
+Dipterygonotus balteatus,928,Mottled fusilier,14.0,37,91,reef-associated,minor commercial,fusiform,marine
+Drepane longimana,7692,Concertina fish,50.0,26,85,reef-associated,minor commercial,deep,"brackish,marine"
+Drepane punctata,454,Spotted sicklefish,50.0,10,49,reef-associated,commercial,deep,"fresh,brackish,marine"
+Drombus globiceps,25070,Kranji drombus,4.300000190734863,,,demersal,of no interest,elongated,"fresh,brackish,marine"
+Dussumieria acuta,1453,Rainbow sardine,20.0,10,20,pelagic-neritic,highly commercial,fusiform,"fresh,brackish,marine"
+Dussumieria elopsoides,1454,Slender rainbow sardine,20.0,0,50,pelagic-neritic,minor commercial,fusiform,marine
+Echidna nebulosa,5388,Starry moray,100.0,0,48,reef-associated,minor commercial,eel,marine
+Echinorhinus brucus,641,Bramble shark,310.0,10,900,bathydemersal,minor commercial,elongated,marine
+Eleotris fusca,8034,Dusky sleeper,26.0,0,5,demersal,minor commercial,elongated,"fresh,brackish,marine"
+Eleutherochir opercularis,25050,Flap-gilled dragonet,11.0,,,demersal,of no interest,elongated,"brackish,marine"
+Eleutheronema tetradactylum,340,Fourfinger threadfin,200.0,0,23,pelagic-neritic,highly commercial,elongated,"fresh,brackish,marine"
+Ellochelon vaigiensis,5656,Squaretail mullet,63.0,0,5,reef-associated,commercial,fusiform,"fresh,brackish,marine"
+Elops machnata,5512,Tenpounder,118.0,,,pelagic-neritic,commercial,elongated,"brackish,marine"
+Encheliophis homei,4832,Silver pearlfish,19.0,0,30,reef-associated,of no interest,eel,marine
+Encrasicholina devisi,555,Devis' anchovy,9.699999809265137,,,reef-associated,minor commercial,elongated,"brackish,marine"
+Encrasicholina heteroloba,556,Shorthead anchovy,12.0,20,50,reef-associated,minor commercial,elongated,"brackish,marine"
+Encrasicholina punctifer,558,Buccaneer anchovy,13.0,5,35,reef-associated,minor commercial,fusiform,marine
+Enneapterygius fasciatus,27542,Banded triplefin,3.0,1,25,reef-associated,of no interest,elongated,marine
+Epinephelus malabaricus,6439,Malabar grouper,234.0,0,150,reef-associated,highly commercial,fusiform,"brackish,marine"
+Epinephelus merra,4923,Honeycomb grouper,36.5,0,50,reef-associated,commercial,fusiform,marine
+Entomacrodus epalzeocheilos,22835,Fringelip rockskipper,11.0,0,3,demersal,,elongated,marine
+Entomacrodus striatus,6043,Reef margin blenny,11.0,0,3,reef-associated,commercial,elongated,marine
+Ephippus orbis,8243,Orbfish,25.0,10,30,reef-associated,commercial,deep,marine
+Epinephelus areolatus,5367,Areolate grouper,53.0,6,200,reef-associated,commercial,deep,marine
+Epinephelus bleekeri,7333,Duskytail grouper,76.0,30,105,demersal,minor commercial,fusiform,marine
+Epinephelus chlorostigma,5524,Brownspotted grouper,80.0,4,300,reef-associated,commercial,fusiform,marine
+Epinephelus coeruleopunctatus,6440,Whitespotted grouper,76.0,2,65,reef-associated,minor commercial,fusiform,marine
+Epinephelus coioides,6465,Orange-spotted grouper,120.0,1,100,reef-associated,commercial,fusiform,"brackish,marine"
+Epinephelus diacanthus,7340,Spinycheek grouper,55.0,2,300,demersal,commercial,fusiform,marine
+Epinephelus erythrurus,7343,Cloudy grouper,45.0,1,20,reef-associated,minor commercial,fusiform,"brackish,marine"
+Epinephelus faveatus,7344,Barred-chest grouper,36.5,1,125,reef-associated,commercial,fusiform,marine
+Epinephelus flavocaeruleus,7345,Blue-and-yellow grouper,90.0,10,150,reef-associated,commercial,fusiform,marine
+Epinephelus fuscoguttatus,4460,Brown-marbled grouper,120.0,1,60,reef-associated,minor commercial,fusiform,marine
+Epinephelus lanceolatus,6468,Giant grouper,270.0,1,200,reef-associated,subsistence fisheries,fusiform,"brackish,marine"
+Epinephelus latifasciatus,7350,Striped grouper,137.0,20,240,demersal,commercial,fusiform,marine
+Epinephelus longispinis,7352,Longspine grouper,55.0,1,70,reef-associated,commercial,fusiform,marine
+Epinephelus maculatus,5350,Highfin grouper,60.5,2,100,reef-associated,minor commercial,fusiform,marine
+Epinephelus poecilonotus,7357,Dot-dash grouper,65.0,45,375,reef-associated,subsistence fisheries,fusiform,"brackish,marine"
+Epinephelus polyphekadion,6473,Camouflage grouper,90.0,0,50,reef-associated,commercial,fusiform,marine
+Epinephelus radiatus,7360,Oblique-banded grouper,70.0,18,383,demersal,minor commercial,fusiform,marine
+Epinephelus sexfasciatus,4825,Sixbar grouper,40.0,10,80,reef-associated,commercial,fusiform,marine
+Epinephelus spilotoceps,5837,Foursaddle grouper,47.5,0,30,reef-associated,commercial,fusiform,marine
+Epinephelus tauvina,4461,Greasy grouper,100.0,1,300,reef-associated,minor commercial,fusiform,marine
+Epinephelus undulosus,6476,Wavy-lined grouper,120.0,24,90,reef-associated,minor commercial,fusiform,marine
+Equulites berbis,7748,Berber ponyfish,11.0,3,40,demersal,minor commercial,fusiform,"brackish,marine"
+Equulites elongatus,69025,Slender ponyfish,8.100000381469727,,,demersal,commercial,fusiform,marine
+Equulites leuciscus,4453,Whipfin ponyfish,25.0,5,70,demersal,commercial,fusiform,marine
+Equulites lineolatus,4563,Ornate ponyfish,15.0,20,50,demersal,commercial,elongated,marine
+Eridacnis radcliffei,5919,Pygmy ribbontail catshark,23.0,71,766,bathydemersal,,elongated,marine
+Escualosa thoracata,1522,White sardine,10.0,0,50,pelagic-neritic,commercial,fusiform,"fresh,brackish,marine"
+Esomus danrica,5150,Flying barb,13.0,,,benthopelagic,minor commercial,fusiform,"fresh,brackish"
+Etelis radiosus,1392,Pale snapper,80.0,90,360,demersal,minor commercial,fusiform,marine
+Etroplus suratensis,4681,Pearlspot,40.0,10,,benthopelagic,commercial,deep,brackish
+Eubleekeria jonesi,63865,Jones' pony fish,13.899999618530273,,,demersal,,deep,marine
+Eubleekeria splendens,4454,Splendid ponyfish,23.0,10,100,demersal,commercial,deep,"brackish,marine"
+Euleptorhamphus viridis,3156,Ribbon halfbeak,53.0,0,1,pelagic-oceanic,minor commercial,eel,marine
+Eupleurogrammus muticus,8244,Smallhead hairtail,87.0,0,80,benthopelagic,commercial,eel,"brackish,marine"
+Eurypegasus draconis,4606,Short dragonfish,10.0,3,91,demersal,,other,"brackish,marine"
+Eusphyra blochii,908,Winghead shark,186.0,,,benthopelagic,commercial,elongated,"brackish,marine"
+Euthynnus affinis,96,Kawakawa,100.0,0,200,pelagic-neritic,highly commercial,fusiform,marine
+Favonigobius gymnauchen,48981,Sharp-nosed sand goby,13.399999618530273,,,reef-associated,,elongated,"fresh,brackish,marine"
+Favonigobius reichei,9945,Indo-Pacific tropical sand goby,8.300000190734863,0,5,demersal,of no interest,elongated,"fresh,brackish,marine"
+Ferdauia ferdau,1921,Blue trevally,70.0,0,60,reef-associated,commercial,fusiform,"brackish,marine"
+Filimanus similis,58276,Indian sevenfinger threadfin,13.0,,,demersal,minor commercial,fusiform,marine
+Fistularia petimba,3276,Red cornetfish,200.0,10,200,reef-associated,subsistence fisheries,elongated,"brackish,marine"
+Flavocaranx bajad,1923,Orangespotted trevally,55.0,2,70,reef-associated,commercial,fusiform,marine
+Fowleria aurita,8010,Crosseyed cardinalfish,9.0,1,37,reef-associated,,deep,marine
+Fowleria variegata,5745,Variegated cardinalfish,8.0,0,27,reef-associated,,deep,marine
+Fusigobius neophytus,7215,Common fusegoby,7.5,0,25,reef-associated,commercial,fusiform,marine
+Galeocerdo cuvier,886,Tiger shark,750.0,0,800,benthopelagic,commercial,fusiform,"brackish,marine"
+Gerres erythrourus,5800,Deepbody mojarra,30.0,1,40,reef-associated,minor commercial,deep,"brackish,marine"
+Gerres filamentosus,4463,Whipfin silverbiddy,39.0,1,50,demersal,minor commercial,fusiform,"fresh,brackish,marine"
+Gerres infasciatus,50593,Nonbanded whipfin mojarra,15.300000190734863,,,pelagic-neritic,,deep,marine
+Gerres limbatus,14295,Saddleback silver-biddy,15.0,,,demersal,commercial,deep,"brackish,marine"
+Gerres longirostris,7699,Strongspine silver-biddy,44.5,0,50,reef-associated,commercial,fusiform,"fresh,brackish,marine"
+Gerres macracanthus,24817,Longspine silverbiddy,30.0,1,22,demersal,,fusiform,"brackish,marine"
+Gerres oblongus,5801,Slender silverbiddy,30.0,0,50,reef-associated,commercial,fusiform,marine
+Gerres oyena,5996,Common silverbiddy,30.0,0,20,reef-associated,commercial,fusiform,"brackish,marine"
+Gerres subfasciatus,55842,Common silver belly,20.0,3,40,demersal,,fusiform,"brackish,marine"
+Gazza achlamys,5797,Smalltoothed ponyfish,17.0,,20,reef-associated,minor commercial,deep,"brackish,marine"
+Gazza minuta,4462,Toothpony,21.0,10,110,demersal,commercial,fusiform,"brackish,marine"
+Glaucostegus granulatus,8731,Granulated guitarfish,280.0,0,119,demersal,commercial,other,marine
+Glaucostegus obtusus,12576,Widenose guitarfish,93.0,,60,demersal,,elongated,marine
+Glaucostegus typus,12577,Giant shovelnose ray,270.0,0,100,demersal,minor commercial,other,"fresh,brackish,marine"
+Glossogobius giuris,4833,Tank goby,50.0,0,5,benthopelagic,minor commercial,elongated,"fresh,brackish,marine"
+Glossogobius kokius,9948,,10.5,,,benthopelagic,,elongated,"fresh,brackish,marine"
+Gnathanodon speciosus,4464,Golden trevally,120.0,0,80,reef-associated,minor commercial,fusiform,marine
+Gobiopsis macrostoma,25241,Longjaw goby,10.0,0,4,demersal,of no interest,elongated,"fresh,brackish,marine"
+Gobiopsis quinquecincta,23663,Fiveband barbelgoby,2.4000000953674316,0,10,demersal,,elongated,marine
+Gobiopsis woodsi,59261,Woods' barbelgoby,4.230000019073486,0,5,reef-associated,,elongated,marine
+Gomphosus caeruleus,7744,Green birdmouth wrasse,32.0,1,35,reef-associated,minor commercial,fusiform,marine
+Grammatobothus polyophthalmus,6638,Threespot flounder,21.0,0,90,demersal,commercial,deep,marine
+Grammistes sexlineatus,4925,Goldenstriped soapfish,30.0,1,130,reef-associated,minor commercial,fusiform,marine
+Grammoplites scaber,10309,Rough flathead,30.0,45,90,demersal,minor commercial,fusiform,"brackish,marine"
+Gymnocranius grandoculis,1834,Blue-lined large-eye bream,80.0,20,170,reef-associated,minor commercial,fusiform,marine
+Gymnocranius griseus,1833,Grey large-eye bream,35.0,15,80,reef-associated,commercial,fusiform,marine
+Gymnosarda unicolor,106,Dogtooth tuna,248.0,0,250,reef-associated,minor commercial,fusiform,marine
+Gymnothorax buroensis,6493,Latticetail moray,38.70000076293945,0,25,reef-associated,minor commercial,eel,"brackish,marine"
+Gymnothorax favagineus,5391,Laced moray,300.0,1,50,reef-associated,minor commercial,eel,"brackish,marine"
+Gymnothorax fimbriatus,6495,Fimbriate moray,93.4000015258789,0,50,reef-associated,minor commercial,eel,"brackish,marine"
+Gymnothorax flavimarginatus,5392,Yellow-edged moray,240.0,0,150,reef-associated,commercial,eel,marine
+Gymnothorax johnsoni,7882,Whitespotted moray,130.0,20,400,demersal,minor commercial,eel,marine
+Gymnothorax meleagris,5394,Turkey moray,120.0,0,51,reef-associated,minor commercial,eel,"fresh,brackish,marine"
+Gymnothorax monostigma,14688,One-spot moray,65.0,,,reef-associated,minor commercial,eel,marine
+Gymnothorax pictus,6395,Paintspotted moray,140.0,0,100,reef-associated,minor commercial,eel,"brackish,marine"
+Gymnothorax pseudothyrsoideus,5395,Highfin moray,80.0,0,20,reef-associated,of potential interest,eel,marine
+Gymnothorax punctatus,27325,Red Sea whitespotted moray,90.0,,,reef-associated,minor commercial,eel,marine
+Gymnothorax randalli,50676,Randall's moray,,,22,demersal,minor commercial,eel,marine
+Gymnothorax reticularis,10160,,60.0,,56,demersal,of potential interest,eel,marine
+Gymnothorax sagmacephalus,58620,,53.400001525878906,,,demersal,minor commercial,eel,marine
+Gymnothorax thyrsoideus,8252,Greyface moray,73.19999694824219,0,30,reef-associated,minor commercial,eel,marine
+Gymnothorax undulatus,4905,Undulated moray,150.0,0,110,reef-associated,minor commercial,eel,"brackish,marine"
+Gymnura micrura,2579,Smooth butterfly ray,137.0,,55,demersal,minor commercial,other,"brackish,marine"
+Gymnura poecilura,8260,Long-tailed butterfly ray,250.0,,80,demersal,commercial,other,marine
+Halicampus grayi,7727,Gray's pipefish,20.0,,100,reef-associated,,eel,"brackish,marine"
+Halichoeres binotopsis,12789,Saowisata wrasse,8.899999618530273,2,8,reef-associated,commercial,fusiform,marine
+Halichoeres hortulanus,12663,Checkerboard wrasse,27.0,0,40,reef-associated,minor commercial,fusiform,marine
+Halichoeres kneri,68982,Kner's wrasse,10.0,2,12,reef-associated,,fusiform,marine
+Halichoeres marginatus,5631,Dusky wrasse,18.0,0,30,reef-associated,minor commercial,fusiform,marine
+Halichoeres melanurus,4858,Tailspot wrasse,14.0,1,15,reef-associated,commercial,fusiform,marine
+Halichoeres nigrescens,58179,Bubblefin wrasse,14.600000381469727,3,10,reef-associated,,fusiform,marine
+Halichoeres scapularis,5633,Zigzag wrasse,20.0,1,20,reef-associated,minor commercial,fusiform,marine
+Halichoeres zeylonicus,13050,Goldstripe wrasse,20.0,10,40,reef-associated,commercial,fusiform,marine
+Halieutaea indica,10332,Indian handfish,15.0,,100,demersal,,deep,marine
+Harpadon nehereus,260,Bombay-duck,60.970001220703125,50,,benthopelagic,highly commercial,elongated,"brackish,marine"
+Hologymnosus doliatus,5638,Pastel ringwrasse,50.0,1,35,reef-associated,minor commercial,elongated,marine
+Hemigymnus melapterus,5636,Blackeye thicklip,39.599998474121094,0,30,reef-associated,minor commercial,fusiform,marine
+Hemiramphus archipelagicus,14303,Jumping halfbeak,34.0,0,,reef-associated,commercial,elongated,marine
+Hemiramphus far,5404,Black-barred halfbeak,45.0,0,6,reef-associated,commercial,elongated,"brackish,marine"
+Hemiramphus lutkei,7709,Lutke's halfbeak,40.0,0,,reef-associated,minor commercial,elongated,"brackish,marine"
+Heniochus acuminatus,5588,Pennant coralfish,25.0,2,178,reef-associated,minor commercial,deep,"brackish,marine"
+Heniochus diphreutes,7769,False moorish idol,21.0,5,210,reef-associated,of no interest,deep,marine
+Heniochus monoceros,5590,Masked bannerfish,24.0,2,30,reef-associated,commercial,deep,marine
+Heniochus pleurotaenia,12528,Phantom bannerfish,17.0,1,25,reef-associated,commercial,deep,marine
+Heniochus singularius,5591,Singular bannerfish,30.0,2,250,reef-associated,minor commercial,deep,marine
+Heteromycteris oculus,24416,Eyed sole,15.0,,,demersal,minor commercial,deep,marine
+Heteropneustes fossilis,4885,Stinging catfish,41.20000076293945,,1,demersal,highly commercial,elongated,"fresh,brackish"
+Hexanematichthys sagor,1281,Sagor catfish,45.0,,,demersal,commercial,elongated,"brackish,marine"
+Hilsa kelee,1595,Kelee shad,35.0,10,,pelagic-neritic,highly commercial,fusiform,"fresh,brackish,marine"
+Himantura marginata,13151,Blackedge whipray,179.0,,,demersal,minor commercial,other,"brackish,marine"
+Himantura uarnak,5507,Honeycomb stingray,200.0,20,50,demersal,minor commercial,other,"brackish,marine"
+Hippichthys cyanospilos,7728,Blue-spotted pipefish,16.0,,,demersal,of no interest,eel,"fresh,brackish,marine"
+Hippichthys spicifer,7495,Bellybarred pipefish,18.0,0,3,demersal,of no interest,eel,"fresh,brackish,marine"
+Hippocampus kelloggi,53815,Great seahorse,28.0,1,150,bathydemersal,,other,marine
+Hippocampus kuda,5955,Spotted seahorse,30.0,0,68,reef-associated,highly commercial,other,"brackish,marine"
+Hippocampus mohnikei,53911,Japanese seahorse,8.0,0,20,demersal,,other,marine
+Hippocampus spinosissimus,25974,Hedgehog seahorse,18.0,10,80,reef-associated,commercial,other,"brackish,marine"
+Hippocampus trimaculatus,22816,Longnose seahorse,22.0,0,100,reef-associated,commercial,other,marine
+Hirundichthys coromandelensis,14292,Coromandel flyingfish,19.0,0,,pelagic-oceanic,commercial,elongated,marine
+Histrio histrio,3089,Sargassumfish,20.0,0,50,reef-associated,subsistence fisheries,deep,marine
+Hyporhamphus limbatus,8313,Congaturi halfbeak,35.0,0,,pelagic-neritic,minor commercial,elongated,"fresh,brackish,marine"
+Johnius dussumieri,6530,Sin croaker,40.0,5,50,demersal,minor commercial,fusiform,"brackish,marine"
+Johnius elongatus,16428,Spindle croaker,30.0,,30,demersal,commercial,fusiform,marine
+Hypophthalmichthys molitrix,274,Silver carp,120.0,0,20,benthopelagic,commercial,fusiform,"fresh,brackish"
+Hyporhamphus quoyi,8262,Quoy's garfish,31.200000762939453,0,,pelagic-neritic,minor commercial,elongated,"fresh,brackish,marine"
+Iago omanensis,5929,Bigeye houndshark,37.0,110,2195,bathydemersal,subsistence fisheries,elongated,marine
+Ichthyscopus lebeck,58184,Longnosed stargazer,60.0,,,demersal,,elongated,marine
+Ilisha elongata,1627,Elongate ilisha,60.0,5,,pelagic-neritic,highly commercial,fusiform,"brackish,marine"
+Ilisha kampeni,1630,Kampen's ilisha,15.0,0,50,pelagic-neritic,minor commercial,fusiform,"fresh,brackish,marine"
+Ilisha megaloptera,1632,Bigeye ilisha,36.5,0,50,pelagic-neritic,commercial,fusiform,"fresh,brackish,marine"
+Ilisha melastoma,1633,Indian ilisha,22.0,0,50,pelagic-neritic,minor commercial,fusiform,"brackish,marine"
+Ilisha obfuscata,1635,Hidden ilisha,7.400000095367432,0,50,pelagic-neritic,,fusiform,"brackish,marine"
+Inegocia japonica,10335,Japanese flathead,35.0,7,85,demersal,minor commercial,elongated,marine
+Iniistius bimaculatus,14342,Two-spot razorfish,28.5,0,21,demersal,minor commercial,fusiform,marine
+Iniistius cyanifrons,57871,,14.899999618530273,,,pelagic-neritic,commercial,elongated,marine
+Iniistius pavo,5613,Peacock wrasse,42.0,1,100,reef-associated,commercial,fusiform,marine
+Inimicus filamentosus,6403,Two-stick stingfish,25.0,,55,reef-associated,minor commercial,fusiform,marine
+Inimicus sinensis,10537,Spotted ghoul,26.0,5,90,reef-associated,bycatch,deep,marine
+Istiblennius dussumieri,7562,Streaky rockskipper,12.0,0,3,reef-associated,of no interest,elongated,"brackish,marine"
+Istigobius ornatus,4322,Ornate goby,11.0,0,5,reef-associated,commercial,fusiform,"brackish,marine"
+Istiompax indica,217,Black marlin,465.0,0,915,pelagic-oceanic,commercial,elongated,marine
+Istiophorus platypterus,77,Indo-Pacific sailfish,348.0,0,200,pelagic-oceanic,commercial,elongated,marine
+Isurus oxyrinchus,752,Shortfin mako,445.0,0,888,pelagic-oceanic,minor commercial,fusiform,marine
+Jaydia ellioti,5751,Flag-in cardinal-fish,16.0,18,106,reef-associated,,fusiform,marine
+Jaydia lineata,8231,Indian perch,14.800000190734863,46,100,demersal,,fusiform,marine
+Jaydia poeciloptera,6600,Pearly-finned cardinalfish,14.0,19,146,demersal,,fusiform,"brackish,marine"
+Jaydia truncata,58304,Flagfin cardinalfish,15.0,0,132,reef-associated,,fusiform,marine
+Johnius amblycephalus,7785,Bearded croaker,25.0,1,40,demersal,minor commercial,fusiform,"fresh,brackish,marine"
+Johnius borneensis,15263,Sharpnose hammer croaker,34.79999923706055,0,132,benthopelagic,minor commercial,fusiform,"fresh,brackish,marine"
+Johnius carouna,15236,Caroun croaker,25.0,,,benthopelagic,minor commercial,fusiform,"fresh,brackish,marine"
+Johnius carutta,4647,Karut croaker,30.0,,40,demersal,minor commercial,fusiform,"fresh,brackish,marine"
+Johnius macropterus,10348,Largefin croaker,25.0,1,30,demersal,commercial,fusiform,marine
+Johnius mannarensis,15929,Mannar croaker,16.0,,,demersal,,fusiform,marine
+Kaiwarinus equula,1920,Whitefin trevally,50.0,60,226,reef-associated,commercial,fusiform,marine
+Kajikia audax,223,Striped marlin,420.0,0,200,pelagic-oceanic,commercial,elongated,marine
+Karalla daura,4574,Goldstripe ponyfish,14.0,1,40,demersal,commercial,deep,marine
+Karalla dussumieri,6372,Dussumier's ponyfish,14.0,10,40,demersal,commercial,deep,"brackish,marine"
+Kathala axillaris,13671,Kathala croaker,27.0,,,benthopelagic,commercial,fusiform,marine
+Katsuwonus pelamis,107,Skipjack tuna,110.0,0,260,pelagic-oceanic,highly commercial,fusiform,marine
+Kumococius rodericensis,8469,Spiny flathead,25.0,6,75,demersal,minor commercial,elongated,marine
+Kurtus indicus,4437,Indian hump head,12.600000381469727,,,benthopelagic,minor commercial,deep,"fresh,brackish,marine"
+Kyataphisa caelata,1277,Engraved catfish,59.0,,,demersal,commercial,elongated,"brackish,marine"
+Kyphosus vaigiensis,5806,Brassy chub,70.0,0,40,reef-associated,commercial,deep,marine
+Labeo catla,4439,Catla,182.0,5,,benthopelagic,highly commercial,fusiform,"fresh,brackish"
+Labeo rohita,82,Roho labeo,200.0,5,,benthopelagic,highly commercial,fusiform,"fresh,brackish"
+Labroides dimidiatus,5459,Bluestreak cleaner wrasse,14.0,0,100,reef-associated,of no interest,elongated,marine
+Lactarius lactarius,363,False trevally,40.0,15,100,pelagic-neritic,commercial,fusiform,"brackish,marine"
+Lactoria cornuta,6399,Longhorn cowfish,46.0,1,100,reef-associated,of no interest,deep,"brackish,marine"
+Laeops guentheri,10587,Günther's flounder,14.0,15,329,demersal,of no interest,deep,marine
+Lagocephalus guentheri,28209,Diamondback puffer,37.400001525878906,,,demersal,,deep,marine
+Lagocephalus inermis,8068,Smooth blaasop,90.0,10,200,demersal,,deep,marine
+Lagocephalus lunaris,8263,Lunartail puffer,45.0,,,demersal,of no interest,deep,"brackish,marine"
+Lagocephalus sceleratus,4761,Silver-cheeked toadfish,110.0,18,100,reef-associated,of no interest,fusiform,marine
+Lagocephalus spadiceus,8180,Half-smooth golden pufferfish,37.400001525878906,,,demersal,of no interest,deep,"brackish,marine"
+Lalmohania velutina,54376,,7.199999809265137,0,5,demersal,,deep,marine
+Lamiopsis temminckii,892,Broadfin shark,160.0,,50,demersal,commercial,fusiform,"brackish,marine"
+Lamnostoma orientale,11728,Oriental worm-eel,36.0,0,10,reef-associated,minor commercial,eel,"fresh,brackish,marine"
+Lates calcarifer,346,Barramundi,200.0,10,40,demersal,highly commercial,fusiform,"fresh,brackish,marine"
+Leiognathus brevirostris,4810,Shortnose ponyfish,18.200000762939453,1,40,demersal,commercial,fusiform,"brackish,marine"
+Leiognathus equula,4451,Common ponyfish,28.0,10,110,demersal,minor commercial,deep,"fresh,brackish,marine"
+Lepidamia multitaeniata,8009,Smallscale cardinal,18.0,0,2,reef-associated,,deep,marine
+Lepidocybium flavobrunneum,1042,Escolar,200.0,200,1100,benthopelagic,minor commercial,fusiform,marine
+Leptomelanosoma indicum,4469,Indian threadfin,142.0,55,100,demersal,commercial,elongated,"brackish,marine"
+Leptoscarus vaigiensis,4360,Marbled parrotfish,35.20000076293945,1,15,reef-associated,commercial,fusiform,marine
+Lepturacanthus savala,8314,Savalai hairtail,100.0,0,100,benthopelagic,commercial,elongated,"brackish,marine"
+Mastacembelus armatus,10140,Zig-zag eel,90.0,,,demersal,commercial,elongated,"fresh,brackish"
+Lethrinus crocineus,1841,Yellowtail emperor,60.0,5,150,reef-associated,commercial,fusiform,marine
+Lethrinus harak,1851,Thumbprint emperor,54.900001525878906,0,20,reef-associated,commercial,fusiform,"brackish,marine"
+Lethrinus lentjan,1863,Pink ear emperor,52.0,10,90,reef-associated,highly commercial,fusiform,"brackish,marine"
+Lethrinus mahsena,1843,Sky emperor,65.0,2,100,reef-associated,highly commercial,fusiform,marine
+Lethrinus microdon,1845,Smalltooth emperor,80.0,10,200,reef-associated,commercial,fusiform,marine
+Lethrinus nebulosus,1846,Spangled emperor,87.0,10,75,reef-associated,highly commercial,fusiform,"brackish,marine"
+Lethrinus olivaceus,1864,Longface emperor,100.0,1,185,reef-associated,commercial,fusiform,marine
+Lethrinus ornatus,1866,Ornate emperor,45.0,5,30,reef-associated,minor commercial,fusiform,marine
+Lethrinus variegatus,1850,Slender emperor,20.0,1,150,reef-associated,minor commercial,fusiform,marine
+Lobotes surinamensis,1077,Tripletail,110.0,0,70,benthopelagic,commercial,deep,"brackish,marine"
+Lophiomus setigerus,7517,Blackmouth angler,28.43000030517578,30,800,demersal,commercial,deep,marine
+Lutjanus argentimaculatus,1407,Mangrove red snapper,150.0,1,120,reef-associated,commercial,fusiform,"fresh,brackish,marine"
+Lutjanus bengalensis,1409,Bengal snapper,30.0,10,30,reef-associated,commercial,fusiform,marine
+Lutjanus bohar,1417,Two-spot red snapper,90.0,0,180,reef-associated,commercial,fusiform,"fresh,brackish,marine"
+Lutjanus decussatus,1428,Checkered snapper,35.0,0,50,reef-associated,commercial,fusiform,marine
+Lutjanus ehrenbergii,793,Blackspot snapper,35.0,5,20,reef-associated,minor commercial,fusiform,"fresh,brackish,marine"
+Lutjanus erythropterus,1406,Crimson snapper,81.5999984741211,5,100,reef-associated,commercial,fusiform,marine
+Lutjanus fulviflamma,261,Dory snapper,50.0,3,35,reef-associated,commercial,fusiform,"brackish,marine"
+Lutjanus fulvus,262,Blacktail snapper,40.0,1,80,reef-associated,commercial,fusiform,"fresh,brackish,marine"
+Lutjanus gibbus,265,Humpback red snapper,56.79999923706055,1,150,reef-associated,commercial,fusiform,marine
+Lutjanus indicus,66803,,92.0,5,50,reef-associated,bycatch,fusiform,"fresh,brackish,marine"
+Lutjanus johnii,264,John's snapper,106.0,0,80,reef-associated,commercial,fusiform,"brackish,marine"
+Lutjanus kasmira,156,Common bluestripe snapper,40.0,3,265,reef-associated,commercial,fusiform,marine
+Lutjanus lemniscatus,157,Yellowstreaked snapper,92.0,2,80,reef-associated,commercial,fusiform,marine
+Lutjanus lunulatus,158,Lunartail snapper,40.0,10,30,reef-associated,minor commercial,fusiform,marine
+Lutjanus lutjanus,159,Bigeye snapper,35.0,0,96,reef-associated,highly commercial,fusiform,marine
+Lutjanus malabaricus,162,Malabar blood snapper,100.0,12,100,reef-associated,highly commercial,fusiform,"brackish,marine"
+Lutjanus monostigma,166,One-spot snapper,60.0,1,60,reef-associated,commercial,fusiform,"brackish,marine"
+Lutjanus ophuysenii,13063,Spotstripe snapper,15.449999809265137,,,demersal,,fusiform,marine
+Lutjanus quinquelineatus,172,Five-lined snapper,38.0,2,40,reef-associated,commercial,fusiform,marine
+Lutjanus rivulatus,173,Blubberlip snapper,85.5,3,150,reef-associated,commercial,fusiform,marine
+Lutjanus russellii,176,Russell's snapper,50.0,3,80,reef-associated,commercial,fusiform,"brackish,marine"
+Lutjanus sanguineus,177,Humphead snapper,100.0,9,150,reef-associated,highly commercial,fusiform,marine
+Lutjanus sebae,178,Emperor red snapper,116.0,5,180,reef-associated,commercial,deep,"brackish,marine"
+Lutjanus stellatus,180,Star snapper,55.0,,,reef-associated,commercial,fusiform,marine
+Lutjanus vitta,184,Brownstripe red snapper,40.0,10,72,reef-associated,commercial,fusiform,"brackish,marine"
+Macrognathus aculeatus,5152,Lesser spiny eel,38.0,,,benthopelagic,minor commercial,eel,"fresh,brackish"
+Macrognathus aral,10545,One-stripe spinyeel,63.5,,,benthopelagic,commercial,eel,"fresh,brackish"
+Macrorhamphosodes platycheilus,10572,Trumpetsnout spikefish,13.0,,,demersal,,deep,marine
+Maculabatis gerrardi,15483,Sharpnose stingray,200.0,,50,demersal,commercial,other,"brackish,marine"
+Makaira nigricans,216,Blue marlin,500.0,0,1000,pelagic-oceanic,commercial,elongated,marine
+Megalaspis cordyla,384,Torpedo scad,80.0,20,100,reef-associated,highly commercial,fusiform,"brackish,marine"
+Megalops cyprinoides,227,Indo-Pacific tarpon,150.0,1,50,benthopelagic,minor commercial,elongated,"fresh,brackish,marine"
+Mene maculata,390,Moonfish,30.0,50,200,reef-associated,commercial,deep,"brackish,marine"
+Minous monodactylus,6388,Grey stingfish,15.0,10,55,demersal,minor commercial,deep,marine
+Mobula kuhlii,27177,Shortfin pygmy devil ray,119.0,0,50,pelagic-oceanic,minor commercial,other,marine
+Mobula mobular,7618,Spinetail devil ray,520.0,0,700,pelagic-neritic,commercial,other,marine
+Mobula tarapacana,13194,Sicklefin devil ray,328.0,0,1896,reef-associated,subsistence fisheries,other,marine
+Mola mola,1732,Ocean sunfish,333.0,30,1515,pelagic-oceanic,minor commercial,deep,marine
+Monocentris japonica,8183,Pineconefish,17.0,1,300,reef-associated,of no interest,deep,marine
+Monodactylus argenteus,5807,Silver moony,27.0,0,12,pelagic-neritic,minor commercial,deep,"fresh,brackish,marine"
+Monodactylus kottelati,59430,,7.800000190734863,,,pelagic-neritic,,deep,"brackish,marine"
+Monopterus albus,4663,Asian swamp eel,100.0,3,,demersal,commercial,eel,"fresh,brackish"
+Moolgarda seheli,5659,Bluespot mullet,60.0,0,3,reef-associated,commercial,fusiform,"fresh,brackish,marine"
+Moolgarda tade,69357,,,,,demersal,,fusiform,"fresh,brackish,marine"
+Mugil cephalus,785,Flathead grey mullet,100.0,0,120,benthopelagic,highly commercial,fusiform,"fresh,brackish,marine"
+Mugil curema,1086,White mullet,91.0,0,300,reef-associated,commercial,fusiform,"fresh,brackish,marine"
+Mulloidichthys vanicolensis,5984,Yellowfin goatfish,39.79999923706055,1,113,reef-associated,commercial,fusiform,marine
+Muraenesox bagio,5514,Common pike conger,200.0,1,100,demersal,commercial,eel,"brackish,marine"
+Muraenesox cinereus,298,Daggertooth pike conger,220.0,,800,demersal,highly commercial,fusiform,"fresh,brackish,marine"
+Muraenichthys schultzei,7290,Maimed snake eel,24.0,0,19,reef-associated,minor commercial,eel,marine
+Myripristis botche,26201,Blacktip soldierfish,30.0,25,71,reef-associated,minor commercial,fusiform,marine
+Myripristis formosa,26210,,15.5,15,30,demersal,,fusiform,marine
+Myripristis kuntee,7306,Shoulderbar soldierfish,26.0,0,100,reef-associated,minor commercial,fusiform,marine
+Myripristis murdjan,5408,Pinecone soldierfish,60.0,1,50,reef-associated,minor commercial,fusiform,marine
+Mystus cavasius,5140,Gangetic mystus,40.0,,,demersal,commercial,elongated,"fresh,brackish"
+Mystus gulio,5139,Long whiskers catfish,46.0,,,demersal,commercial,fusiform,"fresh,brackish"
+Mystus keletius,13298,,18.0,,,demersal,minor commercial,elongated,fresh
+Mystus vittatus,5137,Striped dwarf catfish,21.0,,,demersal,minor commercial,elongated,"fresh,brackish"
+Nandus nandus,10260,Gangetic leaffish,20.0,,,benthopelagic,commercial,fusiform,"fresh,brackish"
+Nannocampus pictus,22822,Reef pipefish,10.0,,9,reef-associated,,eel,marine
+Narcine brunnea,15444,Brown numbfish,22.0,,,demersal,,other,marine
+Narcine lingula,15445,Chinese numbfish,35.0,,,demersal,,other,marine
+Narcine maculata,53950,Darkfinned numbfish,40.0,30,80,demersal,,other,marine
+Narcine prodorsalis,15446,Tonkin numbfish,40.0,,50,demersal,,other,marine
+Narcine timlei,8206,Spotted numbfish,38.0,,,demersal,commercial,other,marine
+Narke dipterygia,13689,Numbray,18.0,100,,demersal,minor commercial,other,marine
+Naso annulatus,6019,Whitemargin unicornfish,100.0,1,60,reef-associated,commercial,fusiform,marine
+Naso brachycentron,6020,Humpback unicornfish,90.0,8,30,reef-associated,commercial,fusiform,marine
+Naso brevirostris,6021,Spotted unicornfish,60.0,0,122,reef-associated,commercial,fusiform,marine
+Naso thynnoides,6932,Oneknife unicornfish,40.0,2,40,reef-associated,commercial,fusiform,marine
+Naso tuberosus,6023,Humpnose unicornfish,60.0,,,reef-associated,,fusiform,"brackish,marine"
+Nectamia fusca,59777,Ghost cardinalfish,11.199999809265137,1,20,reef-associated,,deep,marine
+Nectamia savayensis,5764,Samoan cardinalfish,10.0,3,25,reef-associated,,deep,marine
+Nematalosa nasus,1616,Bloch's gizzard shad,27.200000762939453,0,30,pelagic-neritic,minor commercial,fusiform,"fresh,brackish,marine"
+Nemipterus bipunctatus,5851,Delagoa threadfin bream,30.0,18,100,demersal,minor commercial,fusiform,marine
+Nemipterus furcosus,5843,Forktail threadfin bream,24.0,8,110,reef-associated,commercial,fusiform,"brackish,marine"
+Nemipterus japonicus,4559,Japanese threadfin bream,34.0,5,80,demersal,commercial,fusiform,marine
+Nemipterus peronii,4554,Notchedfin threadfin bream,29.0,17,100,demersal,commercial,fusiform,"brackish,marine"
+Nemipterus randalli,5852,Randall's threadfin bream,27.0,20,450,demersal,minor commercial,fusiform,marine
+Nemipterus zysron,5855,Slender threadfin bream,34.0,10,125,demersal,minor commercial,fusiform,marine
+Neomerinthe erostris,67257,Round scorpionfish,11.600000381469727,52,505,benthopelagic,,fusiform,marine
+Neopomacentrus nemurus,12462,Coral demoiselle,8.0,1,10,reef-associated,commercial,deep,marine
+Neotrygon indica,69054,,31.399999618530273,,,reef-associated,,other,marine
+Neotrygon kuhlii,4508,Blue-spotted stingray,70.0,0,170,reef-associated,commercial,other,marine
+Netuma bilineata,11740,Bronze catfish,90.0,,,demersal,minor commercial,fusiform,"fresh,brackish,marine"
+Netuma thalassina,10220,Giant catfish,185.0,10,195,demersal,commercial,fusiform,"fresh,brackish,marine"
+Nibea maculata,11003,Blotched croaker,30.0,,,demersal,commercial,fusiform,marine
+Nibea soldado,8309,Soldier croaker,60.0,1,40,demersal,commercial,fusiform,"fresh,brackish,marine"
+Nuchequula blochii,4808,Twoblotch ponyfish,10.75,1,40,demersal,commercial,fusiform,"brackish,marine"
+Nuchequula gerreoides,4809,Decorated ponyfish,12.5,10,30,demersal,,deep,"brackish,marine"
+Obliquogobius cometes,61316,,,,187,demersal,of no interest,elongated,marine
+Odonus niger,1311,Red-toothed triggerfish,50.0,5,110,reef-associated,minor commercial,deep,marine
+Oligolepis acutipennis,5125,Sharptail goby,15.0,,,demersal,of no interest,fusiform,"fresh,brackish,marine"
+Oligolepis formosanus,25243,,5.0,,,demersal,of no interest,elongated,"brackish,marine"
+Omobranchus punctatus,7566,Muzzled blenny,9.5,,,benthopelagic,of no interest,elongated,"brackish,marine"
+Omobranchus zebra,25046,,6.0,,,demersal,of no interest,elongated,"brackish,marine"
+Ophichthus altipennis,53849,Highfin snake eel,120.0,2,20,demersal,of no interest,eel,marine
+Ophichthus apicalis,8056,Bluntnose snake-eel,100.0,0,22,demersal,of no interest,eel,"brackish,marine"
+Ophichthus macrochir,59840,Bigfin snake eel,92.0,0,25,demersal,of no interest,eel,"brackish,marine"
+Opisthopterus tardoore,1652,Tardoore,23.0,,,pelagic-neritic,minor commercial,fusiform,"brackish,marine"
+Opistognathus nigromarginatus,16913,Birdled jawfish,18.600000381469727,2,17,demersal,,elongated,marine
+Opistognathus rosenbergii,59028,Rosenberg's jawfish,14.0,1,20,reef-associated,,elongated,marine
+Oreochromis mossambicus,3,Mozambique tilapia,39.0,1,12,benthopelagic,highly commercial,fusiform,"fresh,brackish"
+Oreochromis niloticus,2,Nile tilapia,60.0,0,20,benthopelagic,highly commercial,fusiform,"fresh,brackish"
+Oryzias melastigma,64642,,4.0,,,benthopelagic,of no interest,elongated,"fresh,brackish"
+Osteogeneiosus militaris,1299,Soldier catfish,43.0,,,demersal,commercial,elongated,"fresh,brackish,marine"
+Osteomugil cunnesius,4700,Longarm mullet,41.0,0,3,demersal,commercial,fusiform,"fresh,brackish,marine"
+Osteomugil perusii,53923,Longfinned mullet,25.0,,,reef-associated,,fusiform,"brackish,marine"
+Ostorhinchus angustatus,5766,Broadstriped cardinalfish,11.0,6,65,reef-associated,commercial,deep,marine
+Ostorhinchus aureus,4837,Ring-tailed cardinalfish,14.5,1,40,reef-associated,minor commercial,deep,marine
+Ostorhinchus cookii,9240,Cook's cardinalfish,10.0,1,10,reef-associated,of no interest,deep,marine
+Ostorhinchus endekataenia,6524,Candystripe cardinalfish,14.0,25,30,reef-associated,,elongated,marine
+Ostorhinchus fasciatus,6605,Broadbanded cardinalfish,12.600000381469727,2,128,reef-associated,of no interest,deep,marine
+Ostorhinchus flavus,46518,Brassy cardinalfish,9.59000015258789,10,25,reef-associated,,fusiform,marine
+Ostorhinchus moluccensis,8589,Moluccan cardinalfish,9.0,3,30,reef-associated,,deep,marine
+Ostorhinchus norfolcensis,12659,Norfolk cardinalfish,15.0,,10,reef-associated,,deep,marine
+Ostorhinchus pleuron,63447,Rib-bar cardinalfish,10.399999618530273,3,91,reef-associated,,deep,marine
+Ostracion cubicum,6555,Yellow boxfish,45.0,1,280,reef-associated,minor commercial,deep,marine
+Ostracion meleagris,6556,Spotted boxfish,25.0,0,30,reef-associated,subsistence fisheries,deep,marine
+Ostracion rhinorhynchos,8288,Horn-nosed boxfish,35.0,35,50,reef-associated,of no interest,deep,marine
+Otolithes ruber,4824,Tigertooth croaker,90.0,10,50,benthopelagic,commercial,fusiform,"brackish,marine"
+Oxuderces dentatus,15823,,10.0,,,demersal,of no interest,elongated,"fresh,brackish"
+Oxyurichthys auchenolepis,59250,Scaly-nape tentacle goby,13.0,,,demersal,,elongated,marine
+Oxyurichthys microlepis,9978,Maned goby,15.199999809265137,,75,demersal,minor commercial,fusiform,"brackish,marine"
+Oxyurichthys paulae,51698,Jester goby,6.840000152587891,,,demersal,,elongated,marine
+Oxyurichthys tentacularis,9979,,17.0,,,demersal,of no interest,elongated,"brackish,marine"
+Pampus argenteus,491,Silver pomfret,60.0,5,110,benthopelagic,highly commercial,deep,marine
+Pampus chinensis,8187,Chinese silver pomfret,40.0,10,,benthopelagic,minor commercial,deep,"brackish,marine"
+Pampus cinereus,69458,Grey pomfret,15.850000381469727,,,benthopelagic,,deep,marine
+Panna microdon,8310,Panna croaker,30.0,,,demersal,minor commercial,elongated,"brackish,marine"
+Parablennius cyclops,56471,,,,,demersal,,elongated,marine
+Parabothus polylepis,24400,Manyscaled flounder,15.0,59,64,demersal,,deep,marine
+Paracentropogon longispinis,12043,Wispy waspfish,13.0,,70,demersal,of no interest,deep,marine
+Parachaeturichthys polynema,23674,Taileyed goby,15.0,,,demersal,of no interest,fusiform,marine
+Parapercis xanthozona,12668,Yellowbar sandperch,23.0,10,28,reef-associated,commercial,elongated,marine
+Paramonacanthus choirocephalus,26659,Pig faced leather jacket,11.0,3,25,demersal,,deep,marine
+Paramonacanthus nipponensis,7978,Japanese leatherjacket,15.0,1,30,reef-associated,,deep,marine
+Paranibea semiluctuosa,8311,Half-mourning croaker,40.0,,,demersal,minor commercial,elongated,marine
+Parapercis alboguttata,8188,Whitespot sandsmelt,27.0,50,120,demersal,,elongated,marine
+Parapercis maculata,46429,Harlequin sandperch,20.0,5,100,reef-associated,,elongated,marine
+Paraplagusia bilineata,522,Doublelined tonguesole,31.600000381469727,1,25,demersal,minor commercial,deep,"brackish,marine"
+Parapocryptes rictuosus,25250,,15.0,,,demersal,of no interest,elongated,"brackish,marine"
+Parascolopsis eriomma,5858,Swallowtail dwarf monocle bream,35.0,25,264,demersal,subsistence fisheries,fusiform,marine
+Parastromateus niger,1947,Black pomfret,75.0,15,105,reef-associated,highly commercial,deep,"brackish,marine"
+Paratrypauchen microcephalus,8214,Comb goby,18.0,0,10,demersal,minor commercial,elongated,"brackish,marine"
+Pardachirus pavoninus,8271,Peacock sole,25.0,2,40,reef-associated,commercial,deep,marine
+Parexocoetus brachypterus,1037,Sailfin flyingfish,20.0,0,20,pelagic-neritic,minor commercial,elongated,marine
+Parexocoetus mento,4904,African sailfin flyingfish,11.0,0,20,pelagic-neritic,minor commercial,elongated,marine
+Pelates quadrilineatus,7945,Fourlined terapon,30.0,0,20,reef-associated,minor commercial,fusiform,"brackish,marine"
+Parupeneus cyclostomus,5990,Goldsaddle goatfish,50.0,0,125,reef-associated,commercial,fusiform,marine
+Parupeneus heptacantha,5991,Cinnabar goatfish,36.0,12,350,reef-associated,commercial,fusiform,"brackish,marine"
+Parupeneus indicus,5992,Indian goatfish,45.0,10,30,reef-associated,commercial,fusiform,"brackish,marine"
+Parupeneus macronemus,7878,Longbarbel goatfish,40.0,3,40,reef-associated,commercial,fusiform,marine
+Parupeneus margaritatus,46374,Pearly goatfish,23.0,1,55,reef-associated,bycatch,fusiform,marine
+Parupeneus trifasciatus,5988,Doublebar goatfish,35.0,0,80,reef-associated,commercial,fusiform,marine
+Pastinachus sephen,8203,Cowtail stingray,183.0,0,60,reef-associated,minor commercial,other,"fresh,brackish,marine"
+Pateobatis jenkinsii,12589,Jenkins whipray,130.0,33,50,demersal,commercial,other,"brackish,marine"
+Pegasus volitans,4609,Longtail seamouth,20.0,1,73,demersal,commercial,other,"brackish,marine"
+Pellona dayi,1640,Day's pellona,13.5,0,50,pelagic-neritic,minor commercial,fusiform,"brackish,marine"
+Pellona ditchela,1641,Indian pellona,16.0,6,55,pelagic-neritic,commercial,fusiform,"fresh,brackish,marine"
+Pempheris mangula,25449,Indian sweeper,16.0,,20,demersal,,deep,marine
+Pempheris molucca,8189,,15.0,,,reef-associated,,deep,"brackish,marine"
+Pempheris nesogallica,67343,,13.859999656677246,,,pelagic-neritic,,deep,marine
+Pennahia aneus,13664,Donkey croaker,30.0,,60,demersal,commercial,fusiform,marine
+Pennahia ovata,16027,,18.0,23,62,benthopelagic,,fusiform,marine
+Pentaprion longimanus,4448,Longfin mojarra,15.0,15,220,demersal,minor commercial,fusiform,"brackish,marine"
+Periophthalmus barbarus,12803,Atlantic mudskipper,14.699999809265137,,,reef-associated,subsistence fisheries,fusiform,"fresh,brackish,marine"
+Periophthalmus novemradiatus,7486,Pearse's mudskipper,10.0,,,demersal,of no interest,fusiform,"brackish,marine"
+Perulibatrachus aquilonarius,64506,,23.649999618530273,10,30,benthopelagic,,elongated,marine
+Petroscirtes breviceps,6073,Striped poison-fang blenny mimic,11.0,1,15,reef-associated,commercial,elongated,"brackish,marine"
+Petroscirtes mitratus,6074,Floral blenny,8.5,0,8,reef-associated,commercial,elongated,marine
+Petroscirtes variabilis,6076,Variable sabretooth blenny,15.0,1,10,reef-associated,,elongated,marine
+Plicofollis argyropleuron,11739,Longsnouted catfish,50.0,,,demersal,,elongated,"brackish,marine"
+Photopectoralis bindus,4449,Orangefin ponyfish,14.0,2,160,demersal,minor commercial,deep,"brackish,marine"
+Phoxocampus belcheri,7742,Rock pipefish,7.199999809265137,0,25,reef-associated,,eel,marine
+Physiculus argyropastus,60878,,16.0,,234,benthopelagic,,elongated,marine
+Pinjalo lewisi,8430,Red pinjalo,50.0,20,150,reef-associated,minor commercial,fusiform,marine
+Pinjalo pinjalo,196,Pinjalo,80.0,15,100,reef-associated,minor commercial,fusiform,marine
+Pisodonophis boro,8055,Rice-paddy eel,100.0,0,10,demersal,minor commercial,eel,"fresh,brackish,marine"
+Pisodonophis cancrivorus,8054,Longfin snake-eel,108.0,1,20,reef-associated,minor commercial,eel,"fresh,brackish,marine"
+Planiliza carinata,13673,Keeled mullet,24.399999618530273,,,pelagic-neritic,commercial,fusiform,"brackish,marine"
+Planiliza macrolepis,4816,Largescale mullet,60.0,10,,demersal,commercial,fusiform,"fresh,brackish,marine"
+Planiliza parsia,4668,Goldspot mullet,23.5,10,,demersal,commercial,fusiform,"fresh,brackish,marine"
+Planiliza subviridis,4819,Greenback mullet,40.0,0,5,demersal,commercial,fusiform,"fresh,brackish,marine"
+Platax orbicularis,5737,Orbicular batfish,60.0,0,30,reef-associated,minor commercial,deep,"brackish,marine"
+Platax pinnatus,5738,Dusky batfish,45.0,15,30,reef-associated,minor commercial,deep,marine
+Platax teira,5739,Longfin batfish,70.0,3,25,reef-associated,minor commercial,deep,marine
+Platycaranx chrysophrys,4441,Longnose trevally,72.0,10,90,reef-associated,commercial,deep,"brackish,marine"
+Platycaranx malabaricus,4443,Malabar trevally,60.0,20,140,reef-associated,commercial,deep,marine
+Platycephalus indicus,950,Bartail flathead,100.0,20,200,reef-associated,commercial,elongated,"brackish,marine"
+Plectorhinchus albovittatus,6362,Two-striped sweetlips,100.0,2,50,reef-associated,commercial,fusiform,"brackish,marine"
+Plectorhinchus ceylonensis,14299,Sri Lanka sweetlips,44.0,5,20,benthopelagic,commercial,fusiform,marine
+Plectorhinchus diagrammus,6628,Striped sweetlips,40.0,,,reef-associated,commercial,deep,marine
+Plectorhinchus gibbosus,6366,Harry hotlips,75.0,8,25,reef-associated,commercial,deep,"fresh,brackish,marine"
+Plectorhinchus lineatus,6940,Yellowbanded sweetlips,72.0,1,50,reef-associated,minor commercial,fusiform,marine
+Plectorhinchus pictus,8315,Trout sweetlips,83.0,20,200,reef-associated,commercial,deep,marine
+Plectorhinchus schotaf,7706,Minstrel sweetlips,80.0,0,80,reef-associated,commercial,fusiform,"brackish,marine"
+Plectorhinchus vittatus,25706,Oriental sweetlips,72.0,2,25,reef-associated,commercial,fusiform,marine
+Plicofollis dussumieri,1287,Blacktip sea catfish,85.0,20,50,demersal,bycatch,fusiform,"fresh,brackish,marine"
+Plicofollis layardi,1297,Thinspine sea catfish,49.20000076293945,20,50,demersal,minor commercial,fusiform,"brackish,marine"
+Plotosus canius,8167,Gray eel-catfish,111.0999984741211,,,demersal,commercial,elongated,"fresh,brackish,marine"
+Plotosus limbatus,5516,Darkfin eel catfish,50.0,,,demersal,minor commercial,fusiform,"fresh,brackish,marine"
+Plotosus lineatus,4706,Striped eel catfish,35.20000076293945,1,60,reef-associated,commercial,fusiform,"brackish,marine"
+Pogonoperca ocellata,53220,Indian soapfish,30.0,0,100,reef-associated,,fusiform,marine
+Polydactylus microstoma,10355,Smallmouth threadfin,25.0,2,55,demersal,of no interest,deep,"brackish,marine"
+Polydactylus sextarius,4470,Blackspot threadfin,30.0,16,73,demersal,commercial,deep,"brackish,marine"
+Polynemus paradiseus,8318,Paradise threadfin,30.0,,25,demersal,commercial,fusiform,"fresh,brackish,marine"
+Pomacanthus annularis,7902,Bluering angelfish,45.0,1,60,reef-associated,of no interest,deep,marine
+Pomacanthus imperator,6504,Emperor angelfish,40.0,1,100,reef-associated,minor commercial,deep,marine
+Pomacanthus semicirculatus,5663,Semicircle angelfish,40.0,1,40,reef-associated,minor commercial,deep,marine
+Pomacentrus caeruleus,12486,Caerulean damsel,10.0,1,20,reef-associated,of no interest,fusiform,marine
+Pomacentrus tripunctatus,8277,Threespot damsel,7.5,0,3,reef-associated,minor commercial,deep,"brackish,marine"
+Pomadasys argenteus,399,Silver grunt,70.0,15,115,demersal,commercial,fusiform,"fresh,brackish,marine"
+Pomadasys argyreus,4823,Bluecheek silver grunt,40.0,,,demersal,commercial,fusiform,marine
+Pomadasys furcatus,7707,Banded grunter,50.0,10,20,reef-associated,commercial,fusiform,marine
+Pomadasys guoraca,9909,,46.0,,,benthopelagic,,deep,"brackish,marine"
+Pomadasys kaakan,6006,Javelin grunter,80.0,,75,reef-associated,commercial,fusiform,"brackish,marine"
+Pomadasys maculatus,4447,Saddle grunt,59.29999923706055,20,110,reef-associated,commercial,fusiform,"brackish,marine"
+Pomadasys stridens,7708,Striped piggy,20.0,,68,reef-associated,commercial,fusiform,marine
+Priacanthus tayenus,4651,Purple-spotted bigeye,35.0,20,200,reef-associated,minor commercial,fusiform,marine
+Pristiapogon fraenatus,5757,Bridled cardinalfish,11.0,3,50,reef-associated,of no interest,deep,marine
+Pristipomoides filamentosus,201,Crimson jobfish,100.0,40,400,benthopelagic,highly commercial,elongated,marine
+Pristipomoides typus,210,Sharptooth jobfish,70.0,40,120,demersal,minor commercial,fusiform,marine
+Pristis zijsron,7956,Longcomb sawfish,730.0,5,70,demersal,commercial,elongated,"fresh,brackish,marine"
+Pristotis obtusirostris,8127,Gulf damselfish,14.0,2,80,reef-associated,subsistence fisheries,fusiform,marine
+Protonibea diacanthus,4571,Blackspotted croaker,,5,100,demersal,minor commercial,fusiform,"brackish,marine"
+Psammogobius biocellatus,9946,Sleepy goby,19.799999237060547,0,3,benthopelagic,of no interest,fusiform,"fresh,brackish,marine"
+Psammoperca waigiensis,8212,Waigieu seaperch,47.0,3,12,reef-associated,commercial,fusiform,"brackish,marine"
+Psenes cyanophrys,3925,Freckled driftfish,23.0,20,550,bathypelagic,,deep,marine
+Psettodes erumei,513,Indian halibut,64.0,1,100,demersal,commercial,fusiform,marine
+Pseudalutarius nasicornis,7979,Rhinoceros leatherjacket,19.0,1,55,reef-associated,,fusiform,marine
+Pseudamia amblyuroptera,4361,White-jawed cardinalfish,8.5,0,30,reef-associated,,elongated,"brackish,marine"
+Pseudanthias marcia,27001,Marcia's anthias,16.0,14,30,reef-associated,,fusiform,marine
+Pseudapocryptes elongatus,8409,,20.0,,,demersal,minor commercial,elongated,"fresh,brackish"
+Pseudetroplus maculatus,8703,Orange chromide,9.5,,,benthopelagic,commercial,deep,"fresh,brackish"
+Pseudobalistes flavimarginatus,6027,Yellowmargin triggerfish,60.0,2,80,reef-associated,commercial,deep,"brackish,marine"
+Pseudogobius melanosticta,59873,Black-spotted snubnose goby,4.0,,,demersal,,elongated,"fresh,brackish,marine"
+Pseudorhombus arsius,1325,Largetooth flounder,45.0,0,200,demersal,commercial,deep,"brackish,marine"
+Pseudorhombus elevatus,1333,Deep flounder,37.5,7,200,demersal,commercial,deep,marine
+Pseudorhombus javanicus,1335,Javan flounder,35.0,22,38,demersal,commercial,deep,marine
+Pseudorhombus malayanus,1368,Malayan flounder,35.0,20,27,demersal,commercial,deep,marine
+Pseudorhombus triocellatus,1377,Three spotted flounders,15.0,,17,demersal,commercial,deep,marine
+Pseudosphromenus cupanus,11228,Spiketail paradisefish,7.5,,,benthopelagic,of no interest,fusiform,"fresh,brackish"
+Pseudotriacanthus strigilifer,8191,Long-spined tripodfish,25.0,2,110,demersal,minor commercial,deep,"brackish,marine"
+Pteragogus flagellifer,8022,Cocktail wrasse,20.0,2,78,reef-associated,commercial,fusiform,marine
+Ptereleotris cyanops,70056,,8.739999771118164,,,reef-associated,,elongated,marine
+Pterocaesio chrysozona,932,Goldband fusilier,21.0,2,25,reef-associated,commercial,fusiform,marine
+Pterocaesio pisang,936,Banana fusilier,21.0,1,100,reef-associated,commercial,fusiform,marine
+Pterocaesio tile,939,Dark-banded fusilier,30.0,0,60,reef-associated,commercial,fusiform,marine
+Pteroidichthys amboinensis,23889,Ambon scorpionfish,12.0,3,43,demersal,,fusiform,marine
+Pterois miles,7797,Devil firefish,43.0,0,85,reef-associated,commercial,fusiform,marine
+Pterois russelii,6404,Plaintail turkeyfish,30.0,15,60,reef-associated,minor commercial,fusiform,"brackish,marine"
+Pterois volitans,5195,Red lionfish,45.70000076293945,2,55,reef-associated,commercial,fusiform,marine
+Pterotolithus maculatus,8393,Blotched tiger-toothed croaker,45.0,10,100,benthopelagic,minor commercial,elongated,"brackish,marine"
+Puntius amphibius,24092,Scarlet-banded barb,20.0,,,benthopelagic,subsistence fisheries,fusiform,"fresh,brackish"
+Puntius sophore,10137,Pool barb,20.0,,,benthopelagic,commercial,fusiform,"fresh,brackish"
+Rachycentron canadum,3542,Cobia,200.0,0,1200,reef-associated,minor commercial,elongated,"brackish,marine"
+Ranzania laevis,1750,Slender sunfish,100.0,1,140,pelagic-oceanic,bycatch,deep,marine
+Rastrelliger brachysoma,109,Short mackerel,34.5,15,200,pelagic-neritic,highly commercial,fusiform,"brackish,marine"
+Rastrelliger faughni,110,Island mackerel,24.0,2,150,pelagic-neritic,commercial,fusiform,marine
+Rastrelliger kanagurta,111,Indian mackerel,36.0,20,90,pelagic-neritic,highly commercial,fusiform,marine
+Rhabdosargus sarba,5368,Goldlined seabream,80.0,0,60,reef-associated,commercial,deep,"brackish,marine"
+Rhina ancylostomus,8729,Bowmouth guitarfish,300.0,3,90,reef-associated,commercial,elongated,marine
+Rhincodon typus,2081,Whale shark,1700.0,0,1928,pelagic-oceanic,commercial,elongated,marine
+Rhinecanthus rectangulus,5840,Wedgetail triggerfish,30.0,0,20,reef-associated,minor commercial,deep,marine
+Rhinobatos annandalei,23163,Annandale's guitarfish,89.0,40,90,demersal,,elongated,"brackish,marine"
+Rhinobatos lionotus,13147,Smoothback guitarfish,75.0,70,76,demersal,minor commercial,elongated,"brackish,marine"
+Rhinobatos schlegelii,7969,Brown guitarfish,100.0,,200,demersal,commercial,elongated,marine
+Rhinoptera javanica,7971,Flapnose ray,165.0,,,reef-associated,commercial,other,"brackish,marine"
+Rhizoprionodon acutus,899,Milk shark,175.0,1,200,benthopelagic,commercial,fusiform,"fresh,brackish,marine"
+Rhizoprionodon oligolinx,902,Grey sharpnose shark,84.5,0,36,reef-associated,commercial,fusiform,marine
+Rhynchobatus djiddensis,5503,Giant guitarfish,310.0,1,75,reef-associated,commercial,elongated,"brackish,marine"
+Rhynchorhamphus georgii,4666,Long billed half beak,31.0,0,,pelagic-neritic,minor commercial,elongated,"fresh,brackish,marine"
+Rhynchorhamphus malabaricus,25000,Malabar halfbeak,35.0,0,,pelagic-neritic,commercial,elongated,marine
+Richardsonichthys leucogaster,12897,Whiteface waspfish,10.0,8,90,reef-associated,,deep,marine
+Samaris cristatus,8290,Cockatoo righteye flounder,22.299999237060547,20,114,demersal,commercial,deep,"brackish,marine"
+Sarda orientalis,114,Striped bonito,102.0,1,167,pelagic-neritic,minor commercial,fusiform,marine
+Sardinella albella,1502,White sardinella,15.0,0,50,pelagic-neritic,commercial,fusiform,"brackish,marine"
+Sardinella fimbriata,1507,Fringescale sardinella,19.0,0,50,pelagic-neritic,commercial,fusiform,"brackish,marine"
+Sardinella gibbosa,1508,Goldstripe sardinella,29.600000381469727,10,70,pelagic-neritic,highly commercial,fusiform,marine
+Sardinella longiceps,1511,Indian oil sardine,23.0,20,200,pelagic-neritic,highly commercial,fusiform,marine
+Sargocentron praslin,7714,Dark-striped squirrelfish,32.0,1,20,reef-associated,minor commercial,fusiform,marine
+Sargocentron rubrum,6625,Redcoat,32.0,1,84,reef-associated,minor commercial,fusiform,marine
+Saurida gracilis,4534,Gracile lizardfish,32.0,0,135,reef-associated,commercial,elongated,marine
+Saurida lessepsianus,67904,,28.219999313354492,20,200,benthopelagic,bycatch,elongated,marine
+Scolecenchelys macroptera,7289,Narrow worm eel,27.5,0,33,reef-associated,,eel,marine
+Saurida nebulosa,8119,Clouded lizardfish,16.5,0,100,reef-associated,commercial,elongated,"brackish,marine"
+Saurida tumbil,6479,Greater lizardfish,60.0,,700,reef-associated,commercial,elongated,marine
+Saurida undosquamis,1055,Brushtooth lizardfish,50.0,1,350,reef-associated,minor commercial,elongated,marine
+Sauromuraenesox vorax,67024,,41.5,,,benthopelagic,,eel,marine
+Scartelaos histophorus,7487,Walking goby,14.0,,,demersal,minor commercial,elongated,"brackish,marine"
+Scartella emarginata,16966,Maned blenny,10.0,,,demersal,commercial,fusiform,marine
+Scarus dubius,4967,Regal parrot,35.599998474121094,1,20,reef-associated,of no interest,fusiform,marine
+Scarus ferrugineus,14380,Rusty parrotfish,41.0,1,60,reef-associated,commercial,fusiform,marine
+Scarus ghobban,5548,Blue-barred parrotfish,75.0,1,90,reef-associated,commercial,fusiform,"brackish,marine"
+Scarus quoyi,5554,Quoy's parrotfish,40.0,2,18,reef-associated,commercial,elongated,marine
+Scatophagus argus,4698,Spotted scat,45.0,0,5,demersal,minor commercial,deep,"fresh,brackish,marine"
+Scoliodon laticaudus,906,Spadenose shark,100.0,10,13,demersal,commercial,fusiform,"brackish,marine"
+Scolopsis aurata,5884,Yellowstripe monocle bream,26.0,1,30,reef-associated,subsistence fisheries,fusiform,marine
+Scolopsis bimaculata,5886,Thumbprint monocle bream,31.0,,60,reef-associated,minor commercial,fusiform,marine
+Scolopsis curite,70504,,,,,reef-associated,,fusiform,marine
+Scolopsis taeniata,5889,Black-streaked monocle bream,36.0,20,50,reef-associated,subsistence fisheries,fusiform,marine
+Scolopsis vosmeri,5883,Whitecheek monocle bream,17.309999465942383,2,25,reef-associated,commercial,fusiform,marine
+Scolopsis xenochrous,5882,Oblique-barred monocle bream,22.0,5,50,reef-associated,subsistence fisheries,fusiform,marine
+Scomberoides commersonnianus,1950,Talang queenfish,120.0,,50,reef-associated,minor commercial,fusiform,"brackish,marine"
+Scomberoides lysan,1951,Doublespotted queenfish,110.0,0,100,reef-associated,minor commercial,fusiform,"brackish,marine"
+Scomberoides tala,1952,Barred queenfish,70.0,10,13,reef-associated,minor commercial,fusiform,marine
+Scomberoides tol,1953,Needlescaled queenfish,60.0,20,50,reef-associated,minor commercial,fusiform,"brackish,marine"
+Scomberomorus commerson,121,Narrow-barred Spanish mackerel,240.0,10,70,pelagic-neritic,highly commercial,fusiform,marine
+Scomberomorus guttatus,123,Indo-Pacific king mackerel,81.5,15,200,pelagic-neritic,highly commercial,fusiform,"brackish,marine"
+Scomberomorus lineolatus,125,Streaked seerfish,94.0,,,pelagic-neritic,commercial,fusiform,marine
+Scorpaena cardinalis,46983,Eastern red scorpionfish,40.5,0,154,reef-associated,,deep,marine
+Scorpaenopsis neglecta,12555,Yellowfin scorpionfish,19.0,0,40,demersal,of no interest,fusiform,marine
+Scorpaenopsis ramaraoi,59506,Rama Rao's scorpionfish,20.799999237060547,1,60,demersal,,fusiform,marine
+Scorpaenopsis venosa,7919,Raggy scorpionfish,25.0,2,95,reef-associated,,fusiform,marine
+Scyris indica,10,Indian threadfish,165.0,20,100,reef-associated,commercial,deep,"brackish,marine"
+Selar crumenophthalmus,387,Bigeye scad,70.0,0,170,reef-associated,highly commercial,fusiform,marine
+Selaroides leptolepis,388,Yellowstripe scad,22.0,1,50,reef-associated,commercial,fusiform,"brackish,marine"
+Seriolina nigrofasciata,1962,Blackbanded trevally,77.5,20,150,reef-associated,minor commercial,deep,"brackish,marine"
+Sorsogona melanoptera,46369,Obscure flathead,14.5,15,117,demersal,,elongated,marine
+Setipinna taty,611,Scaly hairfin anchovy,15.300000190734863,0,50,pelagic-neritic,minor commercial,fusiform,"brackish,marine"
+Siganus canaliculatus,4456,White-spotted spinefoot,40.0,1,50,reef-associated,commercial,fusiform,"brackish,marine"
+Siganus javus,4618,Streaked spinefoot,53.0,0,20,reef-associated,commercial,deep,"brackish,marine"
+Siganus lineatus,4625,Golden-lined spinefoot,43.0,0,25,reef-associated,commercial,fusiform,marine
+Sillaginopodys chondropus,8006,Clubfoot sillago,35.0,0,5,demersal,commercial,elongated,"brackish,marine"
+Sillaginopsis panijus,402,Flathead sillago,44.0,,,demersal,commercial,elongated,"fresh,brackish,marine"
+Sillago sihama,4544,Silver sillago,31.0,0,60,reef-associated,commercial,elongated,"brackish,marine"
+Sillago soringa,8537,Soringa sillago,15.0,5,30,demersal,of no interest,elongated,marine
+Sillago vincenti,8319,Vincent's sillago,30.0,0,10,demersal,minor commercial,elongated,"brackish,marine"
+Sirembo imberbis,8193,Golden cusk,20.0,100,200,demersal,minor commercial,elongated,marine
+Sirembo jerdoni,10527,Brown-banded cusk-eel,12.5,,,demersal,minor commercial,eel,marine
+Solea elongata,14394,Elongate sole,30.0,8,28,demersal,commercial,deep,marine
+Solea ovata,14391,Ovate sole,10.0,,,demersal,commercial,deep,marine
+Sufflamen chrysopterum,5842,Halfmoon triggerfish,30.0,0,80,reef-associated,minor commercial,deep,marine
+Sufflamen fraenatum,1312,Masked triggerfish,38.0,8,186,reef-associated,minor commercial,deep,marine
+Sunagocia carbunculus,15241,Papillose flathead,40.0,,,demersal,of no interest,elongated,marine
+Synaptura albomaculata,25291,Kaup's sole,30.0,,,demersal,of no interest,deep,"brackish,marine"
+Synaptura commersonnii,14395,Commerson's sole,36.0,,,demersal,commercial,deep,"brackish,marine"
+Sphyraena barracuda,1235,Great barracuda,200.0,0,100,reef-associated,minor commercial,elongated,"brackish,marine"
+Sphyraena forsteri,5734,Bigeye barracuda,92.30000305175781,6,300,reef-associated,commercial,elongated,marine
+Sphyraena jello,4827,Pickhandle barracuda,150.0,20,200,reef-associated,commercial,elongated,"brackish,marine"
+Sphyraena obtusata,4493,Obtuse barracuda,55.0,5,200,reef-associated,commercial,elongated,"brackish,marine"
+Sphyraena pinguis,13001,Red barracuda,50.0,3,6,pelagic-neritic,highly commercial,elongated,marine
+Sphyraena putnamae,7938,Sawtooth barracuda,90.0,3,20,reef-associated,commercial,elongated,marine
+Sphyrna lewini,912,Scalloped hammerhead,430.0,0,1043,pelagic-oceanic,commercial,elongated,"brackish,marine"
+Sphyrna zygaena,917,Smooth hammerhead,500.0,0,200,pelagic-oceanic,commercial,elongated,"brackish,marine"
+Trichopodus trichopterus,4675,Three spot gourami,15.0,,,benthopelagic,minor commercial,deep,fresh
+Tripodichthys angustifrons,15228,Black-flag tripodfish,20.0,,15,demersal,subsistence fisheries,deep,marine
+Trypauchen vagina,4897,,22.0,,,demersal,minor commercial,elongated,"brackish,marine"
+Turrum coeruleopinnatum,1924,Coastal trevally,41.0,1,60,reef-associated,minor commercial,deep,marine
+Turrum fulvoguttatum,1926,Yellowspotted trevally,120.0,,100,reef-associated,commercial,fusiform,marine
+Tylosurus crocodilus,977,Hound needlefish,150.0,0,13,reef-associated,commercial,elongated,marine
+Tylosurus melanotus,1317,Keeljaw needlefish,100.0,0,1,reef-associated,commercial,elongated,"fresh,brackish,marine"
+Upeneus guttatus,62425,Twotone goatfish,16.0,8,165,demersal,,fusiform,fresh
+Upeneus japonicus,7879,Japanese goatfish,28.0,4,200,reef-associated,minor commercial,fusiform,marine
+Valenciennea wardii,12615,Ward's sleeper,15.0,5,88,reef-associated,commercial,elongated,marine
+Upeneus luzonius,10546,Dark-barred goatfish,20.0,,,demersal,,fusiform,marine
+Upeneus moluccensis,4444,Goldband goatfish,22.5,10,120,reef-associated,commercial,fusiform,"brackish,marine"
+Upeneus oligospilus,65413,Shortfin goatfish,17.0,0,13,reef-associated,,fusiform,marine
+Upeneus sulphureus,4445,Sulphur goatfish,23.0,10,90,demersal,minor commercial,fusiform,"brackish,marine"
+Upeneus supravittatus,65411,Longfin goatfish,14.0,,40,reef-associated,,fusiform,marine
+Upeneus taeniopterus,5995,Bandtail goatfish,33.0,1,50,reef-associated,commercial,fusiform,marine
+Upeneus tragula,5443,Freckled goatfish,30.0,0,42,reef-associated,commercial,fusiform,"brackish,marine"
+Upeneus vittatus,4821,Striped goatfish,28.0,5,100,reef-associated,commercial,fusiform,"brackish,marine"
+Uranoscopus affinis,56512,,8.069999694824219,240,250,benthopelagic,,elongated,marine
+Uranoscopus archionema,7951,,33.0,60,300,benthopelagic,commercial,elongated,marine
+Uranoscopus cognatus,10549,Two-spined yellow-tail stargazer,16.5,,,demersal,bycatch,elongated,marine
+Uranoscopus guttatus,56494,Dollfus' stargrazer,29.799999237060547,50,55,demersal,,elongated,marine
+Uranoscopus marmoratus,56529,,28.200000762939453,,,demersal,,elongated,marine
+Uraspis helvola,1983,Whitetongue jack,58.0,50,300,reef-associated,minor commercial,fusiform,marine
+Uraspis uraspis,1984,Whitemouth jack,28.0,20,140,reef-associated,minor commercial,fusiform,marine
+Uroconger lepturus,7590,Slender conger,52.0,18,760,demersal,commercial,eel,marine
+Variola albimarginata,6478,White-edged lyretail,65.0,4,200,reef-associated,subsistence fisheries,fusiform,marine
+Variola louti,5354,Yellow-edged lyretail,83.0,3,300,reef-associated,commercial,fusiform,marine
+Velifer hypselopterus,10283,Sailfin velifer,40.0,,110,demersal,minor commercial,deep,marine
+Wallago attu,10243,Wallago,240.0,,,demersal,commercial,elongated,"fresh,brackish"
+Xanthichthys ringens,4285,Sargassum triggerfish,25.0,25,80,reef-associated,minor commercial,deep,marine
+Xenentodon cancila,10124,Freshwater garfish,40.0,0,2,pelagic-neritic,minor commercial,elongated,"fresh,brackish"
+Xiphasia setifer,7563,Hairtail blenny,53.0,2,1190,benthopelagic,commercial,eel,marine
+Xiphias gladius,226,Swordfish,455.0,0,2878,pelagic-oceanic,commercial,elongated,marine
+Xyrichtys novacula,4581,Pearly razorfish,38.0,1,90,reef-associated,minor commercial,elongated,marine
+Xyrichtys rajagopalani,59653,,,,,demersal,,elongated,marine
+Yongeichthys criniger,49161,,15.0,,,demersal,,fusiform,"brackish,marine"
+Zanclus cornutus,5950,Moorish idol,23.0,0,182,reef-associated,subsistence fisheries,deep,marine
+Zebrasoma velifer,1266,Sailfin tang,40.0,0,45,reef-associated,minor commercial,deep,marine
+Zebrias quagga,8194,Fringefin zebra sole,15.0,,,demersal,commercial,deep,marine
+Zebrias synapturoides,14397,Indian zebra sole,15.0,43,125,demersal,commercial,deep,marine

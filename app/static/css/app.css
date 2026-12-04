@@ -98,3 +98,4 @@ html[lang="ta"] body { line-height: 1.65; }
 .iucn-DD { background: #6c757d; } .iucn-LC { background: #2e7d32; } .iucn-NT { background: #7cb342; }
 .iucn-VU { background: #f9a825; color: #212529; } .iucn-EN { background: #ef6c00; }
 .iucn-CR { background: #c62828; } .iucn-EW, .iucn-EX { background: #212529; }
+.badge-inland { background: #e3f1e6; color: #2d5e36; }

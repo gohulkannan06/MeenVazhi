@@ -1,6 +1,6 @@
 # MeenVazhi data QA report
 
-Generated 2026-12-03.
+Generated 2026-12-04.
 
 ## Hard checks
 
@@ -32,6 +32,20 @@ Months with at least one dated record are shown as the month letter; gaps as a d
 | Kanyakumari | 28 | 11/12 | `J F · A M J J A S O N D` | occurrence_record 41 |
 
 Locations needing more data (under 6 dated months or under 20 species): Nagapattinam Fishing Harbour.
+
+## Non-marine species in the records
+
+FishBase lists these as fresh or brackish water only. Their records come from estuaries, lagoons or backwaters inside a location's radius. The app shows a 'backwater / fresh water' badge on them.
+
+- Pulicat (Pazhaverkadu) (4): *Etroplus suratensis*, *Mystus gulio*, *Oreochromis mossambicus*, *Oreochromis niloticus*
+- Chennai (Kasimedu Fishing Harbour) (21): *Anabas testudineus*, *Aplocheilus parvus*, *Channa punctata*, *Channa striata*, *Dichotomyctere fluviatilis*, *Esomus danrica*, *Etroplus suratensis*, *Heteropneustes fossilis*, *Macrognathus aral*, *Mystus gulio*, *Mystus keletius*, *Mystus vittatus*, *Nandus nandus*, *Oreochromis mossambicus*, *Oreochromis niloticus*, *Oryzias melastigma*, *Pseudapocryptes elongatus*, *Pseudetroplus maculatus*, *Puntius sophore*, *Trichopodus trichopterus*, *Wallago attu*
+- Puducherry Fishing Harbour (Thengaithittu) (6): *Channa striata*, *Etroplus suratensis*, *Oreochromis mossambicus*, *Oreochromis niloticus*, *Pseudetroplus maculatus*, *Xenentodon cancila*
+- Cuddalore Fishing Harbour (3): *Channa punctata*, *Etroplus suratensis*, *Oreochromis mossambicus*
+- Karaikal Fishing Harbour (6): *Anabas testudineus*, *Channa punctata*, *Channa striata*, *Etroplus suratensis*, *Heteropneustes fossilis*, *Oreochromis mossambicus*
+- Mandapam / Rameswaram (1): *Oreochromis niloticus*
+- Thoothukudi Fishing Harbour (2): *Channa striata*, *Oryzias melastigma*
+- Colachel Fishing Harbour (6): *Channa striata*, *Etroplus suratensis*, *Heteropneustes fossilis*, *Pseudetroplus maculatus*, *Pseudosphromenus cupanus*, *Xenentodon cancila*
+- Kanyakumari (3): *Channa striata*, *Heteropneustes fossilis*, *Oreochromis niloticus*
 
 ## Names and photos (species with at least one record)
 

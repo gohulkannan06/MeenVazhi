@@ -167,5 +167,11 @@
   "sighting_queued": "No connection. Your sighting is saved on this phone and will be sent automatically when you are back online.",
   "outbox_waiting": "{n} saved sighting(s) waiting to be sent.",
   "outbox_sent": "{n} saved sighting(s) sent for review – thank you!",
-  "outbox_failed": "{n} saved sighting(s) could not be accepted. Please check the details and report again."
+  "outbox_failed": "{n} saved sighting(s) could not be accepted. Please check the details and report again.",
+  "waters": "Lives in",
+  "waters_fresh": "fresh water",
+  "waters_brackish": "brackish water",
+  "waters_marine": "the sea",
+  "inland_short": "Backwater / fresh water",
+  "inland_note": "Not a sea fish: records near this harbour come from an estuary, lagoon or backwater."
 }

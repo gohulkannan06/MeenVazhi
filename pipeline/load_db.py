@@ -8,6 +8,8 @@ from __future__ import annotations
 import datetime as dt
 import sys
 
+from sqlalchemy import inspect, text
+
 from app import create_app
 from app.extensions import db
 from app.models import (ConservationStatus, DataMeta, FishingBanPeriod, Image, Location, Occurrence,
@@ -149,6 +151,7 @@ def load() -> dict:
             sp.habitat = r["habitat"] or None
             sp.fishery_importance = r["fishery_importance"][:60] or None
             sp.body_shape = r.get("body_shape") or None
+            sp.waters = r.get("waters") or None
     names_path = PROCESSED / "species_names_fishbase.csv"
     n_fb_names = 0
     if names_path.exists():
@@ -238,10 +241,30 @@ def load() -> dict:
     return counts
 
 
+def add_missing_columns() -> list[str]:
+    """create_all() never alters existing tables. Add new nullable model columns so that
+    `git pull` + load_db works on an existing database (SQLite or MySQL) without migrations."""
+    insp = inspect(db.engine)
+    added = []
+    for table in db.metadata.sorted_tables:
+        if not insp.has_table(table.name):
+            continue
+        have = {c["name"] for c in insp.get_columns(table.name)}
+        for col in table.columns:
+            if col.name not in have and col.nullable and not col.primary_key:
+                ddl = col.type.compile(dialect=db.engine.dialect)
+                with db.engine.begin() as conn:
+                    conn.execute(text(f"ALTER TABLE {table.name} ADD COLUMN {col.name} {ddl}"))
+                added.append(f"{table.name}.{col.name}")
+    return added
+
+
 def main() -> None:
     app = create_app()
     with app.app_context():
         db.create_all()
+        for c in add_missing_columns():
+            print(f"added column {c}")
         try:
             counts = load()
             db.session.commit()

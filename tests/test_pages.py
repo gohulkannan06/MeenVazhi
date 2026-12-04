@@ -44,3 +44,17 @@ def test_unknown_pages_404(client):
     assert client.get("/location/atlantis").status_code == 404
     assert client.get("/species/99999").status_code == 404
     assert client.get("/lang/fr").status_code == 404
+
+
+def test_inland_species_badge(app, client):
+    from app.extensions import db
+    from app.models import Species
+    sp = Species.query.filter_by(scientific_name="Scomberomorus commerson").one()
+    assert not sp.is_inland
+    sp.waters = "fresh,brackish"  # pretend, to exercise the badge
+    db.session.commit()
+    assert sp.is_inland
+    html = client.get(f"/species/{sp.id}?lang=en").get_data(as_text=True)
+    assert "fresh water, brackish water" in html and "Not a sea fish" in html
+    month = client.get("/location/karaikal?month=8&lang=en").get_data(as_text=True)
+    assert "badge-inland" in month

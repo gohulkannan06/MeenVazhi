@@ -58,11 +58,12 @@ def main() -> None:
 
     facts = con.execute("""
         select o.scientific_name, fb.SpecCode, fb.FBname, fb.Length, fb.DepthRangeShallow, fb.DepthRangeDeep,
-               fb.DemersPelag, fb.Importance, fb.BodyShapeI
+               fb.DemersPelag, fb.Importance, fb.BodyShapeI, fb.Fresh, fb.Brack, fb.Saltwater
         from ours o join fb on lower(fb.Genus || ' ' || fb.Species) = lower(o.scientific_name)
     """).fetchall()
     fact_rows = []
-    for sci, code, fbname, length, dmin, dmax, habitat, importance, shape in facts:
+    for sci, code, fbname, length, dmin, dmax, habitat, importance, shape, fresh, brack, salt in facts:
+        waters = [w for w, flag in (("fresh", fresh), ("brackish", brack), ("marine", salt)) if flag]
         fact_rows.append({
             "scientific_name": sci, "fishbase_spec_code": code, "fb_name": clean(fbname),
             "max_length_cm": length if length else "",
@@ -71,6 +72,7 @@ def main() -> None:
             "habitat": habitat if habitat and habitat != "unknown" else "",
             "fishery_importance": clean(importance),
             "body_shape": SHAPES.get((shape or "").lower(), ""),
+            "waters": ",".join(waters),  # FishBase Fresh/Brack/Saltwater flags
         })
     write_csv(PROCESSED / "species_facts.csv", fact_rows)
 

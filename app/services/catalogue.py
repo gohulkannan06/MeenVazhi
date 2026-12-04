@@ -45,6 +45,7 @@ def species_card(sp: Species) -> dict:
         "group": sp.taxon_group,
         "thumb": img.file_thumb if img else None,
         "protected": sp.is_protected,
+        "inland": sp.is_inland,
     }
 
 
@@ -133,7 +134,7 @@ def species_detail(sp: Species) -> dict:
                    "field_verified": n.field_verified, "region_note": n.region_note} for n in sp.names],
         "facts": {"max_length_cm": float(sp.max_length_cm) if sp.max_length_cm else None,
                   "depth_min_m": sp.depth_min_m, "depth_max_m": sp.depth_max_m,
-                  "habitat": sp.habitat, "fishery_importance": sp.fishery_importance,
+                  "habitat": sp.habitat, "waters": sp.waters.split(",") if sp.waters else [], "fishery_importance": sp.fishery_importance,
                   "identifying_features_en": sp.identifying_features_en,
                   "identifying_features_ta": sp.identifying_features_ta},
         "images": [{"thumb": i.file_thumb, "medium": i.file_medium, "author": i.author,

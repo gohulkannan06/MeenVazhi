@@ -99,19 +99,21 @@ def build() -> list[str]:
     # --- per location -------------------------------------------------------------------------
     out += ["## Species per location", "",
             "Top species are ranked by the number of underlying records.", "",
-            "| Location | State | Species | Dated months | Most-recorded species |", "|---|---|---:|---:|---|"]
+            "| Location | State | Species | of which non-marine | Dated months | Most-recorded species |",
+            "|---|---|---:|---:|---:|---|"]
     for loc in locations:
         rows = (db.session.query(Occurrence.species_id, func.sum(Occurrence.record_count))
                 .filter(Occurrence.location_id == loc.id).group_by(Occurrence.species_id)
                 .order_by(func.sum(Occurrence.record_count).desc()).all())
         months = {m for (m,) in db.session.query(Occurrence.month).filter(
             Occurrence.location_id == loc.id, Occurrence.month.isnot(None)).distinct()}
+        inland = sum(1 for sid, _ in rows if db.session.get(Species, sid).is_inland)
         top = []
         for sid, _ in rows[:5]:
             sp = db.session.get(Species, sid)
             name = sp.preferred_name("en")
             top.append(f"*{sp.scientific_name}*" + (f" ({name})" if name else ""))
-        out.append(f"| {loc.name_en} | {loc.state} | {len(rows)} | {len(months)}/12 | {'; '.join(top) or '—'} |")
+        out.append(f"| {loc.name_en} | {loc.state} | {len(rows)} | {inland} | {len(months)}/12 | {'; '.join(top) or '—'} |")
     out.append("")
 
     # --- seasonality across the coast ----------------------------------------------------------

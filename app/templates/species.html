@@ -49,6 +49,7 @@
           {% if sp.facts.max_length_cm %}<tr><th scope="row">{{ t('max_length') }}</th><td>{{ sp.facts.max_length_cm }} cm</td></tr>{% endif %}
           {% if sp.facts.depth_min_m is not none and sp.facts.depth_max_m %}<tr><th scope="row">{{ t('depth') }}</th><td>{{ sp.facts.depth_min_m }}–{{ sp.facts.depth_max_m }} m</td></tr>{% endif %}
           {% if sp.facts.habitat %}<tr><th scope="row">{{ t('habitat') }}</th><td>{{ sp.facts.habitat }}</td></tr>{% endif %}
+          {% if sp.facts.waters %}<tr><th scope="row">{{ t('waters') }}</th><td>{% for w in sp.facts.waters %}{{ t('waters_' ~ w) }}{{ ', ' if not loop.last }}{% endfor %}{% if 'marine' not in sp.facts.waters %}<div class="small text-muted">{{ t('inland_note') }}</div>{% endif %}</td></tr>{% endif %}
           {% if sp.conservation and sp.conservation.iucn and sp.conservation.iucn != 'NE' %}<tr><th scope="row">{{ t('iucn_label') }}</th><td><span class="badge iucn-{{ sp.conservation.iucn }}">{{ sp.conservation.iucn }}</span> {{ t('iucn_' ~ sp.conservation.iucn) }}{% if sp.conservation.iucn_year %} <small class="text-muted">({{ t('assessed') }} {{ sp.conservation.iucn_year }})</small>{% endif %}</td></tr>{% endif %}
         </tbody>
       </table>

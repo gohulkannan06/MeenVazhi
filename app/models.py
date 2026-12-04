@@ -99,6 +99,7 @@ class Species(db.Model):
     identifying_features_en = db.Column(db.Text)
     identifying_features_ta = db.Column(db.Text)
     body_shape = db.Column(db.String(30))
+    waters = db.Column(db.String(30))  # subset of fresh,brackish,marine (FishBase)
     dominant_colour = db.Column(db.String(30))
     has_spots_or_bars = db.Column(db.Boolean)
     fishery_importance = db.Column(db.String(60))
@@ -126,6 +127,11 @@ class Species(db.Model):
             if im.is_primary:
                 return im
         return self.images[0] if self.images else None
+
+    @property
+    def is_inland(self) -> bool:
+        """Known not to live in the sea: records at a harbour come from an estuary, lagoon or backwater."""
+        return bool(self.waters) and "marine" not in self.waters.split(",")
 
     @property
     def is_protected(self) -> bool:
