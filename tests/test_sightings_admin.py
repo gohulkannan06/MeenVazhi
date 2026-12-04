@@ -133,3 +133,32 @@ def test_import_csv(admin_client, monkeypatch, tmp_path):
     assert "1 loaded into the database" in r.get_data(as_text=True)
     assert Occurrence.query.filter_by(month=2, evidence_type="literature").count() == 1
     assert "Table 3" in (tmp_path / "literature_records.csv").read_text(encoding="utf-8")
+
+
+def _api_token(client):
+    r = client.get("/api/csrf")
+    assert r.headers["Cache-Control"] == "no-store"
+    return r.get_json()["csrf_token"]
+
+
+def test_api_sighting_for_offline_outbox(client):
+    data = {"csrf_token": _api_token(client), "location": "karaikal", "observed_on": dt.date.today().isoformat(),
+            "species_text": "vanjiram"}
+    r = client.post("/api/sightings", data=data)
+    assert r.status_code == 201 and r.get_json()["status"] == "pending"
+    assert Sighting.query.one().species_text == "vanjiram"
+
+
+def test_api_sighting_errors(client):
+    token = _api_token(client)
+    base = {"location": "karaikal", "observed_on": dt.date.today().isoformat(), "species_text": "x"}
+    assert client.post("/api/sightings", data=base).status_code == 400                       # no token
+    assert client.post("/api/sightings", data=base | {"csrf_token": token, "website": "x"}).status_code == 400
+    r = client.post("/api/sightings", data=base | {"csrf_token": token, "location": "atlantis"})
+    assert r.status_code == 422 and r.get_json()["error"] == "sighting_need_location"
+    assert Sighting.query.count() == 0
+
+
+def test_sighting_page_is_in_offline_shell(client):
+    assert '"/sighting"' in client.get("/sw.js").get_data(as_text=True)
+    assert 'id="sighting-form"' in client.get("/sighting").get_data(as_text=True)

@@ -2,13 +2,18 @@
    Pack metadata lives in IndexedDB ("meenvazhi" db, "packs" store); pages + photos live in Cache Storage. */
 (function () {
   const S = window.MV_I18N || {};
-  const DB_NAME = "meenvazhi", STORE = "packs";
+  const DB_NAME = "meenvazhi", STORE = "packs", OUTBOX = "outbox";
 
   // ---------- tiny IndexedDB helper ----------
+  // v1: packs. v2: outbox (sightings made without a connection, sent when back online).
   function idb() {
     return new Promise((resolve, reject) => {
-      const open = indexedDB.open(DB_NAME, 1);
-      open.onupgradeneeded = () => open.result.createObjectStore(STORE, { keyPath: "slug" });
+      const open = indexedDB.open(DB_NAME, 2);
+      open.onupgradeneeded = () => {
+        const db = open.result;
+        if (!db.objectStoreNames.contains(STORE)) db.createObjectStore(STORE, { keyPath: "slug" });
+        if (!db.objectStoreNames.contains(OUTBOX)) db.createObjectStore(OUTBOX, { keyPath: "id", autoIncrement: true });
+      };
       open.onsuccess = () => resolve(open.result);
       open.onerror = () => reject(open.error);
     });
@@ -25,8 +30,17 @@
     const db = await idb();
     return new Promise((res, rej) => { const tx = db.transaction(STORE, "readwrite"); tx.objectStore(STORE).put(pack); tx.oncomplete = res; tx.onerror = () => rej(tx.error); });
   }
+  async function outboxAll() {
+    const db = await idb();
+    return new Promise((res) => { const r = db.transaction(OUTBOX).objectStore(OUTBOX).getAll(); r.onsuccess = () => res(r.result || []); r.onerror = () => res([]); });
+  }
+  async function outboxWrite(fn) {
+    const db = await idb();
+    return new Promise((res, rej) => { const tx = db.transaction(OUTBOX, "readwrite"); fn(tx.objectStore(OUTBOX)); tx.oncomplete = res; tx.onerror = () => rej(tx.error); });
+  }
   window.MV = window.MV || {};
   MV.packs = { get: packGet, all: packAll };
+  MV.outbox = { all: outboxAll };
 
   // ---------- service worker ----------
   if ("serviceWorker" in navigator) {
@@ -69,7 +83,7 @@
     if (!banner) return;
     banner.classList.toggle("d-none", navigator.onLine);
   }
-  window.addEventListener("online", () => { updateOnline(); checkUpdates(); });
+  window.addEventListener("online", () => { updateOnline(); checkUpdates(); flushOutbox(); });
   window.addEventListener("offline", updateOnline);
   updateOnline();
 
@@ -149,4 +163,68 @@
     } catch (e) {}
   }
   checkUpdates();
+
+  // ---------- sighting outbox ----------
+  const fmt = (text, n) => (text || "").replace("{n}", n);
+
+  async function renderOutbox() {
+    const el = document.getElementById("outbox-status");
+    if (!el) return;
+    const n = (await outboxAll()).length;
+    el.textContent = n ? fmt(S.outbox_waiting, n) : "";
+    el.classList.toggle("d-none", !n);
+  }
+
+  // No connection when the form is sent: keep the fields (and photo) on the phone instead.
+  const form = document.getElementById("sighting-form");
+  form && form.addEventListener("submit", async (e) => {
+    if (navigator.onLine) return;                       // normal submit
+    e.preventDefault();
+    if (!form.reportValidity()) return;
+    const data = new FormData(form), fields = {};
+    let photo = null, photoName = null;
+    for (const [k, v] of data.entries()) {
+      if (k === "csrf_token") continue;                 // a fresh token is fetched when sending
+      if (v instanceof Blob) { if (v.size) { photo = v; photoName = v.name || "photo.jpg"; } }
+      else fields[k] = v;
+    }
+    try {
+      await outboxWrite((st) => st.add({ fields, photo, photoName, queued_at: new Date().toISOString() }));
+      form.reset();
+      const ok = document.createElement("div");
+      ok.className = "alert alert-info";
+      ok.textContent = S.sighting_queued || "Saved on this phone; it will be sent when you are online.";
+      form.before(ok);
+      renderOutbox();
+    } catch (err) { alert(S.save_failed || "Could not save"); }
+  });
+
+  let flushing = false;
+  async function flushOutbox() {
+    if (flushing || !navigator.onLine) return;
+    const items = await outboxAll();
+    if (!items.length) return;
+    flushing = true;
+    let sent = 0, refused = 0;
+    try {
+      const token = (await (await fetch("/api/csrf", { cache: "no-store", credentials: "same-origin" })).json()).csrf_token;
+      for (const it of items) {
+        const fd = new FormData();
+        for (const [k, v] of Object.entries(it.fields)) fd.append(k, v);
+        if (it.photo) fd.append("photo", it.photo, it.photoName || "photo.jpg");
+        fd.append("csrf_token", token);
+        const r = await fetch("/api/sightings", { method: "POST", body: fd, credentials: "same-origin" });
+        if (r.status === 201) { await outboxWrite((st) => st.delete(it.id)); sent++; }
+        else if (r.status === 422) { await outboxWrite((st) => st.delete(it.id)); refused++; }  // invalid: retrying will not help
+        else break;                                     // rate limit or server trouble: try again later
+      }
+    } catch (e) { /* offline again: keep the rest for next time */ }
+    flushing = false;
+    if (sent) showToast(fmt(S.outbox_sent, sent));
+    if (refused) showToast(fmt(S.outbox_failed, refused));
+    renderOutbox();
+  }
+  MV.outbox.flush = flushOutbox;
+  renderOutbox();
+  flushOutbox();
 })();

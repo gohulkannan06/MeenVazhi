@@ -65,7 +65,7 @@
 <script src="{{ url_for('static', filename='vendor/bootstrap/bootstrap.bundle.min.js') }}"></script>
 <script>
   window.MV_I18N = {
-    {% for k in ['save_offline','update_offline','saved_on','not_saved','save_failed','offline_data','updates_available','update_ready','species'] %}
+    {% for k in ['save_offline','update_offline','saved_on','not_saved','save_failed','offline_data','updates_available','update_ready','species','sighting_queued','outbox_waiting','outbox_sent','outbox_failed'] %}
     {{ k }}: {{ t(k) | tojson }}{{ ',' if not loop.last }}
     {% endfor %}
   };

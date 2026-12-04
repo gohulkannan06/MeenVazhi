@@ -163,5 +163,9 @@
   "iucn_CR": "Critically Endangered",
   "iucn_EW": "Extinct in the Wild",
   "iucn_EX": "Extinct",
-  "assessed": "assessed"
+  "assessed": "assessed",
+  "sighting_queued": "No connection. Your sighting is saved on this phone and will be sent automatically when you are back online.",
+  "outbox_waiting": "{n} saved sighting(s) waiting to be sent.",
+  "outbox_sent": "{n} saved sighting(s) sent for review – thank you!",
+  "outbox_failed": "{n} saved sighting(s) could not be accepted. Please check the details and report again."
 }

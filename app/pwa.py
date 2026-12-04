@@ -29,7 +29,7 @@ def _data_version() -> str:
 
 @bp.get("/sw.js")
 def service_worker():
-    shell = ["/offline"] + [url_for("static", filename=f) for f in SHELL_STATIC]
+    shell = ["/offline", "/sighting"] + [url_for("static", filename=f) for f in SHELL_STATIC]
     body = render_template_string(SW_SOURCE.read_text(encoding="utf-8"),
                                   version=f"{APP_VERSION}-{_data_version()}", shell_files=shell)
     resp = current_app.response_class(body, mimetype="application/javascript")

@@ -1,7 +1,8 @@
 from flask import Blueprint, abort, jsonify, request
 
-from ..extensions import db
+from ..extensions import db, limiter
 from ..models import Location, Source, Species
+from ..security import csrf_protect
 from ..services import catalogue
 from ..services.search import search
 
@@ -122,3 +123,34 @@ def identify_species():
     if errors:
         abort(400, description="; ".join(errors))
     return identify(**kw)
+
+
+@bp.get("/csrf")
+def csrf():
+    """Fresh form token for the offline outbox: a sighting queued on a phone is sent later, when the
+    token baked into the cached page may belong to an expired session."""
+    from ..security import csrf_token
+
+    resp = jsonify(csrf_token=csrf_token())
+    resp.headers["Cache-Control"] = "no-store"
+    return resp
+
+
+@bp.post("/sightings")
+@limiter.limit("10 per hour")
+@csrf_protect
+def create_sighting():
+    """Same fields and checks as the /sighting form, JSON answer. Used to send sightings queued offline."""
+    from ..i18n import translate
+    from ..services.sightings import SightingError, submit
+
+    form = request.form
+    if form.get("website"):  # honeypot
+        abort(400, description="Rejected.")
+    try:
+        s = submit(form.get("location", ""), form.get("observed_on", ""), form.get("species_id"),
+                   form.get("species_text", ""), form.get("observer_name", ""), form.get("notes", ""),
+                   request.files.get("photo"))
+    except SightingError as exc:
+        return jsonify(error=str(exc), message=translate(str(exc))), 422
+    return jsonify(id=s.id, status=s.status), 201

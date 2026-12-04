@@ -82,9 +82,12 @@ self.addEventListener("fetch", (event) => {
     event.respondWith(cacheFirst(req, IMAGES));
   } else if (url.pathname.startsWith("/static/")) {
     event.respondWith(cacheFirst(req, SHELL));
+  } else if (url.pathname === "/api/csrf") {
+    return;                                            // token must always come from the server
   } else if (url.pathname.startsWith("/api/")) {
     event.respondWith(networkFirst(req, API, 4000));
   } else if (req.mode === "navigate") {
-    event.respondWith(networkFirst(req, PAGES, 4000, "/offline"));
+    // The sighting form works offline (the outbox sends it later), also when opened as /sighting?species_id=…
+    event.respondWith(networkFirst(req, PAGES, 4000, url.pathname === "/sighting" ? "/sighting" : "/offline"));
   }
 });
