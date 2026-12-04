@@ -1,0 +1,8 @@
+# Training the photo-ID model (laptop with an NVIDIA GPU only; not needed on the server)
+# Install torch first from the CUDA index:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+torch
+torchvision
+onnx
+onnxruntime
+-r requirements-pipeline.txt
