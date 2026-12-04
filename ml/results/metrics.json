@@ -1,0 +1,926 @@
+{
+ "date": "2026-12-04",
+ "arch": "efficientnet_v2_s",
+ "epochs_planned": 15,
+ "epochs_run": 15,
+ "train_seen": {
+  "top1": 0.9923999905586243,
+  "top5": 1.0,
+  "mean_class_top1": 0.9925288497391741,
+  "n": 2500
+ },
+ "answer_threshold": 0.79,
+ "split": {
+  "train": 14824,
+  "val": 2561,
+  "test": 3014
+ },
+ "test": {
+  "top1": 0.8357664346694946,
+  "top5": 0.9465826153755188,
+  "mean_class_top1": 0.8357108642729526,
+  "n": 3014
+ },
+ "thresholds": [
+  {
+   "min_confidence": 0.3,
+   "answered": 0.9698075652122498,
+   "accuracy": 0.8563120365142822
+  },
+  {
+   "min_confidence": 0.5,
+   "answered": 0.9007962942123413,
+   "accuracy": 0.8972375392913818
+  },
+  {
+   "min_confidence": 0.7,
+   "answered": 0.8155275583267212,
+   "accuracy": 0.9344996213912964
+  },
+  {
+   "min_confidence": 0.79,
+   "answered": 0.7697412371635437,
+   "accuracy": 0.949999988079071
+  },
+  {
+   "min_confidence": 0.9,
+   "answered": 0.6672196388244629,
+   "accuracy": 0.9716559052467346
+  }
+ ],
+ "per_class": [
+  {
+   "scientific_name": "Psettodes erumei",
+   "test_photos": 8,
+   "top1": 0.625
+  },
+  {
+   "scientific_name": "Caranx ignobilis",
+   "test_photos": 18,
+   "top1": 0.7777777910232544
+  },
+  {
+   "scientific_name": "Odonus niger",
+   "test_photos": 20,
+   "top1": 0.8500000238418579
+  },
+  {
+   "scientific_name": "Megalaspis cordyla",
+   "test_photos": 13,
+   "top1": 0.7692307829856873
+  },
+  {
+   "scientific_name": "Parastromateus niger",
+   "test_photos": 13,
+   "top1": 0.8461538553237915
+  },
+  {
+   "scientific_name": "Caranx sexfasciatus",
+   "test_photos": 16,
+   "top1": 0.6875
+  },
+  {
+   "scientific_name": "Rachycentron canadum",
+   "test_photos": 19,
+   "top1": 0.6315789222717285
+  },
+  {
+   "scientific_name": "Sphyrna lewini",
+   "test_photos": 25,
+   "top1": 0.7599999904632568
+  },
+  {
+   "scientific_name": "Euthynnus affinis",
+   "test_photos": 13,
+   "top1": 0.7692307829856873
+  },
+  {
+   "scientific_name": "Scomberomorus commerson",
+   "test_photos": 19,
+   "top1": 0.5789473652839661
+  },
+  {
+   "scientific_name": "Sillago sihama",
+   "test_photos": 15,
+   "top1": 0.800000011920929
+  },
+  {
+   "scientific_name": "Epinephelus coioides",
+   "test_photos": 21,
+   "top1": 0.8571428656578064
+  },
+  {
+   "scientific_name": "Hemiramphus far",
+   "test_photos": 17,
+   "top1": 0.8823529481887817
+  },
+  {
+   "scientific_name": "Hippocampus kuda",
+   "test_photos": 18,
+   "top1": 0.8888888955116272
+  },
+  {
+   "scientific_name": "Lutjanus argentimaculatus",
+   "test_photos": 20,
+   "top1": 0.699999988079071
+  },
+  {
+   "scientific_name": "Mobula mobular",
+   "test_photos": 16,
+   "top1": 1.0
+  },
+  {
+   "scientific_name": "Rastrelliger kanagurta",
+   "test_photos": 17,
+   "top1": 0.7647058963775635
+  },
+  {
+   "scientific_name": "Sphyraena jello",
+   "test_photos": 23,
+   "top1": 0.9130434989929199
+  },
+  {
+   "scientific_name": "Mugil cephalus",
+   "test_photos": 26,
+   "top1": 0.6153846383094788
+  },
+  {
+   "scientific_name": "Chirocentrus dorab",
+   "test_photos": 7,
+   "top1": 0.8571428656578064
+  },
+  {
+   "scientific_name": "Maculabatis gerrardi",
+   "test_photos": 5,
+   "top1": 1.0
+  },
+  {
+   "scientific_name": "Tylosurus crocodilus",
+   "test_photos": 20,
+   "top1": 0.75
+  },
+  {
+   "scientific_name": "Istiophorus platypterus",
+   "test_photos": 16,
+   "top1": 0.8125
+  },
+  {
+   "scientific_name": "Lethrinus lentjan",
+   "test_photos": 27,
+   "top1": 0.6666666865348816
+  },
+  {
+   "scientific_name": "Lutjanus johnii",
+   "test_photos": 22,
+   "top1": 0.9090909361839294
+  },
+  {
+   "scientific_name": "Scomberoides commersonnianus",
+   "test_photos": 24,
+   "top1": 0.75
+  },
+  {
+   "scientific_name": "Chanos chanos",
+   "test_photos": 27,
+   "top1": 0.5555555820465088
+  },
+  {
+   "scientific_name": "Eleutheronema tetradactylum",
+   "test_photos": 12,
+   "top1": 1.0
+  },
+  {
+   "scientific_name": "Leiognathus equula",
+   "test_photos": 21,
+   "top1": 0.8571428656578064
+  },
+  {
+   "scientific_name": "Sphyraena obtusata",
+   "test_photos": 34,
+   "top1": 0.8823529481887817
+  },
+  {
+   "scientific_name": "Thunnus albacares",
+   "test_photos": 17,
+   "top1": 0.9411764740943909
+  },
+  {
+   "scientific_name": "Trichiurus lepturus",
+   "test_photos": 20,
+   "top1": 0.800000011920929
+  },
+  {
+   "scientific_name": "Epinephelus malabaricus",
+   "test_photos": 21,
+   "top1": 0.761904776096344
+  },
+  {
+   "scientific_name": "Lates calcarifer",
+   "test_photos": 20,
+   "top1": 0.6000000238418579
+  },
+  {
+   "scientific_name": "Otolithes ruber",
+   "test_photos": 12,
+   "top1": 0.75
+  },
+  {
+   "scientific_name": "Scoliodon laticaudus",
+   "test_photos": 9,
+   "top1": 0.5555555820465088
+  },
+  {
+   "scientific_name": "Selar crumenophthalmus",
+   "test_photos": 35,
+   "top1": 0.6000000238418579
+  },
+  {
+   "scientific_name": "Harpadon nehereus",
+   "test_photos": 10,
+   "top1": 0.8999999761581421
+  },
+  {
+   "scientific_name": "Lethrinus nebulosus",
+   "test_photos": 24,
+   "top1": 0.875
+  },
+  {
+   "scientific_name": "Katsuwonus pelamis",
+   "test_photos": 24,
+   "top1": 0.75
+  },
+  {
+   "scientific_name": "Rhincodon typus",
+   "test_photos": 23,
+   "top1": 0.95652174949646
+  },
+  {
+   "scientific_name": "Acanthocybium solandri",
+   "test_photos": 18,
+   "top1": 0.8333333134651184
+  },
+  {
+   "scientific_name": "Carcharhinus limbatus",
+   "test_photos": 17,
+   "top1": 0.6470588445663452
+  },
+  {
+   "scientific_name": "Epinephelus lanceolatus",
+   "test_photos": 14,
+   "top1": 0.8571428656578064
+  },
+  {
+   "scientific_name": "Pateobatis jenkinsii",
+   "test_photos": 10,
+   "top1": 0.800000011920929
+  },
+  {
+   "scientific_name": "Terapon jarbua",
+   "test_photos": 27,
+   "top1": 0.7777777910232544
+  },
+  {
+   "scientific_name": "Diodon hystrix",
+   "test_photos": 20,
+   "top1": 0.800000011920929
+  },
+  {
+   "scientific_name": "Diodon holocanthus",
+   "test_photos": 35,
+   "top1": 0.8857142925262451
+  },
+  {
+   "scientific_name": "Lutjanus fulviflamma",
+   "test_photos": 19,
+   "top1": 0.9473684430122375
+  },
+  {
+   "scientific_name": "Lutjanus rivulatus",
+   "test_photos": 24,
+   "top1": 0.875
+  },
+  {
+   "scientific_name": "Plotosus lineatus",
+   "test_photos": 24,
+   "top1": 0.9583333134651184
+  },
+  {
+   "scientific_name": "Scomberoides lysan",
+   "test_photos": 24,
+   "top1": 0.625
+  },
+  {
+   "scientific_name": "Gnathanodon speciosus",
+   "test_photos": 17,
+   "top1": 1.0
+  },
+  {
+   "scientific_name": "Arothron hispidus",
+   "test_photos": 29,
+   "top1": 0.7586206793785095
+  },
+  {
+   "scientific_name": "Arothron immaculatus",
+   "test_photos": 16,
+   "top1": 0.9375
+  },
+  {
+   "scientific_name": "Gerres filamentosus",
+   "test_photos": 14,
+   "top1": 0.8571428656578064
+  },
+  {
+   "scientific_name": "Gymnothorax favagineus",
+   "test_photos": 24,
+   "top1": 0.9583333134651184
+  },
+  {
+   "scientific_name": "Sufflamen fraenatum",
+   "test_photos": 15,
+   "top1": 0.7333333492279053
+  },
+  {
+   "scientific_name": "Chaetodon collare",
+   "test_photos": 24,
+   "top1": 1.0
+  },
+  {
+   "scientific_name": "Cyclichthys orbicularis",
+   "test_photos": 13,
+   "top1": 1.0
+  },
+  {
+   "scientific_name": "Drepane punctata",
+   "test_photos": 14,
+   "top1": 0.9285714030265808
+  },
+  {
+   "scientific_name": "Glossogobius giuris",
+   "test_photos": 22,
+   "top1": 0.7272727489471436
+  },
+  {
+   "scientific_name": "Lagocephalus lunaris",
+   "test_photos": 11,
+   "top1": 0.9090909361839294
+  },
+  {
+   "scientific_name": "Scolopsis vosmeri",
+   "test_photos": 22,
+   "top1": 0.9545454382896423
+  },
+  {
+   "scientific_name": "Selaroides leptolepis",
+   "test_photos": 13,
+   "top1": 0.692307710647583
+  },
+  {
+   "scientific_name": "Tetrosomus gibbosus",
+   "test_photos": 19,
+   "top1": 0.8947368264198303
+  },
+  {
+   "scientific_name": "Gymnura poecilura",
+   "test_photos": 9,
+   "top1": 0.6666666865348816
+  },
+  {
+   "scientific_name": "Lactoria cornuta",
+   "test_photos": 21,
+   "top1": 0.9523809552192688
+  },
+  {
+   "scientific_name": "Pomadasys kaakan",
+   "test_photos": 27,
+   "top1": 0.7777777910232544
+  },
+  {
+   "scientific_name": "Pterois russelii",
+   "test_photos": 7,
+   "top1": 0.7142857313156128
+  },
+  {
+   "scientific_name": "Scatophagus argus",
+   "test_photos": 21,
+   "top1": 0.7142857313156128
+  },
+  {
+   "scientific_name": "Siganus javus",
+   "test_photos": 24,
+   "top1": 0.7083333134651184
+  },
+  {
+   "scientific_name": "Alopias pelagicus",
+   "test_photos": 24,
+   "top1": 0.9583333134651184
+  },
+  {
+   "scientific_name": "Arothron stellatus",
+   "test_photos": 34,
+   "top1": 0.8529411554336548
+  },
+  {
+   "scientific_name": "Centriscus scutatus",
+   "test_photos": 6,
+   "top1": 1.0
+  },
+  {
+   "scientific_name": "Istigobius ornatus",
+   "test_photos": 25,
+   "top1": 0.8399999737739563
+  },
+  {
+   "scientific_name": "Ostorhinchus fasciatus",
+   "test_photos": 31,
+   "top1": 1.0
+  },
+  {
+   "scientific_name": "Pseudorhombus arsius",
+   "test_photos": 18,
+   "top1": 1.0
+  },
+  {
+   "scientific_name": "Rhinobatos lionotus",
+   "test_photos": 2,
+   "top1": 0.5
+  },
+  {
+   "scientific_name": "Takifugu oblongus",
+   "test_photos": 15,
+   "top1": 0.8666666746139526
+  },
+  {
+   "scientific_name": "Upeneus tragula",
+   "test_photos": 11,
+   "top1": 1.0
+  },
+  {
+   "scientific_name": "Acanthurus mata",
+   "test_photos": 27,
+   "top1": 0.9259259104728699
+  },
+  {
+   "scientific_name": "Aluterus monoceros",
+   "test_photos": 16,
+   "top1": 0.875
+  },
+  {
+   "scientific_name": "Cephalopholis sonnerati",
+   "test_photos": 19,
+   "top1": 0.8947368264198303
+  },
+  {
+   "scientific_name": "Gymnothorax undulatus",
+   "test_photos": 23,
+   "top1": 0.9130434989929199
+  },
+  {
+   "scientific_name": "Lutjanus fulvus",
+   "test_photos": 19,
+   "top1": 0.8947368264198303
+  },
+  {
+   "scientific_name": "Monodactylus argenteus",
+   "test_photos": 26,
+   "top1": 1.0
+  },
+  {
+   "scientific_name": "Neotrygon indica",
+   "test_photos": 15,
+   "top1": 0.800000011920929
+  },
+  {
+   "scientific_name": "Parupeneus indicus",
+   "test_photos": 18,
+   "top1": 1.0
+  },
+  {
+   "scientific_name": "Plectorhinchus gibbosus",
+   "test_photos": 34,
+   "top1": 0.9411764740943909
+  },
+  {
+   "scientific_name": "Pomacentrus tripunctatus",
+   "test_photos": 26,
+   "top1": 0.9230769276618958
+  },
+  {
+   "scientific_name": "Alectis ciliaris",
+   "test_photos": 19,
+   "top1": 0.7894737124443054
+  },
+  {
+   "scientific_name": "Alepes vari",
+   "test_photos": 17,
+   "top1": 0.8823529481887817
+  },
+  {
+   "scientific_name": "Atule mate",
+   "test_photos": 19,
+   "top1": 0.8421052694320679
+  },
+  {
+   "scientific_name": "Platycaranx chrysophrys",
+   "test_photos": 6,
+   "top1": 1.0
+  },
+  {
+   "scientific_name": "Stethojulis trilineata",
+   "test_photos": 24,
+   "top1": 0.75
+  },
+  {
+   "scientific_name": "Trachinocephalus myops",
+   "test_photos": 15,
+   "top1": 0.9333333373069763
+  },
+  {
+   "scientific_name": "Ablennes hians",
+   "test_photos": 12,
+   "top1": 0.25
+  },
+  {
+   "scientific_name": "Abudefduf bengalensis",
+   "test_photos": 29,
+   "top1": 1.0
+  },
+  {
+   "scientific_name": "Amblygobius semicinctus",
+   "test_photos": 8,
+   "top1": 1.0
+  },
+  {
+   "scientific_name": "Asterropteryx semipunctata",
+   "test_photos": 10,
+   "top1": 1.0
+  },
+  {
+   "scientific_name": "Canthigaster petersii",
+   "test_photos": 17,
+   "top1": 0.9411764740943909
+  },
+  {
+   "scientific_name": "Chaetodon octofasciatus",
+   "test_photos": 24,
+   "top1": 0.9583333134651184
+  },
+  {
+   "scientific_name": "Coryphaena hippurus",
+   "test_photos": 18,
+   "top1": 0.8888888955116272
+  },
+  {
+   "scientific_name": "Diagramma pictum",
+   "test_photos": 19,
+   "top1": 0.7894737124443054
+  },
+  {
+   "scientific_name": "Gymnothorax pseudothyrsoideus",
+   "test_photos": 24,
+   "top1": 0.8333333134651184
+  },
+  {
+   "scientific_name": "Halichoeres nigrescens",
+   "test_photos": 28,
+   "top1": 0.8214285969734192
+  },
+  {
+   "scientific_name": "Lutjanus lemniscatus",
+   "test_photos": 47,
+   "top1": 0.8297872543334961
+  },
+  {
+   "scientific_name": "Muraenesox bagio",
+   "test_photos": 12,
+   "top1": 0.75
+  },
+  {
+   "scientific_name": "Pterois miles",
+   "test_photos": 17,
+   "top1": 0.8823529481887817
+  },
+  {
+   "scientific_name": "Rhizoprionodon acutus",
+   "test_photos": 30,
+   "top1": 0.2666666805744171
+  },
+  {
+   "scientific_name": "Sargocentron rubrum",
+   "test_photos": 19,
+   "top1": 0.8421052694320679
+  },
+  {
+   "scientific_name": "Scarus ghobban",
+   "test_photos": 23,
+   "top1": 0.8695651888847351
+  },
+  {
+   "scientific_name": "Strongylura strongylura",
+   "test_photos": 14,
+   "top1": 1.0
+  },
+  {
+   "scientific_name": "Triacanthus biaculeatus",
+   "test_photos": 5,
+   "top1": 1.0
+  },
+  {
+   "scientific_name": "Boleophthalmus boddarti",
+   "test_photos": 23,
+   "top1": 0.9130434989929199
+  },
+  {
+   "scientific_name": "Cephalopholis formosa",
+   "test_photos": 24,
+   "top1": 0.9166666865348816
+  },
+  {
+   "scientific_name": "Cheilinus chlorourus",
+   "test_photos": 20,
+   "top1": 0.8999999761581421
+  },
+  {
+   "scientific_name": "Dactyloptena orientalis",
+   "test_photos": 17,
+   "top1": 1.0
+  },
+  {
+   "scientific_name": "Echidna nebulosa",
+   "test_photos": 24,
+   "top1": 0.8333333134651184
+  },
+  {
+   "scientific_name": "Epinephelus merra",
+   "test_photos": 18,
+   "top1": 0.8888888955116272
+  },
+  {
+   "scientific_name": "Gymnothorax fimbriatus",
+   "test_photos": 18,
+   "top1": 1.0
+  },
+  {
+   "scientific_name": "Gymnothorax flavimarginatus",
+   "test_photos": 39,
+   "top1": 0.8974359035491943
+  },
+  {
+   "scientific_name": "Istiblennius dussumieri",
+   "test_photos": 18,
+   "top1": 0.8333333134651184
+  },
+  {
+   "scientific_name": "Isurus oxyrinchus",
+   "test_photos": 29,
+   "top1": 0.6896551847457886
+  },
+  {
+   "scientific_name": "Lutjanus malabaricus",
+   "test_photos": 26,
+   "top1": 0.5384615659713745
+  },
+  {
+   "scientific_name": "Lutjanus russellii",
+   "test_photos": 34,
+   "top1": 0.8823529481887817
+  },
+  {
+   "scientific_name": "Lutjanus sebae",
+   "test_photos": 43,
+   "top1": 0.9534883499145508
+  },
+  {
+   "scientific_name": "Siganus canaliculatus",
+   "test_photos": 11,
+   "top1": 0.8181818127632141
+  },
+  {
+   "scientific_name": "Sphyraena forsteri",
+   "test_photos": 36,
+   "top1": 0.8055555820465088
+  },
+  {
+   "scientific_name": "Torpedo sinuspersici",
+   "test_photos": 15,
+   "top1": 0.800000011920929
+  },
+  {
+   "scientific_name": "Trachinotus baillonii",
+   "test_photos": 20,
+   "top1": 1.0
+  },
+  {
+   "scientific_name": "Zebrasoma velifer",
+   "test_photos": 28,
+   "top1": 0.9642857313156128
+  },
+  {
+   "scientific_name": "Abudefduf vaigiensis",
+   "test_photos": 22,
+   "top1": 0.9545454382896423
+  },
+  {
+   "scientific_name": "Anguilla marmorata",
+   "test_photos": 24,
+   "top1": 0.8333333134651184
+  },
+  {
+   "scientific_name": "Arothron reticularis",
+   "test_photos": 18,
+   "top1": 0.9444444179534912
+  },
+  {
+   "scientific_name": "Aulostomus chinensis",
+   "test_photos": 27,
+   "top1": 0.8888888955116272
+  },
+  {
+   "scientific_name": "Bathygobius fuscus",
+   "test_photos": 26,
+   "top1": 0.7692307829856873
+  },
+  {
+   "scientific_name": "Caranx melampygus",
+   "test_photos": 21,
+   "top1": 0.761904776096344
+  },
+  {
+   "scientific_name": "Carcharhinus brevipinna",
+   "test_photos": 15,
+   "top1": 0.2666666805744171
+  },
+  {
+   "scientific_name": "Carcharhinus melanopterus",
+   "test_photos": 18,
+   "top1": 0.8888888955116272
+  },
+  {
+   "scientific_name": "Cirrhitichthys aureus",
+   "test_photos": 24,
+   "top1": 0.9583333134651184
+  },
+  {
+   "scientific_name": "Dascyllus aruanus",
+   "test_photos": 30,
+   "top1": 0.9333333373069763
+  },
+  {
+   "scientific_name": "Diploprion bifasciatus",
+   "test_photos": 17,
+   "top1": 1.0
+  },
+  {
+   "scientific_name": "Echeneis naucrates",
+   "test_photos": 19,
+   "top1": 0.6315789222717285
+  },
+  {
+   "scientific_name": "Elagatis bipinnulata",
+   "test_photos": 23,
+   "top1": 0.739130437374115
+  },
+  {
+   "scientific_name": "Epinephelus coeruleopunctatus",
+   "test_photos": 13,
+   "top1": 1.0
+  },
+  {
+   "scientific_name": "Eurypegasus draconis",
+   "test_photos": 15,
+   "top1": 0.9333333373069763
+  },
+  {
+   "scientific_name": "Favonigobius reichei",
+   "test_photos": 28,
+   "top1": 0.8928571343421936
+  },
+  {
+   "scientific_name": "Ferdauia ferdau",
+   "test_photos": 25,
+   "top1": 0.8799999952316284
+  }
+ ],
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 4.553959052969518,
+   "top1": 0.3580632507801056,
+   "top5": 0.7126122713088989,
+   "mean_class_top1": 0.3558620336890693,
+   "n": 2561
+  },
+  {
+   "epoch": 2,
+   "train_loss": 2.745923797461178,
+   "top1": 0.6958219408988953,
+   "top5": 0.8941819667816162,
+   "mean_class_top1": 0.6931060240129036,
+   "n": 2561
+  },
+  {
+   "epoch": 3,
+   "train_loss": 2.121907773852091,
+   "top1": 0.7364310622215271,
+   "top5": 0.932057797908783,
+   "mean_class_top1": 0.7377453093986418,
+   "n": 2561
+  },
+  {
+   "epoch": 4,
+   "train_loss": 1.920247292415627,
+   "top1": 0.7696212530136108,
+   "top5": 0.934791088104248,
+   "mean_class_top1": 0.7694107414383341,
+   "n": 2561
+  },
+  {
+   "epoch": 5,
+   "train_loss": 1.7715671652079144,
+   "top1": 0.7957829236984253,
+   "top5": 0.9390863180160522,
+   "mean_class_top1": 0.7945563902491304,
+   "n": 2561
+  },
+  {
+   "epoch": 6,
+   "train_loss": 1.653136496538735,
+   "top1": 0.8028113842010498,
+   "top5": 0.9465052485466003,
+   "mean_class_top1": 0.7978992827573514,
+   "n": 2561
+  },
+  {
+   "epoch": 7,
+   "train_loss": 1.6150458707407793,
+   "top1": 0.8078875541687012,
+   "top5": 0.9461147785186768,
+   "mean_class_top1": 0.8067080020426712,
+   "n": 2561
+  },
+  {
+   "epoch": 8,
+   "train_loss": 1.5658527312731898,
+   "top1": 0.817258894443512,
+   "top5": 0.950410008430481,
+   "mean_class_top1": 0.8134787772673511,
+   "n": 2561
+  },
+  {
+   "epoch": 9,
+   "train_loss": 1.4672699665920266,
+   "top1": 0.821944534778595,
+   "top5": 0.9472861886024475,
+   "mean_class_top1": 0.8174523470693816,
+   "n": 2561
+  },
+  {
+   "epoch": 10,
+   "train_loss": 1.4389084349698176,
+   "top1": 0.8367825150489807,
+   "top5": 0.9500195384025574,
+   "mean_class_top1": 0.8302360595525714,
+   "n": 2561
+  },
+  {
+   "epoch": 11,
+   "train_loss": 1.4864350211028146,
+   "top1": 0.8328777551651001,
+   "top5": 0.9523623585700989,
+   "mean_class_top1": 0.8304420811662342,
+   "n": 2561
+  },
+  {
+   "epoch": 12,
+   "train_loss": 1.4172088233492544,
+   "top1": 0.8305349349975586,
+   "top5": 0.9488481283187866,
+   "mean_class_top1": 0.827512049716236,
+   "n": 2561
+  },
+  {
+   "epoch": 13,
+   "train_loss": 1.4491041831784834,
+   "top1": 0.8328777551651001,
+   "top5": 0.953143298625946,
+   "mean_class_top1": 0.8277250863212532,
+   "n": 2561
+  },
+  {
+   "epoch": 14,
+   "train_loss": 1.4060955326963964,
+   "top1": 0.833658754825592,
+   "top5": 0.9539242386817932,
+   "mean_class_top1": 0.8290880174280346,
+   "n": 2561
+  },
+  {
+   "epoch": 15,
+   "train_loss": 1.4080800967649043,
+   "top1": 0.8332682251930237,
+   "top5": 0.9535337686538696,
+   "mean_class_top1": 0.829088466883855,
+   "n": 2561
+  }
+ ],
+ "onnx_mb": 81.326516
+}

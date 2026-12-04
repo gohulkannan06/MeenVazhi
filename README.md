@@ -41,6 +41,7 @@ Useful commands:
 - `python -m pytest`: runs the test suite.
 - `python -m pipeline.qa`: writes the data-quality report to `docs/QA_REPORT.md`.
 - `python -m pipeline.report_data`: writes the figures, tables and reference list for the internship report to `docs/REPORT_DATA.md`. `docs/DEMO_SCRIPT.md` is the demo run sheet.
+- Photo identification: `pip install -r requirements-ml.txt` (torch from the CUDA index), then `python -m ml.dataset`, `python -m ml.train`, `python -m ml.improve`, `python -m ml.publish`. Results and limits are in `docs/MODEL_CARD.md`; the model file goes in `models/` (not in git).
 - `flask --app wsgi create-admin <name>`: creates an admin account for moderating sightings and importing records at `/admin`.
 
 The deployment guide is [`docs/DEPLOY.md`](docs/DEPLOY.md). The data-entry guide for papers and field visits is [`docs/DATA_ENTRY.md`](docs/DATA_ENTRY.md).

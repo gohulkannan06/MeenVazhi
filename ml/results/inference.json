@@ -1,0 +1,54 @@
+{
+ "variants_on_validation": {
+  "single view": {
+   "top1": 0.8363920450210571,
+   "top5": 0.9500195384025574,
+   "mean_class_top1": 0.8295693928859047,
+   "n": 2561
+  },
+  "with mirrored view": {
+   "top1": 0.8391253352165222,
+   "top5": 0.9515814185142517,
+   "mean_class_top1": 0.8332827532377708,
+   "n": 2561
+  },
+  "larger input + mirrored": {
+   "top1": 0.8469347953796387,
+   "top5": 0.953143298625946,
+   "mean_class_top1": 0.8365856555608908,
+   "n": 2561
+  },
+  "two sizes + mirrored": {
+   "top1": 0.8477157354354858,
+   "top5": 0.9558765888214111,
+   "mean_class_top1": 0.8392519987376275,
+   "n": 2561
+  }
+ },
+ "chosen": "two sizes + mirrored",
+ "chosen_config": {
+  "mults": [
+   1.0,
+   1.2
+  ],
+  "mirror": true,
+  "answer_threshold": 0.69
+ },
+ "test_single_view": {
+  "top1": 0.8357664346694946,
+  "top5": 0.9465826153755188,
+  "mean_class_top1": 0.8358407344028228,
+  "n": 3014
+ },
+ "test_chosen": {
+  "top1": 0.851028561592102,
+  "top5": 0.9552090167999268,
+  "mean_class_top1": 0.8495650424391864,
+  "n": 3014
+ },
+ "test_at_threshold": {
+  "threshold": 0.69,
+  "answered": 0.8032515048980713,
+  "accuracy": 0.9512597918510437
+ }
+}

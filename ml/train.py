@@ -223,7 +223,7 @@ def main() -> None:
 
     net.cpu().eval()
     torch.onnx.export(net, torch.zeros(1, 3, size, size), run / "model.onnx", input_names=["image"],
-                      output_names=["logits"], dynamic_axes={"image": {0: "n"}, "logits": {0: "n"}},
+                      output_names=["logits"], dynamic_axes={"image": {0: "n", 2: "h", 3: "w"}, "logits": {0: "n"}},
                       opset_version=17, dynamo=False)
     onnx_mb = (run / "model.onnx").stat().st_size / 1e6
 
