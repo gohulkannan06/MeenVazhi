@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% from "_macros.html" import icon with context %}
+{% block title %}{{ code }}{% endblock %}
+{% block content %}
+<div class="container pt-5" style="max-width: 520px">
+  <section class="iso-card pad text-center">
+    <span class="icon-tile mx-auto" style="width: 64px; height: 64px; font-size: 1.6rem">{{ icon('explore_off' if code == 404 else 'error') }}</span>
+    <h1 class="h3 mt-3">{{ code }} · {{ t('err_404_title' if code == 404 else 'err_500_title') }}</h1>
+    <p class="text-muted">{{ t('err_404_text' if code == 404 else 'err_500_text') }}</p>
+    <div class="d-flex justify-content-center flex-wrap gap-3">
+      <a class="btn btn-primary" href="{{ url_for('web.index') }}">{{ icon('home') }}{{ t('nav_home') }}</a>
+      <a class="btn btn-outline-primary" href="{{ url_for('web.search_page') }}">{{ icon('search') }}{{ t('nav_search') }}</a>
+    </div>
+  </section>
+</div>
+{% endblock %}

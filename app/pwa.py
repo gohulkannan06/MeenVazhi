@@ -10,7 +10,7 @@ from .models import DataMeta
 
 bp = Blueprint("pwa", __name__)
 SW_SOURCE = Path(__file__).parent / "sw.js"
-APP_VERSION = "2"  # bump when shell files change in a way the data version does not capture
+APP_VERSION = "3"  # bump when shell files change in a way the data version does not capture
 
 SHELL_STATIC = [
     "vendor/bootstrap/bootstrap.min.css", "vendor/bootstrap/bootstrap.bundle.min.js",

@@ -60,7 +60,11 @@ def search_page():
     if len(q) >= 2:
         for h in search(q, limit=20):
             results.append(catalogue.species_card(db.session.get(Species, h["species_id"])) | h)
-    return render_template("search.html", q=q, results=results)
+    suggestions = []
+    if len(q) >= 2 and not results:  # nothing close enough: offer looser matches, clearly labelled
+        suggestions = [catalogue.species_card(db.session.get(Species, h["species_id"]))
+                       for h in search(q, limit=5, min_score=40)]
+    return render_template("search.html", q=q, results=results, suggestions=suggestions)
 
 
 @bp.get("/identify")

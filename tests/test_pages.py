@@ -75,3 +75,27 @@ def test_thin_location_points_to_better_documented_places(app, client, monkeypat
     assert near and near[0]["location"].slug == "karaikal" and 40 < near[0]["km"] < 80
     html = client.get("/location/empty-place?month=8&lang=en").get_data(as_text=True)
     assert "Little has been documented here yet" in html and "/location/karaikal" in html
+
+
+def test_error_pages_and_search_suggestions(client):
+    r = client.get("/no-such-page?lang=en")
+    assert r.status_code == 404 and "Page not found" in r.get_data(as_text=True)
+    assert client.get("/api/no-such-thing").get_json()["error"]
+    html = client.get("/search?q=zzzzqqqq&lang=en").get_data(as_text=True)
+    assert "search-field" in html
+    assert client.get("/map?lang=en").get_data(as_text=True).count('id="map-panel"') == 1
+
+
+def test_admin_dashboard_renders(app, client):
+    from werkzeug.security import generate_password_hash
+    from app.extensions import db
+    from app.models import Admin, DataMeta
+    db.session.add(Admin(username="team", password_hash=generate_password_hash("correct horse battery")))
+    db.session.merge(DataMeta(meta_key="data_version", meta_value="20200101.1"))
+    db.session.commit()
+    client.get("/admin/login")
+    with client.session_transaction() as s:
+        token = s["_csrf"]
+    client.post("/admin/login", data={"csrf_token": token, "username": "team", "password": "correct horse battery"})
+    html = client.get("/admin/").get_data(as_text=True)
+    assert "Sightings waiting" in html and "ev-occurrence_record" in html

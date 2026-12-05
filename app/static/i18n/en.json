@@ -207,5 +207,11 @@
   "radius_note": "Shows records within {km} km. Nearby places share records.",
   "thin_title": "Little has been documented here yet",
   "thin_text": "Few open records exist near this place. That does not mean few fish live here. These are the nearest places with more records:",
-  "km_away": "about {km} km away"
+  "km_away": "about {km} km away",
+  "did_you_mean": "Did you mean one of these?",
+  "tap_pin": "Tap a harbour on the map",
+  "err_404_title": "Page not found",
+  "err_404_text": "This page does not exist or has moved.",
+  "err_500_title": "Something went wrong",
+  "err_500_text": "Please try again in a moment."
 }

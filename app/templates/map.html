@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% from "_macros.html" import icon with context %}
 {% block title %}{{ t('nav_map') }}{% endblock %}
 {% block head %}
 <link rel="stylesheet" href="{{ url_for('static', filename='vendor/leaflet/leaflet.css') }}">
@@ -6,7 +7,20 @@
 {% block content %}
 <div class="container pt-3">
   <h1 class="h4">{{ t('nav_map') }} · {{ month_name(this_month) }}</h1>
-  <div id="map" aria-label="{{ t('nav_map') }}"></div>
+  <div class="map-wrap">
+    <div id="map" aria-label="{{ t('nav_map') }}"></div>
+    <section id="map-panel" class="iso-card pad map-panel" aria-live="polite">
+      <div class="d-flex justify-content-between align-items-start gap-2">
+        <div>
+          <small class="text-muted" id="panel-district"></small>
+          <h2 class="h5 mb-0" id="panel-name">{{ t('tap_pin') }}</h2>
+          <small class="text-muted" id="panel-other"></small>
+        </div>
+        <span class="chip d-none" id="panel-count"></span>
+      </div>
+      <a class="btn btn-coral w-100 mt-3 d-none" id="panel-go" href="#">{{ t('show_fish') }}{{ icon('arrow_forward') }}</a>
+    </section>
+  </div>
 </div>
 {% endblock %}
 {% block scripts %}
@@ -16,7 +30,16 @@
   window.MV_COUNTS = {{ counts | tojson }};
   window.MV_MONTH = {{ this_month }};
   window.MV_LANG = "{{ lang }}";
+  window.MV_SPECIES = {{ t('species') | tojson }};
 </script>
 <script src="{{ url_for('static', filename='js/map.js') }}"></script>
-<script>MV.drawMap("map");</script>
+<script>
+  MV.drawMap("map", function (loc, n, name, other, url) {
+    const set = (id, text) => { document.getElementById(id).textContent = text; };
+    set("panel-name", name); set("panel-other", other); set("panel-district", loc.district);
+    const count = document.getElementById("panel-count"), go = document.getElementById("panel-go");
+    count.textContent = n + " " + MV_SPECIES; count.classList.remove("d-none");
+    go.href = url; go.classList.remove("d-none");
+  });
+</script>
 {% endblock %}

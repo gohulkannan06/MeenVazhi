@@ -61,6 +61,18 @@ def create_app(config_class: type = Config) -> Flask:
         resp.headers.setdefault("Permissions-Policy", "geolocation=(self), camera=(self), microphone=()")
         return resp
 
+    @app.errorhandler(404)
+    @app.errorhandler(500)
+    def error_page(err):
+        from flask import jsonify, render_template, request
+
+        code = getattr(err, "code", 500)
+        if code == 500:
+            db.session.rollback()
+        if request.path.startswith("/api/"):
+            return jsonify(error=getattr(err, "description", "error")), code
+        return render_template("error.html", code=code), code
+
     @app.get("/health")
     def health():
         from sqlalchemy import text
