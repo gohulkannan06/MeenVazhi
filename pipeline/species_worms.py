@@ -35,14 +35,29 @@ def load_cache() -> dict:
     return json.loads(CACHE.read_text(encoding="utf-8")) if CACHE.exists() else {}
 
 
+def get(url: str, tries: int = 5, **kwargs) -> requests.Response:
+    """WoRMS is sometimes slow: wait and retry instead of losing the run."""
+    for attempt in range(1, tries + 1):
+        try:
+            res = requests.get(url, headers=HTTP_HEADERS, timeout=180, **kwargs)
+            if res.status_code < 500:
+                return res
+        except (requests.ConnectionError, requests.Timeout):
+            if attempt == tries:
+                raise
+        print(f"  WoRMS slow or unavailable, retry {attempt}", flush=True)
+        time.sleep(15 * attempt)
+    res.raise_for_status()
+    return res
+
+
 def worms_match(names: list[str], cache: dict) -> dict:
     """Return {input_name: AphiaRecord|None} using AphiaRecordsByMatchNames, 50 per call."""
     todo = [n for n in names if n not in cache]
     for i in range(0, len(todo), 50):
         chunk = todo[i:i + 50]
-        res = requests.get(f"{WORMS}/AphiaRecordsByMatchNames",
-                           params=[("scientificnames[]", n) for n in chunk] + [("marine_only", "false")],
-                           headers=HTTP_HEADERS, timeout=120)
+        res = get(f"{WORMS}/AphiaRecordsByMatchNames",
+                  params=[("scientificnames[]", n) for n in chunk] + [("marine_only", "false")])
         if res.status_code == 204:
             results = [[] for _ in chunk]
         else:
@@ -64,8 +79,9 @@ def worms_match(names: list[str], cache: dict) -> dict:
 def worms_record(aphia_id: int, cache: dict) -> dict | None:
     key = f"id:{aphia_id}"
     if key not in cache:
-        res = requests.get(f"{WORMS}/AphiaRecordByAphiaID/{aphia_id}", headers=HTTP_HEADERS, timeout=60)
+        res = get(f"{WORMS}/AphiaRecordByAphiaID/{aphia_id}")
         cache[key] = res.json() if res.status_code == 200 else None
+        CACHE.write_text(json.dumps(cache), encoding="utf-8")  # keep progress if a later call fails
         time.sleep(0.2)
     return cache[key]
 

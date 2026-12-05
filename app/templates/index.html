@@ -42,10 +42,14 @@
       <div class="col-12 col-md-5">
         <label class="form-label" for="location">{{ t('choose_location') }}</label>
         <select class="form-select form-select-lg" name="location" id="location" required>
-          {% for l in locations %}
-            <option value="{{ l.slug }}" {{ 'selected' if l.slug == 'karaikal' }}>
-              {{ pick(l.name_ta, l.name_en) }} ({{ counts[l.slug] }} {{ t('species_count') }})
-            </option>
+          {% for district, group in locations | groupby('district') %}
+            <optgroup label="{{ district }}">
+              {% for l in group %}
+              <option value="{{ l.slug }}" {{ 'selected' if l.slug == 'karaikal' }}>
+                {{ pick(l.name_ta, l.name_en) }} ({{ counts[l.slug] }} {{ t('species_count') }})
+              </option>
+              {% endfor %}
+            </optgroup>
           {% endfor %}
         </select>
       </div>
@@ -66,7 +70,7 @@
   <div class="row g-4">
     <div class="col-lg-7"><div id="mini-map" aria-label="{{ t('nav_map') }}"></div></div>
     <div class="col-lg-5">
-      <div class="list-group">
+      <div class="list-group harbour-list">
         {% for l in locations %}
           <a class="list-group-item list-group-item-action d-flex justify-content-between align-items-center gap-3"
              href="{{ url_for('web.location', slug=l.slug, month=this_month) }}">

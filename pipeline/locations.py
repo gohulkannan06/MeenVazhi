@@ -33,6 +33,17 @@ OSM_QUERIES = {
     "thoothukudi": "Thoothukudi Fishing Harbour",
     "kanyakumari": "Kanyakumari, Tamil Nadu",
     "colachel": "Colachel, Kanyakumari, Tamil Nadu",
+    "mamallapuram": "Mamallapuram, Tamil Nadu",
+    "marakkanam": "Marakkanam, Tamil Nadu",
+    "parangipettai": "Parangipettai, Tamil Nadu",
+    "tharangambadi": "Tharangambadi, Tamil Nadu",
+    "kodiyakkarai": "Kodiyakkarai, Nagapattinam, Tamil Nadu",
+    "muthupet": "Muthupet, Thiruvarur, Tamil Nadu",
+    "mallipattinam": "Mallipattinam, Thanjavur, Tamil Nadu",
+    "kottaipattinam": "Kottaipattinam, Pudukkottai, Tamil Nadu",
+    "thondi": "Thondi, Ramanathapuram, Tamil Nadu",
+    "tiruchendur": "Tiruchendur, Tamil Nadu",
+    "thengapattinam": "Thengapattinam",
 }
 
 

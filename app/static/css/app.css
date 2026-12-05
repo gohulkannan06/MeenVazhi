@@ -215,3 +215,6 @@ a.quick.coral .icon-tile { background: rgba(255,255,255,.35); color: var(--on-co
 .footer { font-size: .82rem; color: var(--muted); }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }
+
+/* many landing places: the list scrolls beside the map */
+.harbour-list { max-height: 520px; overflow-y: auto; }

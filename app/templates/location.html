@@ -9,13 +9,16 @@
       <div>
       <h1 class="h3 mb-0">{{ pick(loc.name_ta, loc.name_en) }}</h1>
       <div class="text-muted">{{ loc.name_en if lang == 'ta' else loc.name_ta }} · {{ loc.district }}, {{ loc.state }}</div>
+        <div class="small text-muted">{{ t('radius_note', km='%g' | format(loc.radius_km | float)) }}</div>
       </div>
     </div>
     <form action="{{ url_for('web.go') }}" class="d-flex gap-2">
       <input type="hidden" name="month" value="{{ month }}">
       <select class="form-select form-select-sm" name="location" onchange="this.form.submit()" aria-label="{{ t('choose_location') }}">
-        {% for l in locations %}
-          <option value="{{ l.slug }}" {{ 'selected' if l.slug == loc.slug }}>{{ pick(l.name_ta, l.name_en) }}</option>
+        {% for district, group in locations | groupby('district') %}
+          <optgroup label="{{ district }}">
+            {% for l in group %}<option value="{{ l.slug }}" {{ 'selected' if l.slug == loc.slug }}>{{ pick(l.name_ta, l.name_en) }}</option>{% endfor %}
+          </optgroup>
         {% endfor %}
       </select>
     </form>

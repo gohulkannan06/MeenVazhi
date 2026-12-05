@@ -203,5 +203,6 @@
   "offline_card_title": "Use it without signal",
   "offline_card_text": "Save a harbour before you go out.",
   "open": "Open",
-  "find_by_month": "What has been documented?"
+  "find_by_month": "What has been documented?",
+  "radius_note": "Shows records within {km} km. Nearby places share records."
 }

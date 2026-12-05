@@ -6,7 +6,7 @@ Output: data/processed/occurrences_obis_gbif.csv
 
 Rules:
 - Name must map (via WoRMS) to an accepted fish species in species.csv.
-- Point is assigned to the NEAREST location, and only if within that location's radius.
+- Point is assigned to EVERY location whose radius contains it (neighbouring places share records).
 - Records without a month are dropped (they cannot answer "which month").
 - Duplicates across OBIS/GBIF are removed on (species, date, lat/lon rounded to 0.01 deg).
 - Aggregated to (species, location, month, year, source); confidence "medium", or "low"
@@ -59,21 +59,23 @@ def main() -> None:
             continue
         seen.add(key)
 
-        dist, loc = min((haversine_km(lat, lon, l["lat"], l["lon"]), l) for l in locs)
-        if dist > loc["r"]:
+        # every location whose radius contains the point: neighbouring landing places share records
+        near = [l for l in locs if haversine_km(lat, lon, l["lat"], l["lon"]) <= l["r"]]
+        if not near:
             dropped["outside radius"] += 1
             continue
         uncertainty = to_int(r["uncertainty_m"]) or 0
         conf = "low" if uncertainty > 10_000 else "medium"
-        k = (name, loc["slug"], month, year, r["source"])
-        row = agg.setdefault(k, {
-            "scientific_name": name, "location_slug": loc["slug"], "month": month,
-            "year": year or "", "evidence_type": "occurrence_record", "confidence": conf,
-            "source_code": SOURCE_CODES[r["source"]], "record_count": 0, "external_ref": r["record_id"],
-        })
-        row["record_count"] += 1
-        if conf == "medium":
-            row["confidence"] = "medium"
+        for loc in near:
+            k = (name, loc["slug"], month, year, r["source"])
+            row = agg.setdefault(k, {
+                "scientific_name": name, "location_slug": loc["slug"], "month": month,
+                "year": year or "", "evidence_type": "occurrence_record", "confidence": conf,
+                "source_code": SOURCE_CODES[r["source"]], "record_count": 0, "external_ref": r["record_id"],
+            })
+            row["record_count"] += 1
+            if conf == "medium":
+                row["confidence"] = "medium"
 
     rows = sorted(agg.values(), key=lambda x: (x["location_slug"], x["month"], x["scientific_name"]))
     write_csv(PROCESSED / "occurrences_obis_gbif.csv", rows)

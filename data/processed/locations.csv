@@ -1,11 +1,58 @@
 slug,name_en,name_ta,district,state,coast,location_type,latitude,longitude,radius_km,incois_sector,coords_verified
-chennai-kasimedu,Chennai (Kasimedu Fishing Harbour),காசிமேடு மீன்பிடித் துறைமுகம்,Chennai,Tamil Nadu,East,fishing_harbour,13.1284,80.2972,25,,osm
 pulicat,Pulicat (Pazhaverkadu),பழவேற்காடு,Tiruvallur,Tamil Nadu,East,landing_centre,13.4177,80.3167,25,,osm
-cuddalore,Cuddalore Fishing Harbour,கடலூர் மீன்பிடித் துறைமுகம்,Cuddalore,Tamil Nadu,East,fishing_harbour,11.7059,79.7737,25,,osm
+ennore,Ennore,எண்ணூர்,Chennai,Tamil Nadu,East,landing_centre,13.2233,80.3241,15,,osm
+chennai-kasimedu,Chennai (Kasimedu Fishing Harbour),காசிமேடு மீன்பிடித் துறைமுகம்,Chennai,Tamil Nadu,East,fishing_harbour,13.1284,80.2972,25,,osm
+neelankarai,Neelankarai,நீலாங்கரை,Chennai,Tamil Nadu,East,landing_centre,12.9455,80.2575,15,,osm
+kovalam-chengalpattu,Kovalam,கோவளம்,Chengalpattu,Tamil Nadu,East,landing_centre,12.7877,80.2509,15,,osm
+mamallapuram,Mamallapuram,மாமல்லபுரம்,Chengalpattu,Tamil Nadu,East,landing_centre,12.6196,80.1936,15,,osm
+sadras,Sadras (Sadurangapattinam),சதுரங்கப்பட்டினம்,Chengalpattu,Tamil Nadu,East,landing_centre,12.5246,80.1609,15,,osm
+marakkanam,Marakkanam,மரக்காணம்,Viluppuram,Tamil Nadu,East,landing_centre,12.1959,79.9442,15,,osm
+kalapet,Kalapet,காலாப்பட்டு,Puducherry,Puducherry,East,landing_centre,12.0308,79.8648,15,,osm
 puducherry,Puducherry Fishing Harbour (Thengaithittu),புதுச்சேரி மீன்பிடித் துறைமுகம் (தேங்காய்த்திட்டு),Puducherry,Puducherry,East,fishing_harbour,11.910,79.830,25,,approx
+veerampattinam,Veerampattinam,வீராம்பட்டினம்,Puducherry,Puducherry,East,landing_centre,11.8938,79.8246,15,,osm
+nallavadu,Nallavadu,நல்லவாடு,Puducherry,Puducherry,East,landing_centre,11.8573,79.8132,15,,osm
+cuddalore,Cuddalore Fishing Harbour,கடலூர் மீன்பிடித் துறைமுகம்,Cuddalore,Tamil Nadu,East,fishing_harbour,11.7059,79.7737,25,,osm
+parangipettai,Parangipettai (Porto Novo),பரங்கிப்பேட்டை,Cuddalore,Tamil Nadu,East,landing_centre,11.4906,79.7569,15,,osm
+pichavaram,Pichavaram,பிச்சாவரம்,Cuddalore,Tamil Nadu,East,landing_centre,11.4331,79.7807,15,,osm
+poompuhar,Poompuhar,பூம்புகார்,Mayiladuthurai,Tamil Nadu,East,landing_centre,11.1453,79.8537,15,,osm
+tharangambadi,Tharangambadi (Tranquebar),தரங்கம்பாடி,Mayiladuthurai,Tamil Nadu,East,landing_centre,11.0299,79.8522,15,,osm
+karaikalmedu,Karaikalmedu,காரைக்கால்மேடு,Karaikal,Puducherry,East,landing_centre,10.9429,79.8472,15,,osm
 karaikal,Karaikal Fishing Harbour,காரைக்கால் மீன்பிடித் துறைமுகம்,Karaikal,Puducherry,East,fishing_harbour,10.9100,79.8475,25,,osm
+nagore,Nagore,நாகூர்,Nagapattinam,Tamil Nadu,East,landing_centre,10.8167,79.8404,15,,osm
 nagapattinam,Nagapattinam Fishing Harbour,நாகப்பட்டினம் மீன்பிடித் துறைமுகம்,Nagapattinam,Tamil Nadu,East,fishing_harbour,10.7648,79.8431,25,,osm
+velankanni,Velankanni,வேளாங்கண்ணி,Nagapattinam,Tamil Nadu,East,landing_centre,10.6819,79.8497,15,,osm
+pushpavanam,Pushpavanam,புஷ்பவனம்,Nagapattinam,Tamil Nadu,East,landing_centre,10.4531,79.8617,15,,osm
+vedaranyam,Vedaranyam,வேதாரண்யம்,Nagapattinam,Tamil Nadu,East,landing_centre,10.4279,79.7490,15,,osm
+muthupet,Muthupet,முத்துப்பேட்டை,Thiruvarur,Tamil Nadu,East,landing_centre,10.3957,79.4945,15,,osm
+adirampattinam,Adirampattinam,அதிராம்பட்டினம்,Thanjavur,Tamil Nadu,East,landing_centre,10.3393,79.3856,15,,osm
+kodiyakkarai,Kodiyakkarai (Point Calimere),கோடியக்கரை,Nagapattinam,Tamil Nadu,East,landing_centre,10.2845,79.8238,15,,osm
+mallipattinam,Mallipattinam,மல்லிப்பட்டினம்,Thanjavur,Tamil Nadu,East,landing_centre,10.2799,79.3178,15,,osm
+sethubavachatram,Sethubavachatram,சேதுபாவாசத்திரம்,Thanjavur,Tamil Nadu,East,landing_centre,10.2476,79.2786,15,,osm
+manamelkudi,Manamelkudi,மணமேல்குடி,Pudukkottai,Tamil Nadu,East,landing_centre,10.0419,79.2300,15,,osm
+kottaipattinam,Kottaipattinam,கோட்டைப்பட்டினம்,Pudukkottai,Tamil Nadu,East,landing_centre,9.9754,79.1955,15,,osm
+mimisal,Mimisal,மீமிசல்,Pudukkottai,Tamil Nadu,East,landing_centre,9.9219,79.1428,15,,osm
+sp-pattinam,S. P. Pattinam,எஸ்.பி.பட்டினம்,Ramanathapuram,Tamil Nadu,East,landing_centre,9.8417,79.0982,15,,osm
+thondi,Thondi,தொண்டி,Ramanathapuram,Tamil Nadu,East,landing_centre,9.7423,79.0176,15,,osm
+devipattinam,Devipattinam,தேவிப்பட்டினம்,Ramanathapuram,Tamil Nadu,East,landing_centre,9.4749,78.8968,15,,osm
 mandapam-rameswaram,Mandapam / Rameswaram,மண்டபம் / இராமேஸ்வரம்,Ramanathapuram,Tamil Nadu,East,region,9.2827,79.1527,30,,osm
+pamban,Pamban,பாம்பன்,Ramanathapuram,Tamil Nadu,East,landing_centre,9.2820,79.2127,15,,osm
+keezhakarai,Keezhakarai,கீழக்கரை,Ramanathapuram,Tamil Nadu,East,landing_centre,9.2307,78.7843,15,,osm
+dhanushkodi,Dhanushkodi,தனுஷ்கோடி,Ramanathapuram,Tamil Nadu,East,landing_centre,9.1846,79.4148,15,,osm
+valinokkam,Valinokkam,வாலிநோக்கம்,Ramanathapuram,Tamil Nadu,East,landing_centre,9.1646,78.6452,15,,osm
+mookaiyur,Mookaiyur,மூக்கையூர்,Ramanathapuram,Tamil Nadu,East,landing_centre,9.1317,78.4787,15,,osm
+vembar,Vembar,வேம்பார்,Thoothukudi,Tamil Nadu,East,landing_centre,9.0817,78.3631,15,,osm
+tharuvaikulam,Tharuvaikulam,தருவைகுளம்,Thoothukudi,Tamil Nadu,East,landing_centre,8.8939,78.1720,15,,osm
 thoothukudi,Thoothukudi Fishing Harbour,தூத்துக்குடி மீன்பிடித் துறைமுகம்,Thoothukudi,Tamil Nadu,East,fishing_harbour,8.7945,78.1602,25,,osm
-kanyakumari,Kanyakumari,கன்னியாகுமரி,Kanyakumari,Tamil Nadu,East,landing_centre,8.0793,77.5499,20,,osm
+punnakayal,Punnakayal,புன்னக்காயல்,Thoothukudi,Tamil Nadu,East,landing_centre,8.6344,78.1163,15,,osm
+kayalpattinam,Kayalpattinam,காயல்பட்டினம்,Thoothukudi,Tamil Nadu,East,landing_centre,8.5635,78.1278,15,,osm
+tiruchendur,Tiruchendur,திருச்செந்தூர்,Thoothukudi,Tamil Nadu,East,landing_centre,8.4956,78.1233,15,,osm
+manapad,Manapad,மணப்பாடு,Thoothukudi,Tamil Nadu,East,landing_centre,8.3765,78.0561,15,,osm
+periyathalai,Periyathalai,பெரியதாழை,Thoothukudi,Tamil Nadu,East,landing_centre,8.3376,77.9762,15,,osm
+uvari,Uvari,உவரி,Tirunelveli,Tamil Nadu,East,landing_centre,8.2783,77.8909,15,,osm
+thengapattinam,Thengapattinam,தேங்காப்பட்டணம்,Kanyakumari,Tamil Nadu,West,landing_centre,8.2387,77.1731,15,,osm
+enayam,Enayam,இனயம்,Kanyakumari,Tamil Nadu,West,landing_centre,8.2147,77.1821,15,,osm
+idinthakarai,Idinthakarai,இடிந்தகரை,Tirunelveli,Tamil Nadu,East,landing_centre,8.1787,77.7451,15,,osm
 colachel,Colachel Fishing Harbour,குளச்சல் மீன்பிடித் துறைமுகம்,Kanyakumari,Tamil Nadu,West,fishing_harbour,8.1753,77.2519,20,,osm
+koottapuli,Koottapuli,கூட்டப்புளி,Tirunelveli,Tamil Nadu,East,landing_centre,8.1475,77.5992,15,,osm
+muttom,Muttom,முட்டம்,Kanyakumari,Tamil Nadu,West,landing_centre,8.1242,77.3178,15,,osm
+kanyakumari,Kanyakumari,கன்னியாகுமரி,Kanyakumari,Tamil Nadu,East,landing_centre,8.0793,77.5499,20,,osm

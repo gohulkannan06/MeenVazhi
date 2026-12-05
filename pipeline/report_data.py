@@ -88,6 +88,9 @@ def build() -> list[str]:
            f"| Recorded species with a licensed photo | {len(recorded & photos)} ({len(recorded & photos) / rec:.0%}) |",
            f"| Sources cited | {sum(1 for s in Source.query if uses.get(s.id))} |", ""]
 
+    out += ["Neighbouring locations share records (each shows everything within its radius), so rows and record "
+            "totals count a shared record once per location. Species counts are not affected.", ""]
+
     # --- evidence mix -------------------------------------------------------------------------
     ev = dict(db.session.query(Occurrence.evidence_type, func.count()).group_by(Occurrence.evidence_type).all())
     out += ["## Evidence mix", "", "| Evidence type | Rows | Share |", "|---|---:|---:|"]
