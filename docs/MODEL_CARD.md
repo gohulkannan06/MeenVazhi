@@ -25,7 +25,7 @@ Generated 2026-12-04 by `python -m ml.train`.
 
 ## If the app only answers when it is confident
 
-The app names a single species only when confidence is at least **79%**, the lowest level that was 95% right on validation photos. Below that it shows the top five as candidates.
+With a single view, a species would be named only when confidence is at least **79%** (the app uses the two-size recipe and the 69% threshold described at the end of this card). That level is the lowest that was 95% right on validation photos. Below that it shows the top five as candidates.
 
 | Minimum confidence | Photos answered | Accuracy on those |
 |---:|---:|---:|
