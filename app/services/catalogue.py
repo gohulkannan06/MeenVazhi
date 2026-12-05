@@ -1,6 +1,7 @@
 """Read-side queries shared by the JSON API and the HTML pages."""
 from __future__ import annotations
 
+import math
 from collections import defaultdict
 
 from sqlalchemy import func
@@ -31,6 +32,27 @@ def meta() -> dict:
 def location_species_count(location: Location) -> int:
     return (db.session.query(func.count(func.distinct(Occurrence.species_id)))
             .filter(Occurrence.location_id == location.id).scalar() or 0)
+
+
+THIN_LOCATION = 10  # fewer documented species than this and the page points elsewhere
+
+
+def _distance_km(a: Location, b: Location) -> float:
+    p1, p2 = math.radians(float(a.latitude)), math.radians(float(b.latitude))
+    dl = math.radians(float(b.longitude) - float(a.longitude))
+    h = math.sin((p2 - p1) / 2) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(dl / 2) ** 2
+    return 12742 * math.asin(math.sqrt(h))
+
+
+def nearby_with_records(location: Location, limit: int = 3) -> list[dict]:
+    """For a thinly documented place: the nearest places that have at least THIN_LOCATION species."""
+    counts = dict(db.session.query(Occurrence.location_id, func.count(func.distinct(Occurrence.species_id)))
+                  .group_by(Occurrence.location_id).all())
+    if counts.get(location.id, 0) >= THIN_LOCATION:
+        return []
+    others = [l for l in Location.query.filter_by(is_active=True) if counts.get(l.id, 0) >= THIN_LOCATION]
+    others.sort(key=lambda l: _distance_km(location, l))
+    return [{"location": l, "km": round(_distance_km(location, l)), "species": counts[l.id]} for l in others[:limit]]
 
 
 def species_card(sp: Species) -> dict:

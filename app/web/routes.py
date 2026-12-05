@@ -43,7 +43,7 @@ def location(slug: str):
     view = catalogue.location_month(loc, month)
     stats = catalogue.location_stats(loc)
     return render_template("location.html", loc=loc, view=view, stats=stats, month=month,
-                           locations=_locations())
+                           locations=_locations(), nearby=catalogue.nearby_with_records(loc))
 
 
 @bp.get("/species/<int:species_id>")

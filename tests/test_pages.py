@@ -58,3 +58,20 @@ def test_inland_species_badge(app, client):
     assert "fresh water, brackish water" in html and "Not a sea fish" in html
     month = client.get("/location/karaikal?month=8&lang=en").get_data(as_text=True)
     assert "badge-inland" in month
+
+
+def test_thin_location_points_to_better_documented_places(app, client, monkeypatch):
+    from app.extensions import db
+    from app.models import Location
+    from app.services import catalogue
+    empty = Location(slug="empty-place", name_en="Empty Place", name_ta="வெற்றிடம்", district="Nagapattinam",
+                     state="Tamil Nadu", coast="East", location_type="landing_centre", latitude=10.4, longitude=79.8)
+    db.session.add(empty)
+    db.session.commit()
+    monkeypatch.setattr(catalogue, "THIN_LOCATION", 1)  # the fixtures hold only a few species
+    kar = Location.query.filter_by(slug="karaikal").one()
+    assert catalogue.nearby_with_records(kar) == []  # has records: nothing to suggest
+    near = catalogue.nearby_with_records(empty)
+    assert near and near[0]["location"].slug == "karaikal" and 40 < near[0]["km"] < 80
+    html = client.get("/location/empty-place?month=8&lang=en").get_data(as_text=True)
+    assert "Little has been documented here yet" in html and "/location/karaikal" in html

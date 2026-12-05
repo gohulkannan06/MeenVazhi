@@ -42,6 +42,23 @@
     </div>
   {% endif %}
 
+  {% if nearby %}
+    <section class="iso-card pad mb-3">
+      <h2 class="h6">{{ icon('explore_off') }} {{ t('thin_title') }}</h2>
+      <p class="small text-muted mb-2">{{ t('thin_text') }}</p>
+      <div class="list-group">
+        {% for n in nearby %}
+          <a class="list-group-item list-group-item-action d-flex justify-content-between align-items-center gap-3"
+             href="{{ url_for('web.location', slug=n.location.slug, month=month) }}">
+            <span><span class="fw-semibold d-block">{{ pick(n.location.name_ta, n.location.name_en) }}</span>
+              <small class="text-muted">{{ t('km_away', km=n.km) }}</small></span>
+            <span class="d-flex align-items-center gap-1"><span class="chip">{{ n.species }} {{ t('species') }}</span>{{ icon('chevron_right') }}</span>
+          </a>
+        {% endfor %}
+      </div>
+    </section>
+  {% endif %}
+
   <div class="row g-4">
     <div class="col-lg-9">
       <h2 class="section-title mt-0">{{ icon('verified') }}{{ t('documented_in', month=month_name(month)) }}
