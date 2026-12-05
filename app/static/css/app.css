@@ -226,3 +226,9 @@ a.quick.coral .icon-tile { background: rgba(255,255,255,.35); color: var(--on-co
 #map { height: calc(100vh - 25rem); min-height: 300px; }
 @media (min-width: 992px) { #map { height: calc(100vh - 11rem); } }
 a.pending-tile { background: #fef3c7; color: #92400e; }
+
+/* Android app: full-screen live camera */
+.live-view { position: fixed; inset: 0; z-index: 2000; background: #000; display: flex; flex-direction: column; }
+.live-view video { flex: 1; width: 100%; min-height: 0; object-fit: cover; }
+.live-panel { padding: 1rem 1rem 1.25rem; background: var(--card-solid); border-radius: 20px 20px 0 0; }
+.live-name { min-height: 3.4rem; margin-bottom: .75rem; text-align: center; font-size: 1.05rem; }

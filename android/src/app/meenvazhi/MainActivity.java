@@ -1,48 +1,59 @@
 package app.meenvazhi;
 
+import android.Manifest;
 import android.app.Activity;
-import android.app.AlertDialog;
 import android.content.ActivityNotFoundException;
 import android.content.ContentValues;
 import android.content.Intent;
 import android.content.SharedPreferences;
+import android.content.pm.PackageManager;
+import android.graphics.BitmapFactory;
 import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
 import android.provider.MediaStore;
-import android.text.InputType;
+import android.util.Base64;
+import android.util.Log;
 import android.webkit.JavascriptInterface;
+import android.webkit.JsResult;
+import android.webkit.PermissionRequest;
 import android.webkit.ValueCallback;
 import android.webkit.WebChromeClient;
-import android.webkit.WebResourceError;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebResourceResponse;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
-import android.widget.EditText;
 import android.widget.Toast;
 
 import java.io.ByteArrayInputStream;
 import java.io.IOException;
 import java.io.InputStream;
+import java.io.OutputStream;
 import java.nio.charset.StandardCharsets;
 import java.util.Calendar;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
 
 /**
- * MeenVazhi for Android. The whole catalogue (harbours, months, species, photos, search) is carried
- * inside the app and served to the WebView from a private address, so it works with no connection.
- * Features that need computation on a server open that server once its address has been entered.
+ * MeenVazhi for Android. Everything is carried inside the app and runs on the phone: harbours, months,
+ * species, photos, search, identification by features and from a photo, and sighting notes. The pages
+ * are served to the WebView from a private address. Only the map background and sea weather use the
+ * internet, when there is a connection.
  */
 public class MainActivity extends Activity {
     private static final String HOST = "app.meenvazhi.local";
     private static final String HOME = "https://" + HOST + "/";
     private static final int PICK_PHOTO = 1;
+    private static final int ASK_CAMERA = 2;
+    private PermissionRequest pendingCamera;
 
     private WebView web;
     private SharedPreferences prefs;
     private ValueCallback<Uri[]> fileCallback;
     private Uri cameraUri;
+    private final ExecutorService worker = Executors.newSingleThreadExecutor();
+    private FishModel model; // loaded on first use, only touched on the worker thread
 
     @Override
     protected void onCreate(Bundle state) {
@@ -55,6 +66,7 @@ public class MainActivity extends Activity {
         s.setJavaScriptEnabled(true);
         s.setDomStorageEnabled(true);
         s.setAllowFileAccess(false);
+        s.setMediaPlaybackRequiresUserGesture(false); // the live camera preview starts by itself
         web.addJavascriptInterface(new Bridge(), "MeenVazhiApp");
         web.setWebViewClient(new Client());
         web.setWebChromeClient(new Chrome());
@@ -73,41 +85,60 @@ public class MainActivity extends Activity {
         else super.onBackPressed();
     }
 
-    private String server() {
-        return prefs.getString("server", "");
-    }
-
     private String lang() {
         return prefs.getString("lang", "ta");
     }
 
-    /** Called from the page that explains a feature needs a server. */
+    /** What the pages may ask the phone to do. */
     private final class Bridge {
         @JavascriptInterface
-        public void connect() {
-            runOnUiThread(MainActivity.this::askServer);
+        public void identify(final String dataUrl, final boolean fast, final String tag) {
+            worker.execute(() -> {
+                String result;
+                try {
+                    if (model == null) model = new FishModel(MainActivity.this);
+                    byte[] jpeg = decode(dataUrl);
+                    result = model.identify(BitmapFactory.decodeByteArray(jpeg, 0, jpeg.length), fast);
+                } catch (Throwable e) { // includes running out of memory: tell the page instead of crashing
+                    Log.e("MeenVazhi", "photo identification failed", e);
+                    result = "{\"error\":true}";
+                }
+                final String script = "window.mvPhotoResult && window.mvPhotoResult(" + result + ",'"
+                        + tag.replaceAll("[^A-Za-z0-9]", "") + "')";
+                runOnUiThread(() -> web.evaluateJavascript(script, null));
+            });
+        }
+
+        @JavascriptInterface
+        public void share(final String text, final String photoDataUrl) {
+            runOnUiThread(() -> {
+                Intent send = new Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, text);
+                if (Build.VERSION.SDK_INT >= 29 && photoDataUrl.indexOf(',') > 0) {
+                    try {
+                        Uri photo = newPicture();
+                        try (OutputStream out = getContentResolver().openOutputStream(photo)) {
+                            out.write(decode(photoDataUrl));
+                        }
+                        send.setType("image/jpeg").putExtra(Intent.EXTRA_STREAM, photo)
+                                .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
+                    } catch (Exception e) {
+                        Log.w("MeenVazhi", "sharing without the photo", e);
+                    }
+                }
+                startActivity(Intent.createChooser(send, "MeenVazhi"));
+            });
         }
     }
 
-    private void askServer() {
-        final EditText input = new EditText(this);
-        input.setInputType(InputType.TYPE_TEXT_VARIATION_URI);
-        input.setHint("https://yourname.pythonanywhere.com");
-        input.setText(server().isEmpty() ? "http://localhost:5000" : server());
-        new AlertDialog.Builder(this)
-                .setTitle("MeenVazhi server address")
-                .setView(input)
-                .setPositiveButton("Connect", (d, w) -> {
-                    String url = input.getText().toString().trim().replaceAll("/+$", "");
-                    if (!url.startsWith("http://") && !url.startsWith("https://")) {
-                        Toast.makeText(this, "The address must start with http:// or https://", Toast.LENGTH_LONG).show();
-                        return;
-                    }
-                    prefs.edit().putString("server", url).apply();
-                    web.loadUrl(url + "/photo-id?lang=" + lang());
-                })
-                .setNegativeButton("Cancel", null)
-                .show();
+    private static byte[] decode(String dataUrl) {
+        return Base64.decode(dataUrl.substring(dataUrl.indexOf(',') + 1), Base64.DEFAULT);
+    }
+
+    private Uri newPicture() {
+        ContentValues values = new ContentValues();
+        values.put(MediaStore.Images.Media.DISPLAY_NAME, "meenvazhi_" + System.currentTimeMillis() + ".jpg");
+        values.put(MediaStore.Images.Media.MIME_TYPE, "image/jpeg");
+        return getContentResolver().insert(MediaStore.Images.Media.EXTERNAL_CONTENT_URI, values);
     }
 
     private final class Client extends WebViewClient {
@@ -115,7 +146,6 @@ public class MainActivity extends Activity {
         public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
             Uri uri = request.getUrl();
             if (HOST.equals(uri.getHost())) return false;
-            if (!server().isEmpty() && uri.toString().startsWith(server())) return false;
             try {
                 startActivity(new Intent(Intent.ACTION_VIEW, uri)); // outside links open in the browser
             } catch (ActivityNotFoundException e) {
@@ -127,17 +157,8 @@ public class MainActivity extends Activity {
         @Override
         public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest request) {
             Uri uri = request.getUrl();
-            if (!HOST.equals(uri.getHost())) return null; // map tiles, weather, the optional server
+            if (!HOST.equals(uri.getHost())) return null; // map tiles and sea weather, when there is internet
             return respond(uri);
-        }
-
-        @Override
-        public void onReceivedError(WebView view, WebResourceRequest request, WebResourceError error) {
-            if (request.isForMainFrame() && !HOST.equals(request.getUrl().getHost())) {
-                Toast.makeText(MainActivity.this, "Server not reachable. Showing the built-in copy.", Toast.LENGTH_LONG).show();
-                prefs.edit().remove("server").apply();
-                view.loadUrl(HOME);
-            }
         }
     }
 
@@ -145,7 +166,8 @@ public class MainActivity extends Activity {
     private WebResourceResponse respond(Uri uri) {
         String path = uri.getPath() == null ? "/" : uri.getPath();
         if (path.startsWith("/static/")) return asset("site" + path, mime(path));
-        if (path.equals("/search.json")) return asset("site/search.json", "application/json");
+        if (path.equals("/search.json") || path.equals("/identify.json")) return asset("site" + path, "application/json");
+        if (path.equals("/local.js")) return asset("site/local.js", "application/javascript");
 
         if (path.startsWith("/lang/")) {
             String code = path.endsWith("/en") ? "en" : "ta";
@@ -161,16 +183,11 @@ public class MainActivity extends Activity {
         }
 
         String page;
-        if (path.equals("/")) page = "index";
-        else if (path.equals("/map") || path.equals("/sources") || path.equals("/about") || path.equals("/search"))
-            page = path.substring(1);
+        if (path.matches("/(map|sources|about|search|identify|photo-id|sighting|offline)")) page = path.substring(1);
         else if (path.matches("/species/\\d+")) page = path.substring(1);
         else if (path.matches("/location/[a-z0-9-]+"))
             page = path.substring(1) + "/" + month(uri.getQueryParameter("month"));
-        else if (path.equals("/photo-id") || path.equals("/identify") || path.equals("/sighting") || path.equals("/offline")) {
-            if (!server().isEmpty()) return forwardAbsolute(server() + path + "?lang=" + lang());
-            page = "needs-server";
-        } else page = "index";
+        else page = "index";
         return asset("site/" + lang() + "/" + page + ".html", "text/html");
     }
 
@@ -183,12 +200,8 @@ public class MainActivity extends Activity {
         return String.valueOf(Calendar.getInstance().get(Calendar.MONTH) + 1);
     }
 
-    private WebResourceResponse forward(String path) {
-        return forwardAbsolute("https://" + HOST + path);
-    }
-
-    private static WebResourceResponse forwardAbsolute(String url) {
-        String safe = url.replace("\"", "%22").replace("<", "%3C");
+    private static WebResourceResponse forward(String path) {
+        String safe = ("https://" + HOST + path).replace("\"", "%22").replace("<", "%3C");
         String html = "<!doctype html><meta charset=utf-8><meta http-equiv=\"refresh\" content=\"0;url=" + safe + "\">";
         return new WebResourceResponse("text/html", "utf-8",
                 new ByteArrayInputStream(html.getBytes(StandardCharsets.UTF_8)));
@@ -216,8 +229,43 @@ public class MainActivity extends Activity {
         return "application/octet-stream";
     }
 
-    /** Lets "choose a photo" work: gallery, files, or a new camera picture. */
+    private boolean cameraAllowed() {
+        return checkSelfPermission(Manifest.permission.CAMERA) == PackageManager.PERMISSION_GRANTED;
+    }
+
+    @Override
+    public void onRequestPermissionsResult(int code, String[] permissions, int[] results) {
+        if (code != ASK_CAMERA || pendingCamera == null) return;
+        if (cameraAllowed()) pendingCamera.grant(new String[]{PermissionRequest.RESOURCE_VIDEO_CAPTURE});
+        else pendingCamera.deny();
+        pendingCamera = null;
+    }
+
+    /** The live camera, and "choose a photo": gallery, files, or a new camera picture. */
     private final class Chrome extends WebChromeClient {
+        @Override
+        public void onPermissionRequest(final PermissionRequest request) {
+            runOnUiThread(() -> {
+                boolean ours = HOST.equals(request.getOrigin().getHost());
+                boolean video = java.util.Arrays.asList(request.getResources()).contains(PermissionRequest.RESOURCE_VIDEO_CAPTURE);
+                if (!ours || !video) {
+                    request.deny();
+                } else if (cameraAllowed()) {
+                    request.grant(new String[]{PermissionRequest.RESOURCE_VIDEO_CAPTURE});
+                } else {
+                    pendingCamera = request;
+                    requestPermissions(new String[]{Manifest.permission.CAMERA}, ASK_CAMERA);
+                }
+            });
+        }
+
+        @Override
+        public boolean onJsAlert(WebView view, String url, String message, JsResult result) {
+            Toast.makeText(MainActivity.this, message, Toast.LENGTH_LONG).show();
+            result.confirm();
+            return true;
+        }
+
         @Override
         public boolean onShowFileChooser(WebView view, ValueCallback<Uri[]> callback, FileChooserParams params) {
             if (fileCallback != null) fileCallback.onReceiveValue(null);
@@ -225,11 +273,8 @@ public class MainActivity extends Activity {
             Intent pick = new Intent(Intent.ACTION_GET_CONTENT).addCategory(Intent.CATEGORY_OPENABLE).setType("image/*");
             Intent chooser = Intent.createChooser(pick, "Photo");
             cameraUri = null;
-            if (Build.VERSION.SDK_INT >= 29) { // saving a camera picture needs no permission from Android 10
-                ContentValues values = new ContentValues();
-                values.put(MediaStore.Images.Media.DISPLAY_NAME, "meenvazhi_" + System.currentTimeMillis() + ".jpg");
-                values.put(MediaStore.Images.Media.MIME_TYPE, "image/jpeg");
-                cameraUri = getContentResolver().insert(MediaStore.Images.Media.EXTERNAL_CONTENT_URI, values);
+            if (Build.VERSION.SDK_INT >= 29 && cameraAllowed()) { // saving the picture needs no storage permission
+                cameraUri = newPicture();
                 Intent camera = new Intent(MediaStore.ACTION_IMAGE_CAPTURE).putExtra(MediaStore.EXTRA_OUTPUT, cameraUri)
                         .addFlags(Intent.FLAG_GRANT_WRITE_URI_PERMISSION);
                 chooser.putExtra(Intent.EXTRA_INITIAL_INTENTS, new Intent[]{camera});

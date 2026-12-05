@@ -10,6 +10,7 @@ Run: python android/build_apk.py
 """
 from __future__ import annotations
 
+import json
 import os
 import secrets
 import shutil
@@ -25,6 +26,8 @@ SDK = Path(os.environ.get("ANDROID_SDK_ROOT", ROOT.parent / "android-sdk" / "sdk
 JAVA = Path(os.environ.get("JAVA_HOME", r"C:\Program Files\Microsoft\jdk-17.0.21.103-hotspot"))
 SIGNING = SDK.parent / "signing"
 OUTPUT = ROOT.parent / "APK" / "MeenVazhi.apk"
+RUNTIME = SDK.parent / "libs" / "ort.aar"  # com.microsoft.onnxruntime:onnxruntime-android 1.32.0
+ABIS = ("arm64-v8a", "armeabi-v7a")
 
 
 def newest(folder: Path) -> Path:
@@ -39,6 +42,27 @@ def run(*cmd) -> None:
     r = subprocess.run([str(c) for c in cmd], env=env, capture_output=True, text=True)
     if r.returncode:
         raise SystemExit(f"{Path(str(cmd[0])).name} failed:\n{r.stdout[-3000:]}\n{r.stderr[-3000:]}")
+
+
+def add_model(folder: Path) -> None:
+    """The photo-ID model published by `python -m ml.publish`, carried inside the app."""
+    folder.mkdir(parents=True)
+    model, labels = ROOT / "models" / "fishid.onnx", ROOT / "models" / "fishid_labels.json"
+    if not model.exists() or not labels.exists():
+        raise SystemExit("no model in models/: run `python -m ml.publish` first")
+    shutil.copy2(model, folder / "fishid.onnx")
+    data = json.loads(labels.read_text(encoding="utf-8"))
+    metrics = json.loads((ROOT / "ml" / "results" / "metrics.json").read_text(encoding="utf-8"))
+    data["single_view_threshold"] = metrics["answer_threshold"]  # measured on validation, one view
+    (folder / "labels.json").write_text(json.dumps(data), encoding="utf-8")
+
+
+def unpack_runtime(folder: Path) -> Path:
+    if not RUNTIME.exists():
+        raise SystemExit(f"missing {RUNTIME}: download onnxruntime-android from Maven Central")
+    with zipfile.ZipFile(RUNTIME) as z:
+        z.extractall(folder)
+    return folder
 
 
 def signing_key() -> tuple[Path, Path]:
@@ -65,6 +89,8 @@ def main() -> None:
     shutil.copytree(HERE / "res", WORK / "res", dirs_exist_ok=True)
     shutil.copy2(ROOT / "app" / "static" / "icons" / "icon-512.png", WORK / "res" / "drawable" / "icon.png")
     shutil.copytree(SITE, WORK / "assets" / "site")
+    add_model(WORK / "assets" / "model")
+    runtime = unpack_runtime(WORK / "ort")
 
     print("compiling resources and assets")
     run(tools / "aapt2.exe", "compile", "--dir", WORK / "res", "-o", WORK / "res.zip")
@@ -73,12 +99,17 @@ def main() -> None:
 
     print("compiling Java")
     sources = list((HERE / "src").rglob("*.java")) + list((WORK / "gen").rglob("*.java"))
-    run(JAVA / "bin" / "javac.exe", "-encoding", "utf-8", "--release", "11", "-classpath", android_jar,
+    run(JAVA / "bin" / "javac.exe", "-encoding", "utf-8", "--release", "11", "-classpath",
+        f"{android_jar}{os.pathsep}{runtime / 'classes.jar'}",
         "-d", WORK / "classes", *sources)
     run(tools / "d8.bat", "--release", "--min-api", "24", "--lib", android_jar, "--output", WORK / "dex",
-        *(WORK / "classes").rglob("*.class"))
+        *(WORK / "classes").rglob("*.class"), runtime / "classes.jar")
     with zipfile.ZipFile(WORK / "base.apk", "a", zipfile.ZIP_DEFLATED) as z:
-        z.write(WORK / "dex" / "classes.dex", "classes.dex")
+        for dex in sorted((WORK / "dex").glob("*.dex")):
+            z.write(dex, dex.name)
+        for abi in ABIS:  # native libraries of the ONNX runtime
+            for lib in (runtime / "jni" / abi).glob("*.so"):
+                z.write(lib, f"lib/{abi}/{lib.name}")
 
     print("aligning and signing")
     run(tools / "zipalign.exe", "-f", "-p", "4", WORK / "base.apk", WORK / "aligned.apk")
