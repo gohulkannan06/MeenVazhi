@@ -27,3 +27,6 @@ instance/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Android build output
+build/

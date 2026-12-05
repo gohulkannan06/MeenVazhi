@@ -43,6 +43,7 @@ Useful commands:
 - `python -m pipeline.report_data`: writes the figures, tables and reference list for the internship report to `docs/REPORT_DATA.md`. `docs/DEMO_SCRIPT.md` is the demo run sheet.
 - Photo identification: `pip install -r requirements-ml.txt` (torch from the CUDA index), then `python -m ml.dataset`, `python -m ml.train`, `python -m ml.improve`, `python -m ml.publish`. Results and limits are in `docs/MODEL_CARD.md`; the model file goes in `models/` (not in git).
 - UI: plain CSS design system in `app/static/css/app.css`; fonts and icons are self-hosted (`python tools/fetch_ui_assets.py`), logo and app icons come from `python tools/make_brand.py`.
+- Android app: `python tools/export_static.py` then `python android/build_apk.py` (needs JDK 17 and an Android SDK with build-tools and a platform). The APK carries the catalogue and works offline; Photo ID, identify and sightings need a server address.
 - `flask --app wsgi create-admin <name>`: creates an admin account for moderating sightings and importing records at `/admin`.
 
 The deployment guide is [`docs/DEPLOY.md`](docs/DEPLOY.md). The data-entry guide for papers and field visits is [`docs/DATA_ENTRY.md`](docs/DATA_ENTRY.md).
